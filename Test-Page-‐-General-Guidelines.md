@@ -3,7 +3,7 @@
 * [Developing shared expectations](https://rackham.umich.edu/sites/default/files/developing-shared-expectations.pdf)
 
 ## Working
-  * Take (plenty of) [[literature_and_writing:take_notes|notes]].
+  * Take (plenty of) [notes]().
   * Organize data. Cleanup your data on a regular basis, roughly once a week.
   * Read (at least) a paper per week. Much more at the beginning of a project.
   * Solicit feedback (often and early).
