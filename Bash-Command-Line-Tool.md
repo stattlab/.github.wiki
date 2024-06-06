@@ -6,8 +6,10 @@ Carefully go through one of the tutorials linked in the last section, either [th
 
 The terminal has 'tab' completion, meaning you can start typing a command and hit 'tab' and it will try to complete it for you, which is very useful for file/folder names. You can use the 'up/down-arrows' for last commands, or ``Ctrl + R`` to search in previous commands.
 
-All commands and tools have manuals, you can read them by typing man <command-name>. Also, all of them have a short help on how to use them, use <command-name> -h to access it. All of the commands/programs/tools in the terminal can be put together into scripts, so called 'bash-scripts'. The usual convention is use the file ending '.sh' for those scripts.
+All commands and tools have manuals, you can read them by typing ``man <command-name>``. Also, all of them have a short help on how to use them, use ``<command-name> -h`` to access it. All of the commands/programs/tools in the terminal can be put together into scripts, so called 'bash-scripts'. The usual convention is use the file ending '.sh' for those scripts.
 
-You can also “chain” different commands, by piping (|) one output into the next command, for example:
+You can also “chain” different commands, by piping (``|``) one output into the next command, for example:
 
 `ls . | grep .txt`
+
+``ls .`` displays all files in the current (``.``) directory. This output is taken and given to ``grep``, which does pattern matching and only displays all files ending in ``.txt``. 
