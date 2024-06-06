@@ -1,6 +1,6 @@
 # Statt Lab Sidebar
 
-Welcome!
+### Welcome!
 
 ### Guidelines
 * [General Guidelines](https://github.com/stattlab/.github/wiki/General-Guidelines)
