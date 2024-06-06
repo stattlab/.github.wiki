@@ -4,22 +4,24 @@ Example page for test:
 
 Example code:
 
-`import numpy as np
-import sys, re, os, gsd
-import gsd.hoomd
-import argparse
-import numpy.ma as ma
-import matplotlib.pyplot as plt
+`import numpy as np`
+
+`import sys, re, os, gsd`
+
+`import gsd.hoomd`
+`import argparse`
+`import numpy.ma as ma`
+`import matplotlib.pyplot as plt`
 
 
-############################### PARSE ##################################
-parser = argparse.ArgumentParser(description='Calculate velocity streamlines from gsd file')
+`############################### PARSE ##################################`
+`parser = argparse.ArgumentParser(description='Calculate velocity streamlines from gsd file')`
 
-non_opt = parser.add_argument_group('mandatory arguments')
+`non_opt = parser.add_argument_group('mandatory arguments')`
 
-non_opt.add_argument('-o','--out',\
-                metavar='<hist-file-prefix>', dest='output_file',type=str,\
-                required=True,help='Prefix for the output file')
+`non_opt.add_argument('-o','--out',\`
+`                metavar='<hist-file-prefix>', dest='output_file',type=str,\`
+`                required=True,help='Prefix for the output file')`
 
 non_opt.add_argument('-i','--in',\
                 metavar='<gsd-file>', dest='input_file',type=str,\
