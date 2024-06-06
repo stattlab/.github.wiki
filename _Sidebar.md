@@ -1,3 +1,17 @@
 # Statt Lab Sidebar
 
-Join us!
+Welcome!
+
+Guidelines
+
+Coding
+
+Simulations
+
+Installations
+
+Literature and Writing
+
+Concepts
+
+Misc
