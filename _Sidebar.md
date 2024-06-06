@@ -2,19 +2,19 @@
 
 Welcome!
 
-Guidelines
+### Guidelines
 * [General Guidelines](https://github.com/stattlab/.github/wiki/General-Guidelines)
 
 
 
-Coding
+### Coding
 
-Simulations
+### Simulations
 
-Installations
+### Installations
 
-Literature and Writing
+### Literature and Writing
 
-Concepts
+### Concepts
 
-Misc
+### Misc
