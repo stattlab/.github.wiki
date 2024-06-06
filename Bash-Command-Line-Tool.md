@@ -4,7 +4,7 @@ On a mac and or ubuntu, the command line tool is called 'Terminal' On mac: go to
 
 Carefully go through one of the tutorials linked in the last section, either [this](https://swcarpentry.github.io/shell-novice/) or [this](http://evomics.org/learning/unix-tutorial/) one and try it out for yourself as you go.
 
-The terminal has 'tab' completion, meaning you can start typing a command and hit 'tab' and it will try to complete it for you, which is very useful for file/folder names. You can use the 'up/down-arrows' for last commands, or Ctrl + R to search in previous commands.
+The terminal has 'tab' completion, meaning you can start typing a command and hit 'tab' and it will try to complete it for you, which is very useful for file/folder names. You can use the 'up/down-arrows' for last commands, or ``Ctrl + R`` to search in previous commands.
 
 All commands and tools have manuals, you can read them by typing man <command-name>. Also, all of them have a short help on how to use them, use <command-name> -h to access it. All of the commands/programs/tools in the terminal can be put together into scripts, so called 'bash-scripts'. The usual convention is use the file ending '.sh' for those scripts.
 
