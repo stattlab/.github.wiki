@@ -3,7 +3,7 @@
 Welcome!
 
 Guidelines
-[General Guidelines]: https://github.com/stattlab/wiki/General_Guidelines
+* [General Guidelines]: https://github.com/stattlab/wiki/General-Guidelines
 
 Coding
 
