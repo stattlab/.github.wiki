@@ -14,7 +14,7 @@ Todo:
  - Linking templates and other useful documents 
  - Hoomd installation page needs reworking, need 2 and 4 
  - Signac !! 
- -  
+ - Snips?
 
 
 
