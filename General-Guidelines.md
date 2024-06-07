@@ -1,3 +1,5 @@
+<!-- toc -->
+
 # Do's
 * [Ten rules for healthier research labs](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006914)
 * [Developing shared expectations](https://rackham.umich.edu/sites/default/files/developing-shared-expectations.pdf)
