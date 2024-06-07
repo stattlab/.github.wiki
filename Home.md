@@ -1,6 +1,20 @@
-Welcome to the .github wiki! Hello! 
+Todo: 
 
-Script see here: [here](https://github.com/stattlab/.github/blob/26376fafe4f71b3b972b460eb8408a5ac3d1dfc0/README.md?plain=1#L1)
+ - Structure everything so that stuff is findable, ORGANIZE!!
+ - SHH Keys 
+ - Update page on Choosing timesteps in MD simulations
+ - Mean Squared displacement 
+ - github passphrases/ssh/duo?
+ - Structure Factor, Scattering 
+ - Clustering - fractal dimension of clusters  
+ - Order parameters (?)   
+ - Conda on CampusCluster
+ - Writing proposal/Fellowship NSF  
+ - neural nets for learning pair interactions (?) - how to use the code 
+ - Linking templates and other useful documents 
+ - Hoomd installation page needs reworking, need 2 and 4 
+ - Signac !! 
+ -  
 
 
 
