@@ -1,6 +1,4 @@
-========= Make plots ========
-
-##### General remarks  
+# General remarks  
 
 There are many different programs to make figures, e.g. gnuplot,
 matplotlib, inkscape,.. When designing figures the following things
