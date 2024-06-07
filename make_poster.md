@@ -1,9 +1,9 @@
-###### Make a scientific poster {#make_a_scientific_poster}
+###### Make a scientific poster  
 
 Less text is more. Big font size, clear, simple. Consistent style is
 very important.
 
-#### Abstract for poster {#abstract_for_poster}
+#### Abstract for poster  
 
 ` - Should put references if needed, usually very few  
 ` - Unlike paper abstracts, add some introduction.  

@@ -1,4 +1,4 @@
-###### Project Organizing {#project_organizing}
+###### Project Organizing  
 
 Have a folder for each project you are working on
 

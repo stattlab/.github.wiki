@@ -1,4 +1,4 @@
-###### Restartable Simulations {#restartable_simulations}
+###### Restartable Simulations  
 
 Molecular dynamics simulations might run for a very long time, depending
 on the system size, number of particles, and time steps. You might want
@@ -18,7 +18,7 @@ the \'restart\' files. If a simulation crashes or is disrupted, these
 of the simulation, if the \'restart\' snapshots are written in regular
 time intervals.
 
-##### Example hoomd-blue restartable script {#example_hoomd_blue_restartable_script}
+##### Example hoomd-blue restartable script  
 
 `<code python>`{=html} import numpy as np import os import hoomd from
 hoomd import data from hoomd import md
@@ -115,7 +115,7 @@ strictly neccessary, one can simply also do *hoomd.run(1e7)*. One also
 doesn\'t need a seperate *restart.gsd* file, in principle the last frame
 of the trajectory can be used for restarting, too.
 
-###### Future reading {#future_reading}
+###### Future reading  
 
 - [https://lammps.sandia.gov/doc/Howto_restart.html](https://lammps.sandia.gov/doc/Howto_restart.html)\
 - [https://hoomd-blue.readthedocs.io/en/stable/restartable-jobs.html](https://hoomd-blue.readthedocs.io/en/stable/restartable-jobs.html)

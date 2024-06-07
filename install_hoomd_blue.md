@@ -1,4 +1,4 @@
-###### Install HOOMD-Blue {#install_hoomd_blue}
+###### Install HOOMD-Blue  
 
 If you only want to run it and not modify it in any way:
 `conda install -c conda-forge hoomd # latest cpu/gpu version - should autodetect conda install -c conda-forge/label/cf201901 hoomd # install 2.9`
@@ -17,9 +17,9 @@ All installations follow the same basic steps:
 - compile source code ([ cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html "wikilink")` and [make](https://www.gnu.org/software/make/manual/make.html "wikilink")`) 
 - install source code (using make, into a directory in the users home, commonly `*`~/programs`*` or similar)`
 
-###### Installation on different systems {#installation_on_different_systems}
+###### Installation on different systems  
 
-##### Install hoomd-blue 4 on Mac {#install_hoomd_blue_4_on_mac}
+##### Install hoomd-blue 4 on Mac  
 
 These installation instructions are for installing a cpu only version of
 hoomd-blue 4 on a Mac with Anaconda installed. We first create and enter
@@ -58,7 +58,7 @@ installations can get in the way of building the new version. The
 following command will remove the contents of the build folder if ran
 while inside of the build folder. `rm -rf *`
 
-##### Install hoomd-blue 2 on Mac {#install_hoomd_blue_2_on_mac}
+##### Install hoomd-blue 2 on Mac  
 
 On mac, we typically want to install a cpu only version without MPI. You
 usually don\'t run any simulations on your local workstation/laptop
@@ -94,7 +94,7 @@ your DeveloperTools: (compilers, libraries etc)
 
 `` sudo rm -rf `xcode-select -p` && xcode-select --install ``
 
-##### Install hoomd-blue on Ubuntu {#install_hoomd_blue_on_ubuntu}
+##### Install hoomd-blue on Ubuntu  
 
 Prerequisites:
 
@@ -135,7 +135,7 @@ Now, compile, test and install with make:
 If \"make install\" fails at the end, use \"sudo make install\" to give
 the command permission to create new files
 
-##### Install hoomd-blue on Campus Cluster {#install_hoomd_blue_on_campus_cluster}
+##### Install hoomd-blue on Campus Cluster  
 
 First, load some useful modules (check periodically for newest versions
 with *module avail*):
@@ -188,7 +188,7 @@ submitting a simple test job onto the test queue. You might want to
 consider adding the installation path to your *\~/.bashrc* or use
 *sys.path* in each script.
 
-##### Install hoomd-blue 2.9.x on Campus Cluster using conda {#install_hoomd_blue_2.9.x_on_campus_cluster_using_conda}
+##### Install hoomd-blue 2.9.x on Campus Cluster using conda  
 
 Note: The Conda version only works on CPU! The modules you need to load
 to install succesfully hoomd-2.9.x version on the campuscluster using
@@ -213,7 +213,7 @@ You can test your installation by typing: `ctest` It would be useful to
 run the test using a bash script and submit it to one of the available
 GPU nodes on the campuscluster. If no errors occur: `make install`
 
-##### Install hoomd-blue 3.7 on Campus Cluster {#install_hoomd_blue_3.7_on_campus_cluster}
+##### Install hoomd-blue 3.7 on Campus Cluster  
 
 This process assumes your personal anaconda environment has been created
 and activated. If it hasn\'t, refer to the [wiki campus cluster
@@ -237,7 +237,7 @@ installing HOOMD-Blue 3.7, as v3.8.0 appears to have installation issues
 at the time of writing.
 `git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)` cd hoomd-blue git checkout v3.7.0 git submodule update --init mkdir build cd build cmake .. -DENABLE_GPU=ON -DCMAKE_INSTALL_PREFIX=../../hoomd-blue-3-DHOOMD_GPU_PLATFORM=CUDA-DBUILD_HPMC=OFF -DBUILD_METAL=OFF make install -j4`
 
-##### Install hoomd-blue on Delta Cluster {#install_hoomd_blue_on_delta_cluster}
+##### Install hoomd-blue on Delta Cluster  
 
 First, load some useful modules (check periodically for newest versions
 with *module avail*):
@@ -247,7 +247,7 @@ with *module avail*):
 Download git repository, checkout desired version, make a \'build\'
 folder like described above.
 
-###### Python path {#python_path}
+###### Python path  
 
 Add this line to the *\~/.bash_profile* (on some systems also called
 *\~/.profile* or *\~/.bashrc* or *\~/.zprofile*) if hoomd-blue should be
@@ -261,9 +261,9 @@ top of each script explicitly:
 You can check which version of python is installed with the command:
 `python --version`
 
-###### Debugging when things go wrong {#debugging_when_things_go_wrong}
+###### Debugging when things go wrong  
 
-##### The cmake step is misbehaving {#the_cmake_step_is_misbehaving}
+##### The cmake step is misbehaving  
 
 There are many things that might be going wrong here, so it is hard to
 give general advice. First, if you have been trying for a while and you
@@ -284,7 +284,7 @@ to the cmake flags:
 
 Warning: Hoomd-3 has changed most cmake flags.
 
-##### Hoomd installs, but Python can\'t find it {#hoomd_installs_but_python_cant_find_it}
+##### Hoomd installs, but Python can\'t find it  
 
 If you seemingly have a working hoomd installation, but python says:
 *module hoomd not found* or similar import errors. First, let\'s gather
@@ -310,7 +310,7 @@ If this is working, you should have a successful installation. Adding
 the (*CMAKE_INSTALL_PREFIX*) to the pythonpath as described above should
 now work, eliminating the need for *sys.path.insert*.
 
-##### Hoomd installs, Tests fail {#hoomd_installs_tests_fail}
+##### Hoomd installs, Tests fail  
 
 If the *make test* step fails, you can execute
 `ctest --rerun-failed --output-on-failure` to get more details on the

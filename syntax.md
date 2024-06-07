@@ -1,4 +1,4 @@
-###### Formatting Syntax {#formatting_syntax}
+###### Formatting Syntax  
 
 [doku\>DokuWiki](doku>DokuWiki "wikilink") supports some simple markup
 language, which tries to make the datafiles to be as readable as
@@ -8,7 +8,7 @@ pressing \"Edit this page\". If you want to try something, just use the
 [playground](playground:playground "wikilink") page. The simpler markup
 is easily accessible via [quickbuttons](doku>toolbar "wikilink"), too.
 
-##### Basic Text Formatting {#basic_text_formatting}
+##### Basic Text Formatting  
 
 DokuWiki supports \*\*bold\*\*, //italic//, \_\_underlined\_\_ and
 *monospaced* texts. Of course you can \*\*\_\_//*combine*//\_\_\*\* all
@@ -96,7 +96,7 @@ Wikipedia\'s page about Wikis: [wp\>Wiki](wp>Wiki "wikilink").
 ` DokuWiki supports [doku>Interwiki](doku>Interwiki "wikilink")` links. These are quick links to other Wikis. 
 ` For example this is a link to Wikipedia's page about Wikis: [wp>Wiki](wp>Wiki "wikilink")`.`
 
-#### Windows Shares {#windows_shares}
+#### Windows Shares  
 
 Windows shares like [this](\\server\share "wikilink") are recognized,
 too. Please note that these only make sense in a homogeneous user group
@@ -117,7 +117,7 @@ Notes:
 $lang['js']['nosmblinks'] = '';
 </code>
 
-#### Image Links {#image_links}
+#### Image Links  
 
 You can also use an image to link to another internal or external page
 by combining the syntax for links and
@@ -148,11 +148,11 @@ content. If you have more than three headlines, a table of contents is
 generated automatically \-- this can be disabled by including the string
 *\~\~NOTOC\~\~* in the document.
 
-#### Headline Level 3 {#headline_level_3}
+#### Headline Level 3  
 
-### Headline Level 4 {#headline_level_4}
+### Headline Level 4  
 
-## Headline Level 5 {#headline_level_5}
+## Headline Level 5  
 
 ` ==== Headline Level 3 ==== 
 ` === Headline Level 4 === 
@@ -162,7 +162,7 @@ By using four or more dashes, you can make a horizontal line:
 
 ------------------------------------------------------------------------
 
-##### Media Files {#media_files}
+##### Media Files  
 
 You can include external and internal [images, videos and audio
 files](doku>images "wikilink") with curly brackets. Optionally you can
@@ -208,7 +208,7 @@ browsers), too.
 For linking an image to another page see [#Image
 Links](#Image_Links "wikilink") above.
 
-#### Supported Media Formats {#supported_media_formats}
+#### Supported Media Formats  
 
 DokuWiki can embed the following media formats directly.
 
@@ -228,7 +228,7 @@ it inline
 ```
 This is just a link to the image.
 
-#### Fallback Formats {#fallback_formats}
+#### Fallback Formats  
 
 Unfortunately not all browsers understand all video and audio formats.
 To mitigate the problem, you can upload your file in different formats
@@ -279,7 +279,7 @@ indent your text by two spaces and use a *\** for unordered lists or a
 
 Also take a look at the [FAQ on list items](doku>faq:lists "wikilink").
 
-##### Text Conversions {#text_conversions}
+##### Text Conversions  
 
 DokuWiki can convert certain pre-defined characters or strings into
 images or other text or HTML.
@@ -288,7 +288,7 @@ The text to image conversion is mainly done for smileys. And the text to
 HTML conversion is used for typography replacements, but can be
 configured to use other HTML as well.
 
-#### Text to Image Conversions {#text_to_image_conversions}
+#### Text to Image Conversions  
 
 DokuWiki converts commonly used [wp\>emoticons](wp>emoticon "wikilink")
 to their graphical equivalents. Those
@@ -318,7 +318,7 @@ DokuWiki:
 - FIXME %%  FIXME %% 
 - DELETEME %% DELETEME %%`
 
-#### Text to HTML Conversions {#text_to_html_conversions}
+#### Text to HTML Conversions  
 
 Typography: [DokuWiki](DokuWiki "wikilink") can convert simple text
 characters to their typographically correct entities. Here is an example
@@ -432,7 +432,7 @@ This is how it looks in the source:
 
 Note: Vertical alignment is not supported.
 
-##### No Formatting {#no_formatting}
+##### No Formatting  
 
 If you need to display text exactly like it is typed (without any
 formatting), enclose the area either with *%%%%\'\' tags or even
@@ -448,7 +448,7 @@ with it. The same is true for %%//\_\_this\_\_ text// with a smiley
 `   
 ` The same is true for %%//__this__ text// with a smiley ;-)%%.`
 
-##### Code Blocks {#code_blocks}
+##### Code Blocks  
 
 You can include code blocks into your documents by either indenting them
 by at least two spaces (like used for the previous examples) or by using
@@ -473,7 +473,7 @@ Those blocks were created by this source:
 ` This is pretty much the same, but you could use it to show that you quoted a file. 
 ` ``</file>`{=html}
 
-#### Syntax Highlighting {#syntax_highlighting}
+#### Syntax Highlighting  
 
 [wiki:DokuWiki](wiki:DokuWiki "wikilink") can highlight sourcecode,
 which makes it easier to read. It uses the
@@ -529,7 +529,7 @@ There are additional [advanced
 options](doku>syntax_highlighting "wikilink") available for syntax
 highlighting, such as highlighting lines or adding line numbers.
 
-#### Downloadable Code Blocks {#downloadable_code_blocks}
+#### Downloadable Code Blocks  
 
 When you use the *%%`<code>`{=html}%%* or *%%`<file>`{=html}%%* syntax
 as above, you might want to make the shown code available for download
@@ -551,7 +551,7 @@ like this:
 If you don\'t want any highlighting but want a downloadable file,
 specify a dash (*-*) as the language code: *%%\<code - myfile.foo\>%%*.
 
-##### RSS/ATOM Feed Aggregation {#rssatom_feed_aggregation}
+##### RSS/ATOM Feed Aggregation  
 
 [DokuWiki](DokuWiki "wikilink") can integrate data from external XML
 feeds. For parsing the XML feeds,
@@ -587,7 +587,7 @@ feed as is with *nosort*.
 ```{=mediawiki}
 {{rss>http://slashdot.org/index.rss 5 author date 1h }}
 ```
-##### Control Macros {#control_macros}
+##### Control Macros  
 
 Some syntax influences how DokuWiki renders a page without creating any
 output it self. The following control macros are availble:
@@ -599,7 +599,7 @@ this might not be wanted (eg. when the %%`<php>`{=html}%% syntax above
 is used), adding this macro will force DokuWiki to rerender a page on
 every call \|
 
-##### Syntax Plugins {#syntax_plugins}
+##### Syntax Plugins  
 
 DokuWiki\'s syntax can be extended by
 [Plugins](doku>plugins "wikilink"). How the installed plugins are used

@@ -1,4 +1,4 @@
-###### Timing Python Code {#timing_python_code}
+###### Timing Python Code  
 
 ### time.time()
 

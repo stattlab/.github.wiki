@@ -1,4 +1,4 @@
-##### Time management {#time_management}
+##### Time management  
 
 =
 
@@ -33,7 +33,7 @@ sense for you.
 ` *Break down large tasks in smaller ones and add self-imposed deadlines for completing the smaller tasks towards long-term projects like papers. Treat those self-imposed deadlines seriously. 
 ` *Try out the [Pomodoro method](https://todoist.com/productivity-methods/pomodoro-technique "wikilink")`: You take 20-25 minutes to do hard work, followed by a 5 minute break, and repeat this cycle. After you've taken your fourth 20-25 minute work period, you then take a 20-30 minute break, and then start the process all over again. Some people extend the time frames to up to 1 hour.`
 
-##### To-do lists {#to_do_lists}
+##### To-do lists  
 
 - Populate your to do lists when in meetings, when reading, and review frequently. 
 - Keep to do lists for tasks, separate them by type if you find this useful: simulations to run, scripts to write, papers to read, etc. 

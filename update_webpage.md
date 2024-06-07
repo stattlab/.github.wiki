@@ -1,4 +1,4 @@
-###### Update group web page {#update_group_web_page}
+###### Update group web page  
 
 - go to '[https://statt.matse.illinois.edu/admin](https://statt.matse.illinois.edu/admin)`' 
 - log in with Illinois username and password 

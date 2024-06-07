@@ -1,4 +1,4 @@
-###### General cmake installation recipe {#general_cmake_installation_recipe}
+###### General cmake installation recipe  
 
 Many programs and packages can be installed by the same general recipe:
 

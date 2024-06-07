@@ -1,4 +1,4 @@
-###### On Ubuntu : {#on_ubuntu}
+###### On Ubuntu :  
 
 SE Link for the detailed solution :
 <https://unix.stackexchange.com/questions/149342/can-overwritten-files-be-recovered>

@@ -1,4 +1,4 @@
-###### How to implement a new feature in azplugins {#how_to_implement_a_new_feature_in_azplugins}
+###### How to implement a new feature in azplugins  
 
 The first step should be to fully understand and to write down the
 algorithm, both in terms of needed math an in pseudo-code. This can take
@@ -35,7 +35,7 @@ the steps outlined in *PairPotentials.h*.
 
 `- First, pick a Pair potential and copy all files associated with it. We will use `*`LJ124`*` as an example. `
 
-##### Example: New Bond potential {#example_new_bond_potential}
+##### Example: New Bond potential  
 
 For implementing a new bond potential, it is easiest to essentially copy
 an existing one, renaming it and then changing the equations for the

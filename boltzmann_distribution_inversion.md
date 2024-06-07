@@ -1,4 +1,4 @@
-###### Iterative Boltzmann Inversion {#iterative_boltzmann_inversion}
+###### Iterative Boltzmann Inversion  
 
 Iterative Boltzmann inversion (IBI) is a procedure used to derive
 coarse-grained (CG) potentials from underlying atomistic simulation. For

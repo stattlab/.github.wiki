@@ -1,4 +1,4 @@
-###### Run Monte Carlo simulations {#run_monte_carlo_simulations}
+###### Run Monte Carlo simulations  
 
 First, download, test and install *mc_sim*. Follow the instructions on
 its [GitHub](https://github.com/astatt/mc_sim "wikilink"). Now Monte

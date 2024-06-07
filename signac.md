@@ -1,14 +1,14 @@
-###### Signac: A workflow manager {#signac_a_workflow_manager}
+###### Signac: A workflow manager  
 
 Signac webpage: <https://signac.io/> Documentation:
 <https://docs.signac.io/en/latest/>
 
-##### Install signac {#install_signac}
+##### Install signac  
 
 You will need hoomd and numpy to be already installed.
 `conda install signac signac-flow`
 
-##### Simple tutorial {#simple_tutorial}
+##### Simple tutorial  
 
 First, we need to create the project in its own folder
 `mkdir my_test_project cd my_test_project/ signac init MyTestProject` It

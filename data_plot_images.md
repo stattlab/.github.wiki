@@ -1,6 +1,6 @@
 ========= Make plots ========
 
-##### General remarks {#general_remarks}
+##### General remarks  
 
 There are many different programs to make figures, e.g. gnuplot,
 matplotlib, inkscape,.. When designing figures the following things
@@ -126,7 +126,7 @@ plt.savefig(\"example.pdf\") plt.show()
 
 `</code>`{=html}
 
-##### Format matplotlib for a two-column LaTeX document {#format_matplotlib_for_a_two_column_latex_document}
+##### Format matplotlib for a two-column LaTeX document  
 
 Often, preparing figures for a manuscript means to keep the final
 document formatting in mind. As mentioned, there are many different
@@ -336,10 +336,10 @@ nice, but old, tool to do this.
 ` - click on the data points you want to extract 
 ` - save as txt somewhere`
 
-##### install g3data on Mac {#install_g3data_on_mac}
+##### install g3data on Mac  
 
 `brew install automake autoconf gtk+ git clone [https://github.com/pn2200/g3data.git](https://github.com/pn2200/g3data.git)` cd g3data/ autoreconf -i ./configure make ./g3data/g3data`
 
-##### install g3data on Ubuntu {#install_g3data_on_ubuntu}
+##### install g3data on Ubuntu  
 
 `sudo apt-get install g3data`

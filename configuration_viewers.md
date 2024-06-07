@@ -8,7 +8,7 @@ getting used to. There is also a
 [plugin](https://github.com/mphoward/gsd-vmd "wikilink") to read
 hoomd-blue gsd files.
 
-##### How to install VMD on Mac {#how_to_install_vmd_on_mac}
+##### How to install VMD on Mac  
 
 Prerequisites
 
@@ -34,7 +34,7 @@ features.
 All features are available from the python scripting interface:
 <https://www.ovito.org/docs/current/python/introduction/installation.html>
 
-##### Install Ovito on Mac {#install_ovito_on_mac}
+##### Install Ovito on Mac  
 
 =
 
@@ -52,7 +52,7 @@ Compile and Install:
 Or, to install the pre-compiled package, which should work on Linux as
 well: `pip install -U ovito`
 
-##### Python scripting interface for Ovito {#python_scripting_interface_for_ovito}
+##### Python scripting interface for Ovito  
 
 =
 
@@ -72,7 +72,7 @@ See also here [stattlab
 github](https://github.com/stattlab/ovito_python_scripts "wikilink") for
 examples and info on how to write python ovito scripts.
 
-##### Loading Remote Trajectories {#loading_remote_trajectories}
+##### Loading Remote Trajectories  
 
 =
 
@@ -90,7 +90,7 @@ There is [pymol](https://pymol.org/2/ "wikilink"), which is not free.
 Also, [MDanalysis](https://www.mdanalysis.org/docs/ "wikilink") and
 [MDTraj](http://mdtraj.org/latest/index.html "wikilink").
 
-### For .pdb files {#for_.pdb_files}
+### For .pdb files  
 
 On ubuntu rasmol works, but the image looks ugly.
 

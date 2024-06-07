@@ -4,7 +4,7 @@ reasons. Sometimes it can also be necessary to modify snapshots between
 hoomd-blue scripts, e.g. adding/removing particles, changing particle
 types, or changing box-volumes,
 
-##### Get the a single snapshot from gsd {#get_the_a_single_snapshot_from_gsd}
+##### Get the a single snapshot from gsd  
 
 One common use case is if you would like to backup your data or clean up
 your project and you have written a lot equilibration snapshots into
@@ -85,7 +85,7 @@ print(\"\\nDONE\")
 
 `</code>`{=html}
 
-##### Trim snapshots from gsd {#trim_snapshots_from_gsd}
+##### Trim snapshots from gsd  
 
 Similarly to the section above, you might have run a simulation with too
 many snapshots, and you wish to only keep some of them. This can be
@@ -241,7 +241,7 @@ for i in frames_to_write:
 
 sys.stdout.write(\"\\nDONE\\n\") sys.stdout.flush() `</code>`{=html}
 
-##### Modify velocity components to contain some property {#modify_velocity_components_to_contain_some_property}
+##### Modify velocity components to contain some property  
 
 The configuration viewer [vmd](configuration_viewers "wikilink") (as
 well as others) only reads in limited information from each frame in a
@@ -335,9 +335,9 @@ for i,frame in enumerate(in_trajectory):
 
 sys.stdout.write(\"\\nDONE\\n\") `</code>`{=html}
 
-###### Convert configuration files to different formats {#convert_configuration_files_to_different_formats}
+###### Convert configuration files to different formats  
 
-#### lammps dump \--\> gsd {#lammps_dump____gsd}
+#### lammps dump \--\> gsd  
 
 =
 
@@ -428,7 +428,7 @@ s1.particles.position=positions
 
 t.append(s1) print(\"DONE\") `</code>`{=html}
 
-#### gsd \--\> lammps dump {#gsd____lammps_dump}
+#### gsd \--\> lammps dump  
 
 =
 

@@ -1,4 +1,4 @@
-###### Boundary Conditions {#boundary_conditions}
+###### Boundary Conditions  
 
 Periodic boundary conditions are essential in MD simulations, allowing
 the extension of a system to an infinite degree, by replicating the

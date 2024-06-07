@@ -15,7 +15,7 @@ If you are compiling code, make sure to delete all old leftover files in
 - Operation not permitted: give Terminal full disk access: [https://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/](https://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/)\
 - Permission denied: execute command with `*`sudo`*` in front. Be careful. `
 
-##### Get gdb to work {#get_gdb_to_work}
+##### Get gdb to work  
 
 The linux debugger gdb is not working on mac. It will complain about
 \"(please check gdb is codesigned - see taskgated(8))\". Here are the

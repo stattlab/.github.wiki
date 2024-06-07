@@ -243,7 +243,7 @@ When testing, it is useful to print a bunch of slurm variables (ie.
 check if and where it is running (*socket.gethostname()* should print
 the name of the node it is running on).
 
-###### Queue/Node info {#queuenode_info}
+###### Queue/Node info  
 
 Everyone should have access to *secondary*, *statt*, *GSEG_CC*, and
 *eng-research*. Type *sinfo* to see.
@@ -264,7 +264,7 @@ secondary\| \| ccc0333 \| A40 \| 3 \| secondary\| \| ccc\[0312-0316\]
 
 `sinfo -o "%20N %10c %10m %25f %10G " | grep -v "NoGPU"`
 
-###### Shared Project storage {#shared_project_storage}
+###### Shared Project storage  
 
 The group has 12 TB of shared storage on the cluster. Please be nice and
 don\'t store excessive amounts of data that are not needed. In your
@@ -282,7 +282,7 @@ on the shared project storage space. These are in the folders
 */projects/statt/modulefiles* and */projects/statt/bin* without explicit
 discussion and permission! `</WRAP>`{=html}
 
-##### Shared modules {#shared_modules}
+##### Shared modules  
 
 CUDA 8.0 works with GCC 7,8 CUDA 11.7 works with GCC\<=11
 

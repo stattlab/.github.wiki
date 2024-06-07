@@ -34,13 +34,13 @@ python more and more for your research.
 - [freud](https://freud.readthedocs.io/en/latest/ "wikilink")\
 - [signac](https://docs.signac.io/en/latest/ "wikilink")` `
 
-###### Useful links {#useful_links}
+###### Useful links  
 
 - [ Style guide](https://www.python.org/dev/peps/pep-0008/ "wikilink")`, also [| Google style guide](https://google.github.io/styleguide/pyguide.html "wikilink")\
 - [Think Python: How to Think Like a Computer Scientist](https://www.greenteapress.com/thinkpython/thinkpython.html "wikilink")\
 - [ Automate the Boring Stuff with Python](https://automatetheboringstuff.com/ "wikilink")
 
-###### General tips {#general_tips}
+###### General tips  
 
 - avoid “spaghetti” code with lots of nested loops and long code. If that happens, I try to reorganize into functions/classes so that I can actually see what the algorithm is doing and it looks more simple 
 - use packages once you know what you want to calculate, otherwise you might end up using packages as “black” boxes. Good ones to look into: freud, mdanalysis, scipy, numpy, networkx,... 
@@ -51,7 +51,7 @@ python more and more for your research.
 - be super consistent with indentation 
 - no trailing commas or other useless leftover stuff, clean up your code regularly to delete old comments/leftover lines.`
 
-###### Useful snippets of code {#useful_snippets_of_code}
+###### Useful snippets of code  
 
 Find numbers (floats/ints) in a string: `<code>`{=html} import re
 re.findall(r\"\[-+\]?(?:\\d\*\\.\*\\d+)\", \"Some string with some (5)
@@ -60,3 +60,39 @@ numbers in it, for example 14.2 or 3, +6.7 and 4.\")
 1.  output: \[\'5\', \'14.2\', \'3\', \'+6.7\', \'4\'\]
 
 `</code>`{=html}
+
+
+###### Installation of Hoomd V.3. 
+
+For Hoomd 3, pybind11 and eigen3 must be installed. You also need
+python3.
+
+Use command : `pip install pybind11 sudo port install eigen3`
+
+To check version of python installed, use:
+
+`python --version`
+
+to find path where Python is installed.
+
+====== Find all installed python versions =====
+
+You can try: *whereis python* and *whereis python3* in the terminal.
+
+On Mac `find / -name "*bin*python*" -perm +111 -type f`
+
+On Linux `find / -executable -type f -name "*bin*python*"` This will
+show you much more than you asked for, but will also contain all python
+executables. On a mac, there are usually at least 3 or 4. Be careful to
+distinguish */usr/bin/python3* from */usr/local/bin/python3*.
+
+###### Python path 
+
+Add this line to the *\~/.bash_profile* (on some systems also called
+*\~/.profile* or *\~/.bashrc*) if hoomd-blue should be found by python
+without specifying *sys.path* in scripts:
+`export PYTHONPATH=~/programs/hoomd-2.6.0/:$PYTHONPATH` If you have
+multiple versions of hoomd and you are changing back and forth, it might
+be more convenient and more obvious if you specify the *sys.path* at the
+top of each script explicitly:
+`import sys sys.path.insert(0,"/data/programs/hoomd-2.8.0/") import hoomd`

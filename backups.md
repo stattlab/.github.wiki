@@ -165,7 +165,7 @@ For downloading files/folders, use *ncftget*. In practice, all of this
 is fairly limited and clunky. It is best to install a more powerful ftp
 client or program.
 
-## Sync files with Box.com over ftp in a script (terminal) {#sync_files_with_box.com_over_ftp_in_a_script_terminal}
+## Sync files with Box.com over ftp in a script (terminal)  
 
 This can be useful if you want to sync an entire folder as is to box.
 Copy this script to the folder to sync, adjust username, passwd, and

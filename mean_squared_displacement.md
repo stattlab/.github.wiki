@@ -1,14 +1,14 @@
-###### Mean Squared displacement {#mean_squared_displacement}
+###### Mean Squared displacement  
 
 Measure of how far particles (monomers, polymers, colloids) have moved
 in a given \$\\Delta t\$.
 
-##### Test GitHub integration {#test_github_integration}
+##### Test GitHub integration  
 
 ```{=mediawiki}
 {{gh>https://github.com/astatt/hoomd-workshop-md/blob/trunk/environment.yml}}
 ```
-##### Python code for calculation {#python_code_for_calculation}
+##### Python code for calculation  
 
 Calculation and plotting of mean squared displacement with the freud
 package - faster and more reliable code incuding unwrapping of

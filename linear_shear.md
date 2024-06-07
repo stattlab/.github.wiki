@@ -1,4 +1,4 @@
-###### How to perform a simulation with linear shear flow - SLLOD boundary conditions {#how_to_perform_a_simulation_with_linear_shear_flow___sllod_boundary_conditions}
+###### How to perform a simulation with linear shear flow - SLLOD boundary conditions  
 
 We can run simulations of systems under flow in two ways:
 
@@ -75,7 +75,7 @@ style is selected for this case, but there are other options for
 shearing that can be found in the LAMMPS documentation at
 <https://docs.lammps.org/fix_deform.html> .
 
-##### HOOMD-blue {#hoomd_blue}
+##### HOOMD-blue  
 
 Using HOOMD-blue, we can run simulations with shear, using sllod
 boundary conditions, by modifying a single hoomd script. First we import
@@ -146,4 +146,4 @@ dscale=friction_coefficient, shear_rate=gamma)
 
 hoomd.run(1e7) `</code>`{=html}
 
-##### Analyzing simulation {#analyzing_simulation}
+##### Analyzing simulation  

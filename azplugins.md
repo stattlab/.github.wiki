@@ -6,14 +6,14 @@ which expands its functionality for tackling a variety of problems in
 soft matter physics. It is hosted on
 [GitHub](https://github.com/mphowardlab/azplugins "wikilink").
 
-##### How to compile and install azplugins {#how_to_compile_and_install_azplugins}
+##### How to compile and install azplugins  
 
 First, you will need a working installation of HOOMD-blue, see [how to
 install hoomd](install_hoomd_blue "wikilink"). Then, follow essentially
 the same steps as for installing HOOMD-blue, as outlined [
 here](https://github.com/mphowardlab/azplugins#compiling-azplugins "wikilink").
 
-##### Install azplugins on a Mac {#install_azplugins_on_a_mac}
+##### Install azplugins on a Mac  
 
 =
 
@@ -44,7 +44,7 @@ azplugins (with *import azplugins* or *from hoomd import azplugins*).
 See also here:
 <https://azplugins.readthedocs.io/en/latest/installation.html>
 
-##### How to install azplugins to study flow {#how_to_install_azplugins_to_study_flow}
+##### How to install azplugins to study flow  
 
 The page for the flow branch of azplugins is
 <https://github.com/mphowardlab/azplugins/tree/feature/sllod-couette> .
@@ -79,7 +79,7 @@ this way.
 ```{=mediawiki}
 {{tag>[installation]}}
 ```
-##### How to install azplugins on campus cluster {#how_to_install_azplugins_on_campus_cluster}
+##### How to install azplugins on campus cluster  
 
 To install azplugins on the campus cluster you follow a similar
 installation procedure as the one on Mac. First of all, you go into the

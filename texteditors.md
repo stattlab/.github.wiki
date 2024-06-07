@@ -1,4 +1,4 @@
-###### Text editors for Mac {#text_editors_for_mac}
+###### Text editors for Mac  
 
 - Atom (https://atom.io/)-highly suggested for Mac users. Allows browsing between different folders and projects. Highlights commands. Many personal configuration choices for users.`
 
@@ -6,7 +6,7 @@
 
 - Avoid BBeditor (old TextWrangler). Not convenient, does not seperate commands.`
 
-###### Text editors for Terminal {#text_editors_for_terminal}
+###### Text editors for Terminal  
 
 - Emacs  
 - Nano - not recommended  

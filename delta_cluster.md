@@ -1,4 +1,4 @@
-###### Delta Cluster {#delta_cluster}
+###### Delta Cluster  
 
 User manual can be found here: [Delta User
 Guide](https://wiki.ncsa.illinois.edu/display/DSC/Delta+User+Guide "wikilink").

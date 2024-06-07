@@ -20,7 +20,7 @@ power of DokuWiki.
 
 DokuWiki is available at <https://download.dokuwiki.org/>
 
-##### Read More {#read_more}
+##### Read More  
 
 All documentation and additional information besides the [syntax
 description](syntax "wikilink") is maintained in the DokuWiki at

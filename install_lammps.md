@@ -37,7 +37,7 @@ After compiling, the executable now should be able to be run in parallel
 tell you *1 by 1 by 2 MPI processor grid* and *97.1% CPU use with 2 MPI
 tasks x no OpenMP threads* or similar when you run it.
 
-### A possible problem with lammps MPI {#a_possible_problem_with_lammps_mpi}
+### A possible problem with lammps MPI  
 
 Even though installation and cmake outputs seem normal *mpirun -np 4*
 may run 4 of the same simulation instead of parallelizing the same

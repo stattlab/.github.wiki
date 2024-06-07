@@ -1,4 +1,4 @@
-###### Test simulation code {#test_simulation_code}
+###### Test simulation code  
 
 Whether you are using your own code, someone else\'s code or a open
 source software package like lammps or hoomd, you should always do
@@ -35,7 +35,7 @@ The unit tests are also automatically performed on github with
 can see the overall status of the performed tests on branches and merge
 requests.
 
-##### Unit testing when implementing code {#unit_testing_when_implementing_code}
+##### Unit testing when implementing code  
 
 Whenever you are implementing a new feature or develop an algorithm, you
 should be doing unit testing as a part of the development cycle. Doing
@@ -56,7 +56,7 @@ feature, but it is good to think about these questions:
 - Does my feature need to notify or be notified if things change during the simulation (e.g. what happens if the box size changes? Particle types?) 
 - Is there an existing part of the code (module or feature) you know is incompatible or untested with your new feature? If so is there a error implemented to guard against the usage of the incompatible parts?`
 
-##### Full system tests {#full_system_tests}
+##### Full system tests  
 
 The unit tests only test each class/component, they don\'t test if your
 models make sense, if your parameters are chosen correctly, if your
@@ -75,7 +75,7 @@ and go from there.
 
 <https://groups.google.com/forum/#!forum/hoomd-users>
 
-###### Additional Links {#additional_links}
+###### Additional Links  
 
 - Beginner friendly introduction: [https://www.codementor.io/@wbsimms/unit-testing-foundations-programming-beginners-du107q81d](https://www.codementor.io/@wbsimms/unit-testing-foundations-programming-beginners-du107q81d)\
 ` *python unittest (used by hoomd and azplugins): [https://docs.python.org/3/library/unittest.html](https://docs.python.org/3/library/unittest.html)` [https://www.journaldev.com/15899/python-unittest-unit-test-example](https://www.journaldev.com/15899/python-unittest-unit-test-example)\

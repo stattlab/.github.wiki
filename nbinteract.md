@@ -1,4 +1,4 @@
-###### How to make an interactive notebook with nbinteract {#how_to_make_an_interactive_notebook_with_nbinteract}
+###### How to make an interactive notebook with nbinteract  
 
 This is a quick tutorial for turning jupyter notebooks into an
 interactive webpage everyone can see and use. You need:

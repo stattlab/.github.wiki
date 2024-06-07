@@ -20,14 +20,14 @@
 - Compose (at least) yearly progress reports and hold career planning meetings. 
 - Update your CV regularly. Create and maintain a LinkedIn profile and a Google Scholar page.`
 
-#### Weekly individual meetings {#weekly_individual_meetings}
+#### Weekly individual meetings  
 
 ` *Make a (rough) agenda. 
 ` *Update on current status and recent progress. Discuss data and progress. Plan next steps. Strategize. 
 ` *Take notes together in a shared Google Drive document. 
 ` *Find a weekly time slot for these meetings that accommodates classes & other obligations (each term).`
 
-#### Group meetings {#group_meetings}
+#### Group meetings  
 
 ` *Weekly group meetings: weekly progress updates, technical questions, logistics. 
 ` *Weekly  joint group meetings with the Sing & Jackson groups: research update or literature review presented by one or two group members.`

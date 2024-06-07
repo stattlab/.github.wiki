@@ -1,4 +1,4 @@
-###### Helpful tools {#helpful_tools}
+###### Helpful tools  
 
 =
 
@@ -12,7 +12,7 @@ We have some scripts in the shared GitHub repository
 <https://github.com/astatt/analyze_scripts>, check if something close to
 what you want to do already exists.
 
-###### How to read and analyze a gsd trajectory {#how_to_read_and_analyze_a_gsd_trajectory}
+###### How to read and analyze a gsd trajectory  
 
 The binary file format
 [gsd](https://gsd.readthedocs.io/en/stable/index.html "wikilink") is
@@ -62,7 +62,7 @@ package
 can be extremely helpful for processing parameters, defaults, as well as
 providing terminal help text output.
 
-##### Calculate distances in a box with periodic boundary conditions {#calculate_distances_in_a_box_with_periodic_boundary_conditions}
+##### Calculate distances in a box with periodic boundary conditions  
 
 It is very common to have periodic boundary conditions (PBCs) in a
 simulation. In standard PBCs, particles that exit the simulation volume
@@ -97,7 +97,7 @@ functions and other existing code:
 - [ sklearn.neighbors](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.neighbors "wikilink")\
 - [ freud](https://freud.readthedocs.io/en/stable/modules/density.html "wikilink")
 
-##### Calculate the center of mass in a box with periodic boundary conditions {#calculate_the_center_of_mass_in_a_box_with_periodic_boundary_conditions}
+##### Calculate the center of mass in a box with periodic boundary conditions  
 
 Similar to calculating distances, the center of mass in a box with PBCs
 has to be calculated with care. The easiest is to apply a wrapping onto
@@ -118,7 +118,7 @@ a
 
 `</code>`{=html}
 
-##### Identify polymers in a gsd file based on their bonds {#identify_polymers_in_a_gsd_file_based_on_their_bonds}
+##### Identify polymers in a gsd file based on their bonds  
 
 Find polymers in a gsd:
 

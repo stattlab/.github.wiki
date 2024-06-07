@@ -1,10 +1,10 @@
-###### Scientific/Academic writing {#scientificacademic_writing}
+###### Scientific/Academic writing  
 
 General tips for writing reports and other documents. There is a page
 specifically for writing
 [publications](literature_and_writing:write_paper "wikilink") as well.
 
-##### Default formatting choices {#default_formatting_choices}
+##### Default formatting choices  
 
 Unless otherwise specified, you can start with these default formatting
 choices. Always read the instructions for the document you are writing

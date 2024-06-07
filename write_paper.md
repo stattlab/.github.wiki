@@ -1,4 +1,4 @@
-###### Write a scientific paper {#write_a_scientific_paper}
+###### Write a scientific paper  
 
 Gather all your results and sort them logically, which is not
 necessarily in the order you obtained them. Think about the main 2-4
@@ -77,7 +77,7 @@ The simplest latex document looks like this: `<code latex>`{=html}
 
 `</code>`{=html}
 
-#### Equations in Latex {#equations_in_latex}
+#### Equations in Latex  
 
 Equations are just a matter of knowing the right commands, which can
 take some getting used to. For example, the LJ equation looks like this:
@@ -116,7 +116,7 @@ pasted from here:
 `<code latex>`{=html} {\\displaystyle g\^{(n)}(\\mathbf {r}
 \_{1}\\,\\ldots ,\\,\\mathbf {r} \_{n})
 
-# {\\frac {V\^{n}N!}{N\^{n}(N-n)!}}\\cdot {\\frac {1}{Z\_{N}}}\\,\\int \\cdots \\int \\mathrm {e} \^{-\\beta U\_{N}}\\, \\mathrm {d} \\mathbf {r} \_{n+1}\\cdots \\mathrm {d} \\mathbf {r} \_{N}\\,}g\^{(n)}(\\mathbf {r} \_{1}\\, \\ldots ,\\,\\mathbf {r} \_{n}) {#frac_vnnnnn_ncdot_frac_1z_nint_cdots_int_mathrm_e__beta_u_n_mathrm_d_mathbf_r__n1cdots_mathrm_d_mathbf_r__ngnmathbf_r__1_ldots_mathbf_r__n}
+# {\\frac {V\^{n}N!}{N\^{n}(N-n)!}}\\cdot {\\frac {1}{Z\_{N}}}\\,\\int \\cdots \\int \\mathrm {e} \^{-\\beta U\_{N}}\\, \\mathrm {d} \\mathbf {r} \_{n+1}\\cdots \\mathrm {d} \\mathbf {r} \_{N}\\,}g\^{(n)}(\\mathbf {r} \_{1}\\, \\ldots ,\\,\\mathbf {r} \_{n})  
 
 {\\frac {V\^{n}N!} {N\^{n}(N-n)!}}\\cdot {\\frac {1}{Z\_{N}}}\\,\\int
 \\cdots \\int \\mathrm {e} \^{-\\beta U\_{N}}\\,\\mathrm {d} \\mathbf
@@ -130,7 +130,7 @@ which renders to: \$\$ g\^{(n)}(\\mathbf {r} \_{1}\\,\\ldots
 U\_{N}}\\,\\mathrm {d} \\mathbf {r} \_{n+1}\\cdots \\mathrm {d} \\mathbf
 {r} \_{N} \$\$
 
-#### Figures in Latex {#figures_in_latex}
+#### Figures in Latex  
 
 Figures with figure captions can be created like this:
 `<code latex>`{=html} Aggregation rates for different shapes are shown
@@ -160,7 +160,7 @@ if chosen well, is more descriptive than a number.\*\* This principle
 works not only with figures, but also with tables, sections, pages,..
 anything that has a number essentially.
 
-#### Refrences in Latex {#refrences_in_latex}
+#### Refrences in Latex  
 
 Refrences, ie. paper citations, are confusing. There are multiple
 different ways of doing it. Overleaf has a good help:
@@ -247,7 +247,7 @@ biblatex references. Generally, the convention is to use
 - [https://www.sciencedirect.com/science/article/pii/S1878764915001606](https://www.sciencedirect.com/science/article/pii/S1878764915001606)`  
 - `
 
-###### Where to publish? {#where_to_publish}
+###### Where to publish?  
 
 Papers in our group often are published in those \"standard\" journals:
 

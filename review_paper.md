@@ -1,4 +1,4 @@
-###### How to review a paper {#how_to_review_a_paper}
+###### How to review a paper  
 
 You might be asked to review a paper. It could be for a class or maybe a
 literature presentation. These questions can be helpful in guiding you

@@ -1,4 +1,4 @@
-###### Books on simulation methods {#books_on_simulation_methods}
+###### Books on simulation methods  
 
 - Molecular dynamics simulations:   
 `       * Computer simulation of liquids, M. P. Allen and D. J. Tildesley   
@@ -12,19 +12,19 @@
 - The journal [Living Journal of Computational Molecular Science](https://livecomsjournal.org/index.php/livecoms/ "wikilink")` is worth checking out 
 - [Best Practices for Foundations in Molecular Simulations](https://livecomsjournal.org/index.php/livecoms/article/view/v1i1e5957 "wikilink")
 
-###### Books on statistical mechanics & thermodynamics {#books_on_statistical_mechanics_thermodynamics}
+###### Books on statistical mechanics & thermodynamics  
 
 - Statistical Theory of Heat, Florian Scheck 
 - Computational Statistical Mechanics, W. G. Hoover [pdf](http://williamhoover.info/book.pdf "wikilink")\
 - Introduction to modern statistical mechanics, D. Chandler `
 
-###### Books on polymer physics {#books_on_polymer_physics}
+###### Books on polymer physics  
 
 - Polymer physics, Michael Rubinstein and Ralph Colby 
 - Scaling Concepts in Polymer Physics, Pierre-Gilles de Gennes 
 - Polymer Chemistry, Paul C. Hiemenz and Timothy P. Lodge`
 
-###### Books on colloids {#books_on_colloids}
+###### Books on colloids  
 
 - Colloid Science: Principles, Methods and Applications, Terence Cosgrove`
 
@@ -39,7 +39,7 @@
 ` *Polymer Conformation—A Pedagogical Review, Zhen-Gang Wang, Macromolecules, 2017, 50, 23, 9073–9114 [link](https://pubs.acs.org/doi/10.1021/acs.macromol.7b01518 "wikilink")\
 ` *Modeling and Simulations of Polymers: A Roadmap, Thomas E. Gartner III and Arthi Jayaraman, Macromolecules 2019, 52, 3, 755–786 [link](https://pubs.acs.org/doi/full/10.1021%2Facs.macromol.8b01836 "wikilink")
 
-##### Literature search tools {#literature_search_tools}
+##### Literature search tools  
 
 - [Google scholar](https://scholar.google.com/ "wikilink")\
 - [Web of Science](https://guides.library.illinois.edu/funk_wos_ghost "wikilink")

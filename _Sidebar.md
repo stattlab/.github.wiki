@@ -1,29 +1,55 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+# Coding
+bash
+git
+new_feature_azplugins
+python
+signac
+ssh
+testing_code
+texteditors
+timing_code
+vim
 
-# Statt Lab Sidebar
+# Concepts
+boltzmann_distribution_inversion
+boundary_conditions
+mean_squared_displacement
+radial_distribution_functions
+sllod
 
-### Welcome!
+# Guidelines
+onboarding
+general
+project_organizing
+time_management
+installation
+azplugins
+general_cmake
+install_hoomd_blue
+install_lammps
+python_3
 
-### Guidelines
-* [General Guidelines](General-Guidelines)
+# Simulations 
+hoomd_python_tidbits
+martini
+timestep
 
+# Literature and writing
+journal_links
+literature_getting_started
+literature_management_search
+make_poster
+review_paper
+scientific_writing
+take_notes
+write_paper
 
-### Coding
-* [Bash](Bash-Command-Line-Tool) 
+# Misc 
+add_new_user
+backups
+classes_to_take
+macos_notes
+nbinteract
+recover_a_file_that_you_ve_copied_sth._over
+update_webpage
 
-### Simulations
-
-### Installations
-
-### Literature and Writing
-
-### Concepts
-
-### Misc

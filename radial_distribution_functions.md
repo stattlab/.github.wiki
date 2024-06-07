@@ -1,4 +1,4 @@
-###### Radial distribution functions {#radial_distribution_functions}
+###### Radial distribution functions  
 
 A radial distribution function (rdf) is, in the most general sense, a
 distribution function - a histogram - that is proportional to the
@@ -12,7 +12,7 @@ azimuthal (\$\\phi\$) and polar (\$\\theta\$) symmetry - for an even
 more general discussion revisit spherical coordinates in your favorite
 vector calculus or applied maths textbook.
 
-##### Pair correlation function {#pair_correlation_function}
+##### Pair correlation function  
 
 The most basic description of the pair correlation function (pcf)
 \$g(r)\$ is that it is a function related to the probability of finding
@@ -178,7 +178,7 @@ expansion (increase, shift right) and this can be accounted for by
 fitting the first peak in the pcf to an SND rather than simply targeting
 the absolute maximum.
 
-##### Bond distribution functions {#bond_distribution_functions}
+##### Bond distribution functions  
 
 Assuming harmonic bond potentials \$V(r) = \\frac{1}{2}K(r-r_0)\^2\$
 with resting bond length \$r_0\$ and spring constant \$K\$, we expect a

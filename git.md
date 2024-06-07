@@ -74,16 +74,16 @@ name with
 
 `git config [--global] user.name "Full Name" git config [--global] user.email "email@address.com"`
 
-###### General git tutorials {#general_git_tutorials}
+###### General git tutorials  
 
 - [https://learngitbranching.js.org/](https://learngitbranching.js.org/)\
 - [https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)\
 - [https://gist.github.com/blackfalcon/8428401](https://gist.github.com/blackfalcon/8428401)\
 - [https://www.atlassian.com/git/tutorials/comparing-workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
 
-###### Some useful comments {#some_useful_comments}
+###### Some useful comments  
 
-## Downloading and updating {#downloading_and_updating}
+## Downloading and updating  
 
 Downloading/cloning a git repository from GitHub for the first time:
 `git clone [https://github.com/](https://github.com/)`...`
@@ -99,7 +99,7 @@ For a new feature branch:
 
 `git checkout -b feature/pair_hertz git push --set-upstream origin feature/pair_hertz`
 
-## Store credentials {#store_credentials}
+## Store credentials  
 
 You can use the git config to enable credentials storage in git, useful
 for authentication in GitHub.
@@ -111,7 +111,7 @@ remote repository, you\'ll get asked about the username and password.
 Afterwards, for consequent communications with the remote repository you
 don\'t have to provide the username and password.
 
-## Highlight changes {#highlight_changes}
+## Highlight changes  
 
 See all differences with the previous commit:
 
@@ -122,7 +122,7 @@ Differences in a single file: `git diff HEAD~1 ``<file-name>`{=html}
 Find out who changed what when:
 `git blame --color-lines ``<file-name>`{=html}
 
-###### GitHub repositories {#github_repositories}
+###### GitHub repositories  
 
 =
 
@@ -134,7 +134,7 @@ Find out who changed what when:
 
 <https://github.com/astatt/analyze_scripts>
 
-###### How to create your own repository {#how_to_create_your_own_repository}
+###### How to create your own repository  
 
 =
 
@@ -150,7 +150,7 @@ cautious, I advise to make a copy before starting just to be safe.)
 - `*`git remote add origin ``<copied url>`{=html}*\
 - `*`git push -u origin master`*` Note : `*`main`*` is currently used by github instead of master. So master will just create a branch called master, I think. Update : When I try with git push -u origin main I get the error error: src refspec main does not match any. Master works (as a new branch)  `
 
-### Initializing your repository with .gitignore {#initializing_your_repository_with_.gitignore}
+### Initializing your repository with .gitignore  
 
 In your project or simulations folder you may have simulation outputs
 (.gsd, .dump, .dat etc.). You shouldn\'t include these large files to

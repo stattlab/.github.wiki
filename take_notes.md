@@ -38,7 +38,7 @@ a \"how-to\"-page or adding links or resources.
 Here is a publication on a [computational lab
 book](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004385 "wikilink").
 
-##### Wiki articles {#wiki_articles}
+##### Wiki articles  
 
 =
 

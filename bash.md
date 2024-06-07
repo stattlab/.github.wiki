@@ -1,4 +1,4 @@
-###### Bash command line tool {#bash_command_line_tool}
+###### Bash command line tool  
 
 The terminal, bash, or shell has been around for a long time. It is a
 powerful tool that allows people to do complex things with just a few
@@ -40,7 +40,7 @@ into the next command, for example:
 taken and given to *grep*, which does pattern matching and only displays
 all files ending in *.txt*.
 
-###### Useful commands {#useful_commands}
+###### Useful commands  
 
 - `*`rm ``<filename>`{=html}*` Removing file 
 - `*`rm -r ``<folder name>`{=html}*` Removing folder 
@@ -62,7 +62,7 @@ all files ending in *.txt*.
 - `*`touch ``<filename>`{=html}*` creates a file without opening it 
 - `*`history | grep ``<keyword>`{=html}*` searches for previous command with 'keyword' in it. History won't recall a command written in a separate terminal if the terminal is not closed since the command is written. `
 
-###### Useful more complicated commands {#useful_more_complicated_commands}
+###### Useful more complicated commands  
 
 - `*`rsync -arv ``<src>`{=html}` ``<dst>`{=html}*` copy file or folders, src or dst can be remote. rsync is a powerful file copying tool, can check for differences, and only transfer the changed files (-a archive/keep file permissions, -v verbose, -r recursive/copy all subfolders/files, -z compression during file transfer --exclude ``<pattern>`{=html}` excludes files matching the pattern) 
 - `*`tar/zip`*`  compress data into an archive, useful for long term storage, backups, and file transfer 
@@ -83,7 +83,7 @@ all files ending in *.txt*.
 ` *`*`awk 'FNR>1' file1.txt file2.txt file3.txt > merged.txt`*` merge .txt files into a single one except their first line  
 ` *`*`python3 ~/scripts/plotter.py -i $(ls a160?_*energy* | grep -v 'a1601_0.energy.dat')`*` exclude a file (a1601) from the arguments. `
 
-###### Commands for \'finding things\' {#commands_for_finding_things}
+###### Commands for \'finding things\'  
 
 Often, you might be wondering where a particular script is, or a
 variable/line of code etc. For code, it is very useful to open the
@@ -112,7 +112,7 @@ there are some bash command-line searches one can use:
 ` *`*`xdg-open filename.pdf`*` open the pdf file with pdf viewer 
 ` *`*`gpustat ----watch -i 1 &> gpu_usage.log`*`  + `*`bg`*` + `*`disown -h`*` to log the gpu usage of every second. (Need to install it before with `*`pip install gpustat`*`). To stop the log `*`kill $(ps aux | grep '[g]pustat' | awk '{print $2}')`*`  (for details : [https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex](https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex "wikilink")` ) useful to monitor "out of memory" hoomd simulations`
 
-###### terminal file editors {#terminal_file_editors}
+###### terminal file editors  
 
 =
 
@@ -120,7 +120,7 @@ there are some bash command-line searches one can use:
 - **emacs** full fledged text editor with features for programming 
 - **nano** simple text editor (Nano is good for editing a config file but if you are going to program you'll be better off using Vim or Emacs)`
 
-###### Useful links {#useful_links}
+###### Useful links  
 
 - [ wikipedia Bash](http://en.wikipedia.org/wiki/Bash_(Unix_shell) "wikilink")\
 - [Unix tutorials: Software Carpentry](https://swcarpentry.github.io/shell-novice/ "wikilink")`  
