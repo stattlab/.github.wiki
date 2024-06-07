@@ -26,3 +26,12 @@
 
 # Other notes 
 
+TOC test:
+
+- [Do's](#do-s)
+  * [Working](#working)
+- [Dont's](#dont-s)
+  * [Test](#test)
+    + [Test 2](#test-2)
+  * [Test again](#test-again)
+- [Other notes](#other-notes)
