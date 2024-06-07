@@ -16,3 +16,13 @@
   * Compose (at least) yearly progress reports and hold career planning meetings.
   * Update your CV regularly. Create and maintain a LinkedIn profile and a Google Scholar page.
 
+# Dont's
+
+## Test 
+
+### Test 2
+
+## Test again 
+
+# Other notes 
+
