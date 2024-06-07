@@ -1,4 +1,4 @@
-== First ==
+# First
 
 The terminal, bash, or shell has been around for a long time. It is a powerful tool that allows people to do complex things with just a few keystrokes. More importantly, it helps you combine existing programs in new ways and automate repetitive tasks so you aren’t typing the same things over and over again. Use of the terminal is fundamental to using a wide range of other powerful tools and computing resources (including “high-performance computing” supercomputers).
 
@@ -10,7 +10,7 @@ The terminal has 'tab' completion, meaning you can start typing a command and hi
 
 All commands and tools have manuals, you can read them by typing ``man <command-name>``. Also, all of them have a short help on how to use them, use ``<command-name> -h`` to access it. All of the commands/programs/tools in the terminal can be put together into scripts, so called 'bash-scripts'. The usual convention is use the file ending '.sh' for those scripts.
 
-== Second ==
+# Second 
 
 You can also “chain” different commands, by piping (``|``) one output into the next command, for example:
 
