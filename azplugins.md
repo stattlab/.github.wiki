@@ -1,5 +1,3 @@
-###### azplugins
-
 azplugins is a component (plugin) for
 [HOOMD-blue](https://hoomd-blue.readthedocs.io/en/stable/ "wikilink"),
 which expands its functionality for tackling a variety of problems in

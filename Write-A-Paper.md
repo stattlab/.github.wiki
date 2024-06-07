@@ -1,5 +1,3 @@
-# Write a scientific paper  
-
 Gather all your results and sort them logically, which is not
 necessarily in the order you obtained them. Think about the main 2-4
 messages you want to convey, write them down in simple/plain sentences.

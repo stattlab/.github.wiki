@@ -1,23 +1,23 @@
-###### Graduate Classes  
+# Graduate Classes  
 
 Find all classes listed here: <https://courses.illinois.edu//>
 
-##### Mechanical Engineering  
+# Mechanical Engineering  
 
 - Webpage: [https://mechse.illinois.edu/graduate](https://mechse.illinois.edu/graduate)\
 - Graduate [https://mechse.illinois.edu/graduate/graduate-student-handbook-msphd](https://mechse.illinois.edu/graduate/graduate-student-handbook-msphd)
 
-##### Chemical and Biomolecular Engineering  
+# Chemical and Biomolecular Engineering  
 
 - Webpage: [https://chbe.illinois.edu/academics/graduate](https://chbe.illinois.edu/academics/graduate)\
 - Graduate Handbook [https://ws.engr.illinois.edu/sitemanager/getfile.asp?id=3492](https://ws.engr.illinois.edu/sitemanager/getfile.asp?id=3492)
 
-##### Materials Science and Engineering  
+# Materials Science and Engineering  
 
 - Webpage: [https://matse.illinois.edu/academics/graduate-programs](https://matse.illinois.edu/academics/graduate-programs)\
 - Graduate Handbook [https://matse.illinois.edu/academics/graduate-programs/graduate-handbook](https://matse.illinois.edu/academics/graduate-programs/graduate-handbook)
 
-Classes to consider:
+# Classes to consider
 
 - MSE 458 Polymer Physics (Spring) - intermediate, theoretical, HW, exam, term paper, good class to take if no prior knowledge on polymers, intermediate math skills needed, absolutely necessary for MatSE polymer qual exam 
 - MSE 450 Polymer Science & Engineering (Spring) - more introductory, practical focus 

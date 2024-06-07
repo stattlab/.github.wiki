@@ -1,8 +1,7 @@
 
-# Welcome! 
+# TODO
 
 [TODO list](TODO-And-Wishlist)
-
 
 # Welcome to the Statt Lab Manual!
 

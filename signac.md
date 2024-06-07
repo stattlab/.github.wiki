@@ -1,9 +1,10 @@
-# Signac: A workflow manager  
+
+Signac is a powerful workflow manager. 
 
 Signac webpage: <https://signac.io/> Documentation:
 <https://docs.signac.io/en/latest/>
 
-## Install signac  
+# Install signac  
 
 You will need hoomd and numpy to be already installed.
 
@@ -11,7 +12,7 @@ You will need hoomd and numpy to be already installed.
 conda install signac signac-flow
 ```
 
-## Simple tutorial  
+# Simple tutorial  
 
 First, we need to create the project in its own folder
 

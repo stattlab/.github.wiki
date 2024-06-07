@@ -1,5 +1,3 @@
-###### Install HOOMD-Blue  
-
 If you only want to run it and not modify it in any way:
 `conda install -c conda-forge hoomd # latest cpu/gpu version - should autodetect conda install -c conda-forge/label/cf201901 hoomd # install 2.9`
 

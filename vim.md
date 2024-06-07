@@ -1,4 +1,5 @@
-======= Useful Vim Stuff ====== To delete selected text on vim:
+
+To delete selected text on vim:
 
 `  - Press V for selection mode   
 `  - Select text by moving arrow keys  

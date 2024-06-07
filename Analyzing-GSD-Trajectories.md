@@ -1,7 +1,4 @@
-###### Helpful tools  
-
-=
-
+# Helpful tools 
 [Freud](https://freud.readthedocs.io/en/latest/index.html "wikilink")
 and [ MDAnalysis](https://www.mdanalysis.org/ "wikilink") are extremely
 useful python packages which can compute a wide range of properties from

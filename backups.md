@@ -1,5 +1,3 @@
-# Backups and other useful file transfer operations 
-
 Two main reasons for backups:
 
 - to protect against broken hardware  

@@ -1,4 +1,4 @@
-###### Timing Python Code  
+There are several choices to figure out how fast/slow your Python code is. 
 
 ### time.time()
 

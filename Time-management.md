@@ -1,7 +1,3 @@
-##### Time management  
-
-=
-
 How you manage your time is largely up to you, as long as you are
 productive and meet expectations. One important thing to realize is that
 in graduate school, your work plan is largely created by yourself and
