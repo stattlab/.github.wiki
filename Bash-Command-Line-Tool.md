@@ -12,4 +12,8 @@ You can also “chain” different commands, by piping (``|``) one output into t
 
 `ls . | grep .txt`
 
+``` 
+code 
+```
+
 ``ls .`` displays all files in the current (``.``) directory. This output is taken and given to ``grep``, which does pattern matching and only displays all files ending in ``.txt``. 
