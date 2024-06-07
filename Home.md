@@ -18,6 +18,7 @@ Todo:
  - Signac !! - Ashley, Tzortzis 
  - Snips?
  - Add Social life/ resources, mental health, to "General Guidelines" SSN, DMV (international students?)
+ - How to use VScode with the cluster - Brandon
 
 
 
