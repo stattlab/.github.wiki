@@ -3,11 +3,11 @@
 ### Welcome!
 
 ### Guidelines
-* [General Guidelines](https://github.com/stattlab/.github/wiki/General-Guidelines)
-
+* [General Guidelines](General-Guidelines)
 
 
 ### Coding
+* [Bash](Bash-Command-Line-Tool) 
 
 ### Simulations
 
