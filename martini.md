@@ -1,4 +1,4 @@
-Martini Force Field
+# Martini Force Field
 
 The Martini Force Field is a coarse grained (CG) force field used for
 modeling lipids and small molecules (primarily). Martini is currently on
