@@ -78,5 +78,5 @@ and go from there.
 ###### Additional Links  
 
 - Beginner friendly introduction: [https://www.codementor.io/@wbsimms/unit-testing-foundations-programming-beginners-du107q81d](https://www.codementor.io/@wbsimms/unit-testing-foundations-programming-beginners-du107q81d)\
-` *python unittest (used by hoomd and azplugins): [https://docs.python.org/3/library/unittest.html](https://docs.python.org/3/library/unittest.html)` [https://www.journaldev.com/15899/python-unittest-unit-test-example](https://www.journaldev.com/15899/python-unittest-unit-test-example)\
+- python unittest (used by hoomd and azplugins): [https://docs.python.org/3/library/unittest.html](https://docs.python.org/3/library/unittest.html)` [https://www.journaldev.com/15899/python-unittest-unit-test-example](https://www.journaldev.com/15899/python-unittest-unit-test-example)\
 - [https://www.guru99.com/unit-test-vs-integration-test.html](https://www.guru99.com/unit-test-vs-integration-test.html)

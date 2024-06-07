@@ -1,4 +1,4 @@
-###### Boundary Conditions  
+# Boundary Conditions  
 
 Periodic boundary conditions are essential in MD simulations, allowing
 the extension of a system to an infinite degree, by replicating the
@@ -18,7 +18,7 @@ trajectories of particles remain continuous. In case this condition is
 not satisfied, many errors can arise in calculation of specific
 properties, thermostatting of the system etc.
 
-###### SLLOD
+# SLLOD
 
 Under the effect of flow, and considering a specific type of flow, there
 are different types of boundary conditions, i.e. under shear
@@ -39,6 +39,3 @@ of flows in the book \"Nonequilibrium Molecular Dynamics:Theory,
 Algorithms and Applications\" by Todd and Daivis, available in the
 library of our group.
 
-```{=mediawiki}
-{{tag>[concepts]}}
-```

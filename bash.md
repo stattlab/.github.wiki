@@ -69,19 +69,19 @@ all files ending in *.txt*.
 - `*`awk`*` “Excel of the terminal” [http://www.grymoire.com/Unix/Awk.html](http://www.grymoire.com/Unix/Awk.html)\
 - `*`sed`*` “stream editor“ can do insertion, deletion, search, replace, supports regular expression, allows to perform complex pattern matching 
 - `*`grep`*` search for text using regular expressions (-n  display line numbers -R recursive search following symlinks --color color highlighting) Find outputs their path relative to where you ran find. Provides advanced “filters” and allows you to run commands on each of those files 
-` *`*`diff`*` and `*`gvimdiff`*` show differences between two files 
-` *`*`du -sh ``<directory>`{=html}`/*`*` list all files/folders in <directorywith their size in human readable format (-s sum -h human readable) 
-` *`*`du -h -d 1 | sort -h`*` list file sizes (including their content) in the directory in increasing order 
-` *`*`find ``<foldername>`{=html}` -type f -printf '%s %p\n' | sort -nr | head -10`*` find the 10 largest files in the directory ``<foldername>`{=html}` and print their size and names  
-` *`*`tail -n 10 -f ``<filename>`{=html}*` prints the last 10 lines to the terminal and updates the output (-f follow), useful for checking output of a running simulation  
-` *`*`wc`*` (counts words, newlines, or bytes of each input file, and outputs the result)  
-` *`*`ls . | grep .pdf | wc -l`*`counts number of pdf files in current directory 
-` *`*`tar -tf filename.tar.gz`*` show contents of tar archive without extracting it 
-` *`*`find . -type f -maxdepth 1 -size +100M -exec mv {} large_files/ \;`*` move all the files larger than 100MB to another folder (-100M for smaller)  
-` *`*`python3 my_script.py -i $(ls .)`*` to give the file(s) in the directory as input.`*`-i $(ls ./bonds*)`*` also possible.  
-` *`*`pwd | tr -d '\n'| xsel -ib`*` copy the current directory to the clipboard. Do `*`sudo apt install xsel`*` first 
-` *`*`awk 'FNR>1' file1.txt file2.txt file3.txt > merged.txt`*` merge .txt files into a single one except their first line  
-` *`*`python3 ~/scripts/plotter.py -i $(ls a160?_*energy* | grep -v 'a1601_0.energy.dat')`*` exclude a file (a1601) from the arguments. `
+- `*`diff`*` and `*`gvimdiff`*` show differences between two files 
+- `*`du -sh ``<directory>`{=html}`/*`*` list all files/folders in <directorywith their size in human readable format (-s sum -h human readable) 
+- `*`du -h -d 1 | sort -h`*` list file sizes (including their content) in the directory in increasing order 
+- `*`find ``<foldername>`{=html}` -type f -printf '%s %p\n' | sort -nr | head -10`*` find the 10 largest files in the directory ``<foldername>`{=html}` and print their size and names  
+- `*`tail -n 10 -f ``<filename>`{=html}*` prints the last 10 lines to the terminal and updates the output (-f follow), useful for checking output of a running simulation  
+- `*`wc`*` (counts words, newlines, or bytes of each input file, and outputs the result)  
+- `*`ls . | grep .pdf | wc -l`*`counts number of pdf files in current directory 
+- `*`tar -tf filename.tar.gz`*` show contents of tar archive without extracting it 
+- `*`find . -type f -maxdepth 1 -size +100M -exec mv {} large_files/ \;`*` move all the files larger than 100MB to another folder (-100M for smaller)  
+- `*`python3 my_script.py -i $(ls .)`*` to give the file(s) in the directory as input.`*`-i $(ls ./bonds*)`*` also possible.  
+- `*`pwd | tr -d '\n'| xsel -ib`*` copy the current directory to the clipboard. Do `*`sudo apt install xsel`*` first 
+- `*`awk 'FNR>1' file1.txt file2.txt file3.txt > merged.txt`*` merge .txt files into a single one except their first line  
+- `*`python3 ~/scripts/plotter.py -i $(ls a160?_*energy* | grep -v 'a1601_0.energy.dat')`*` exclude a file (a1601) from the arguments. `
 
 ###### Commands for \'finding things\'  
 
@@ -92,25 +92,25 @@ Project\' to find and trace variables/functions. For scripts that might
 be all over the place in different sub-folders or different projects,
 there are some bash command-line searches one can use:
 
-` *`*`grep -rni "string_you_want" /directory`*` search all the text files in the folder 'directory' and list all the lines with the word 'protein' in it (better than -rnw, don't use rnw) 
-` *`*`grep -rnw /directory -e protein`*` search all the text files in the folder 'directory' and list all the lines with the word 'protein' in it  
-` *`*`grep --include=\*.{c,h} -rnw '/path/to/somewhere/' -e "pattern"`*` same as above, but only in files ending with `*`.h`*` or `*`.c`*\
-` *`*`find . -type f -name "*wrong*" -exec mv {} wrongs/ \;`*` move all files containing 'wrong' in their file name to the folder 'wrongs'. 
+- `*`grep -rni "string_you_want" /directory`*` search all the text files in the folder 'directory' and list all the lines with the word 'protein' in it (better than -rnw, don't use rnw) 
+- `*`grep -rnw /directory -e protein`*` search all the text files in the folder 'directory' and list all the lines with the word 'protein' in it  
+- `*`grep --include=\*.{c,h} -rnw '/path/to/somewhere/' -e "pattern"`*` same as above, but only in files ending with `*`.h`*` or `*`.c`*\
+- `*`find . -type f -name "*wrong*" -exec mv {} wrongs/ \;`*` move all files containing 'wrong' in their file name to the folder 'wrongs'. 
 - `*`grep –include=\*.{hoomd,py} -rnw /Users/statt/ -e "import freud"`*` finds all hoomd and python scripts that include the package 'freud'. 
 -  `*`grep slurm-*.out -e 'error'`*` find all occurrences of the word 'error' in all slurm output files`
 
 ====== \'sysadmin\'-type command line tools =====
 
-` *`*`top -c`*`  displays currently running processes, interactive (check for CPU and RAM usage) 
-` *`*`kill -signalNumber -p ``<PID>`{=html}*` kills a running process (usually you can kill a process with CTRL +C in a terminal) signal Number can be: 9(kill) 15(terminate) 2(interrupt), …  
-` *`*`ps aux`*` shows all currently running processes as a list 
-` *System logs are stored in `*`/var/log/*`*\
-` *boot log: `*`journalctl -b`*\
-` *`*`nvidia-smi`*` shows graphics cards info if nvidia drivers are installed 
-` *`*`watch -n 0.5 nvidia-smi`*` gpu output refreshed every 0.5 second 
+- `*`top -c`*`  displays currently running processes, interactive (check for CPU and RAM usage) 
+- `*`kill -signalNumber -p ``<PID>`{=html}*` kills a running process (usually you can kill a process with CTRL +C in a terminal) signal Number can be: 9(kill) 15(terminate) 2(interrupt), …  
+- `*`ps aux`*` shows all currently running processes as a list 
+- System logs are stored in `*`/var/log/*`*\
+- boot log: `*`journalctl -b`*\
+- `*`nvidia-smi`*` shows graphics cards info if nvidia drivers are installed 
+- `*`watch -n 0.5 nvidia-smi`*` gpu output refreshed every 0.5 second 
 - `*`top -b -n 1000 -d 5 -p "65250" | grep "65250" > log.txt`*` prints the line of process with PID 65250 from top to a log file every 5 seconds 1000 times - useful for checking how much resources (RAM) a particular process uses 
-` *`*`xdg-open filename.pdf`*` open the pdf file with pdf viewer 
-` *`*`gpustat ----watch -i 1 &> gpu_usage.log`*`  + `*`bg`*` + `*`disown -h`*` to log the gpu usage of every second. (Need to install it before with `*`pip install gpustat`*`). To stop the log `*`kill $(ps aux | grep '[g]pustat' | awk '{print $2}')`*`  (for details : [https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex](https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex "wikilink")` ) useful to monitor "out of memory" hoomd simulations`
+- `*`xdg-open filename.pdf`*` open the pdf file with pdf viewer 
+- `*`gpustat ----watch -i 1 &> gpu_usage.log`*`  + `*`bg`*` + `*`disown -h`*` to log the gpu usage of every second. (Need to install it before with `*`pip install gpustat`*`). To stop the log `*`kill $(ps aux | grep '[g]pustat' | awk '{print $2}')`*`  (for details : [https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex](https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex "wikilink")` ) useful to monitor "out of memory" hoomd simulations`
 
 ###### terminal file editors  
 

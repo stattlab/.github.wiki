@@ -22,21 +22,21 @@
 
 #### Weekly individual meetings  
 
-` *Make a (rough) agenda. 
-` *Update on current status and recent progress. Discuss data and progress. Plan next steps. Strategize. 
-` *Take notes together in a shared Google Drive document. 
-` *Find a weekly time slot for these meetings that accommodates classes & other obligations (each term).`
+- Make a (rough) agenda. 
+- Update on current status and recent progress. Discuss data and progress. Plan next steps. Strategize. 
+- Take notes together in a shared Google Drive document. 
+- Find a weekly time slot for these meetings that accommodates classes & other obligations (each term).`
 
 #### Group meetings  
 
-` *Weekly group meetings: weekly progress updates, technical questions, logistics. 
-` *Weekly  joint group meetings with the Sing & Jackson groups: research update or literature review presented by one or two group members.`
+- Weekly group meetings: weekly progress updates, technical questions, logistics. 
+- Weekly  joint group meetings with the Sing & Jackson groups: research update or literature review presented by one or two group members.`
 
 #### Writing
 
 - For scientific paper writing see [here](literature_and_writing:write_paper "wikilink")`, and for posters [here](literature_and_writing:make_poster "wikilink")`. 
-` *Write in LaTeX (overleaf). (If a text is shorter than a page, e.g., abstracts, use Google Drive or Word.) 
-` *Track versions within (private!) GitHub repositories (only source files) or overleaf. Use line breaks between sentences to simplify editing.`
+- Write in LaTeX (overleaf). (If a text is shorter than a page, e.g., abstracts, use Google Drive or Word.) 
+- Track versions within (private!) GitHub repositories (only source files) or overleaf. Use line breaks between sentences to simplify editing.`
 
 #### Computing
 
@@ -102,9 +102,9 @@ When presenting:
 
 ==== Learning ==
 
-` *Don't worry, if there is anything that you feel you should know but don't, or if something takes longer than you thought it should. You are learning. 
-` *//"My expectations for myself have grown with my skill level, which means it doesn't necessarily get easier, or it doesn't necessarily feel like it gets easier but the product gets better for less work." Joshua Schimel // 
-` *Find the best time management strategies which work for you `
+- Don't worry, if there is anything that you feel you should know but don't, or if something takes longer than you thought it should. You are learning. 
+- //"My expectations for myself have grown with my skill level, which means it doesn't necessarily get easier, or it doesn't necessarily feel like it gets easier but the product gets better for less work." Joshua Schimel // 
+- Find the best time management strategies which work for you `
 
 ==== Awareness ==
 

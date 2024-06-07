@@ -31,13 +31,13 @@
 ###### Papers
 
 - Glass Transition Thermodynamics and Kinetics, Frank H. Stillinger and Pablo G. Debenedetti [link](http://www.annualreviews.org/doi/abs/10.1146/annurev-conmatphys-030212-184329 "wikilink")\
-` *Glass and Jamming Transitions, Gulio Biroli [link](https://link.springer.com/content/pdf/10.1007%2F978-3-0348-0084-6.pdf "wikilink")\
-` *Particle dynamics modeling methods for colloid suspensions, Dan S. Bolintineanu,Gary S. Grest,Jeremy B. Lechman,Flint Pierce,Steven J. Plimpton,P. Randall Schunk, Comp. Part. Mech. (2014) [link](http://link.springer.com/10.1007/s40571-014-0007-6 "wikilink")\
-` *Crystallization kinetics of colloidal model suspensions: recent achievements and new perspectives, Thomas Palberg,J Phys Condens Matter, 2014 [link](https://pubmed.ncbi.nlm.nih.gov/25035303/ "wikilink")\
-` *A Review on Polymer Crystallization Theories, Michael C. Zhang, Bao-Hua Guo and Jun Xu, Cystals, 2014 [link](http://www.mdpi.com/2073-4352/7/1/4 "wikilink")\
-` *A review of polymer simulation/theory multi-scale methods: Challenges in Multiscale Modeling of Polymer Dynamics,Ying Li,Brendan C. Abberton,Martin Kröger, and Wing Kam Liu,Polymers, 2013 [link](https://www.mdpi.com/2073-4360/5/2/751 "wikilink")\
-` *Polymer Conformation—A Pedagogical Review, Zhen-Gang Wang, Macromolecules, 2017, 50, 23, 9073–9114 [link](https://pubs.acs.org/doi/10.1021/acs.macromol.7b01518 "wikilink")\
-` *Modeling and Simulations of Polymers: A Roadmap, Thomas E. Gartner III and Arthi Jayaraman, Macromolecules 2019, 52, 3, 755–786 [link](https://pubs.acs.org/doi/full/10.1021%2Facs.macromol.8b01836 "wikilink")
+- Glass and Jamming Transitions, Gulio Biroli [link](https://link.springer.com/content/pdf/10.1007%2F978-3-0348-0084-6.pdf "wikilink")\
+- Particle dynamics modeling methods for colloid suspensions, Dan S. Bolintineanu,Gary S. Grest,Jeremy B. Lechman,Flint Pierce,Steven J. Plimpton,P. Randall Schunk, Comp. Part. Mech. (2014) [link](http://link.springer.com/10.1007/s40571-014-0007-6 "wikilink")\
+- Crystallization kinetics of colloidal model suspensions: recent achievements and new perspectives, Thomas Palberg,J Phys Condens Matter, 2014 [link](https://pubmed.ncbi.nlm.nih.gov/25035303/ "wikilink")\
+- A Review on Polymer Crystallization Theories, Michael C. Zhang, Bao-Hua Guo and Jun Xu, Cystals, 2014 [link](http://www.mdpi.com/2073-4352/7/1/4 "wikilink")\
+- A review of polymer simulation/theory multi-scale methods: Challenges in Multiscale Modeling of Polymer Dynamics,Ying Li,Brendan C. Abberton,Martin Kröger, and Wing Kam Liu,Polymers, 2013 [link](https://www.mdpi.com/2073-4360/5/2/751 "wikilink")\
+- Polymer Conformation—A Pedagogical Review, Zhen-Gang Wang, Macromolecules, 2017, 50, 23, 9073–9114 [link](https://pubs.acs.org/doi/10.1021/acs.macromol.7b01518 "wikilink")\
+- Modeling and Simulations of Polymers: A Roadmap, Thomas E. Gartner III and Arthi Jayaraman, Macromolecules 2019, 52, 3, 755–786 [link](https://pubs.acs.org/doi/full/10.1021%2Facs.macromol.8b01836 "wikilink")
 
 ##### Literature search tools  
 

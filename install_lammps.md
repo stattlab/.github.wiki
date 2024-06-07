@@ -99,6 +99,3 @@ Useful introduction to run the first simulation and understand input
 scripts/outputs :
 <https://icme.hpc.msstate.edu/mediawiki/index.php/LAMMPS_Polymer.html>
 
-```{=mediawiki}
-{{tag>[installation]}}
-```

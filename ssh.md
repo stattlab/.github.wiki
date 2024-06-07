@@ -1,4 +1,8 @@
-###### Connect to a remote desktop (or cluster) via ssh  
+# SSH 
+
+Remote connection to computers. 
+
+## Connect to a remote desktop (or cluster) via ssh  
 
 For connections to desktops inside of the University of Illinois
 network, VPN needs to be enabled and working. Follow the instructions
@@ -23,7 +27,7 @@ can try \'x-forwarding\', see
 [here](https://unix.stackexchange.com/questions/12755/how-to-forward-x-over-ssh-to-run-graphics-applications-remotely "wikilink")
 but it might be unstable/glitchy.
 
-##### Copy data from/to the remote computer  
+## Copy data from/to the remote computer  
 
 Use either
 [scp](http://manpages.ubuntu.com/manpages/trusty/man1/scp.1.html "wikilink")
@@ -64,7 +68,7 @@ terminal of the local computer will kill the running process. To avoid
 this, there are multiple ways of detaching or disowning the running
 process so that the terminal can be safely closed or disconnected.
 
-#### Option 1: nohup  
+### Option 1: nohup  
 
 =
 
@@ -72,7 +76,7 @@ process so that the terminal can be safely closed or disconnected.
 terminal, e.g. stdout goes into a file called *nohup.log*. Read more
 about nohup [here](https://ss64.com/bash/nohup.html "wikilink").
 
-#### Option 2: bg + disown  
+### Option 2: bg + disown  
 
 =
 
@@ -91,7 +95,7 @@ WARNING : If you are disowning a bash script starting with *mpirun*,
 CTRL-Z will stop it. Put *sleep 30* at the beginning and do the steps
 above in 30 seconds.
 
-#### Option 3: screen  
+### Option 3: screen  
 
 =
 

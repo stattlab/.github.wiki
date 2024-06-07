@@ -1,4 +1,4 @@
-###### Write a scientific paper  
+# Write a scientific paper  
 
 Gather all your results and sort them logically, which is not
 necessarily in the order you obtained them. Think about the main 2-4
@@ -30,16 +30,16 @@ General tips:
 - Show a first draft to someone else, get feedback on main messages, scope and flow early on 
 - Give it a working title, decide on actual title last 
 - Identify co-authors as early as possible. Consider all contributions and ask Antonia and senior authors for advice on composing the author list. Then, ask co-authors for permission to include them and iterate the paper draft with them when appropriate. 
-- Your aaffiliation is your department or program; Antonia's main affiliation is the MSE department. 
-` *Acknowledgements in papers cover helpful collaborators and funding attributions. For the latter, list your fellowships and ask Antonia for her input. 
-- Journals are selected by the target audience of a paper, the specific research field, and the expected impact of the findings. Important aspects to take into account are journal impact factor, open-access publishing policies, and your co-authors' opinion and guidance. (Beware of predatory open-access publishers.) 
+- Your affiliation is your department or program; Antonia's main affiliation is the MSE department. 
+- Acknowledgements in papers cover helpful collaborators and funding attributions. For the latter, list your fellowships and ask Antonia for her input. 
+- Journals are selected by the target audience of a paper, the specific research field, and the expected impact of the findings. Important aspects to take into account are journal impact factor, open-access publishing policies, and your co-authors' opinion and guidance. (Beware of predatory open-access publishers.) 
 - Use official journal abbreviations for citations (as given on journal websites or on Wikipedia).`
 
 Also check out the additional [resources
 below](literature_and_writing:write_paper#Resources "wikilink")
 \*\*before\*\* starting to write.
 
-###### LaTeX
+# LaTeX
 
 The online editor [Overleaf](https://www.overleaf.com/ "wikilink") is
 great to get started with LaTeX, alternatively, there are a bunch of
@@ -77,7 +77,7 @@ The simplest latex document looks like this: `<code latex>`{=html}
 
 `</code>`{=html}
 
-#### Equations in Latex  
+## Equations in Latex  
 
 Equations are just a matter of knowing the right commands, which can
 take some getting used to. For example, the LJ equation looks like this:
@@ -130,7 +130,7 @@ which renders to: \$\$ g\^{(n)}(\\mathbf {r} \_{1}\\,\\ldots
 U\_{N}}\\,\\mathrm {d} \\mathbf {r} \_{n+1}\\cdots \\mathrm {d} \\mathbf
 {r} \_{N} \$\$
 
-#### Figures in Latex  
+## Figures in Latex  
 
 Figures with figure captions can be created like this:
 `<code latex>`{=html} Aggregation rates for different shapes are shown
@@ -160,7 +160,7 @@ if chosen well, is more descriptive than a number.\*\* This principle
 works not only with figures, but also with tables, sections, pages,..
 anything that has a number essentially.
 
-#### Refrences in Latex  
+## Refrences in Latex  
 
 Refrences, ie. paper citations, are confusing. There are multiple
 different ways of doing it. Overleaf has a good help:
@@ -216,26 +216,25 @@ google scholar. Mendeley also has an export function for creating the
 biblatex references. Generally, the convention is to use
 *FirstauthorYear* to label the references.
 
-###### Formatting
+## Formatting
 
-` *Use the Oxford comma. 
-` *Typeset Latin phrases in italic (//e.g., i.e., via, etc.//). Follow //e.g.// and //i.e.// with a comma. 
-` *Follow mid-sentence periods (//e.g.,// in abbreviations or in initials) with a backslash n. 
-` *Use fonts with serifs in running text; fonts without serifs in titles or on slides. 
-` *Be mindful of your readers when you write, be educational, be clear. 
-` *Use colors to support readability of your data in plots, keep color-blindness in mind, and how it would look printed. 
-- [https://www.ece.ucdavis.edu/~jowens/commonerrors.html](https://www.ece.ucdavis.edu/~jowens/commonerrors.html)`  
-- Discussion on spacing: [https://tex.stackexchange.com/questions/5511/good-practice-on-spacing#comment8522_5518](https://tex.stackexchange.com/questions/5511/good-practice-on-spacing#comment8522_5518)\
-- `
+- Use the Oxford comma. 
+- Typeset Latin phrases in italic (//e.g., i.e., via, etc.//). Follow //e.g.// and //i.e.// with a comma. 
+- Follow mid-sentence periods (//e.g.,// in abbreviations or in initials) with a backslash n. 
+- Use fonts with serifs in running text; fonts without serifs in titles or on slides. 
+- Be mindful of your readers when you write, be educational, be clear. 
+- Use colors to support readability of your data in plots, keep color-blindness in mind, and how it would look printed. 
+- [https://www.ece.ucdavis.edu/~jowens/commonerrors.html](https://www.ece.ucdavis.edu/~jowens/commonerrors.html)
+- Discussion on spacing: [https://tex.stackexchange.com/questions/5511/good-practice-on-spacing#comment8522_5518](https://tex.stackexchange.com/questions/5511/good-practice-on-spacing#comment8522_5518) 
 
-###### Proofreading/Polishing
+## Proofreading/Polishing
 
-`  * Leave serious proofreading for a final draft 
-`  * Finding spelling mistakes: read your manuscript backwards, word for word. 
-`  * Check consistency of used acronyms, greek letters, definitions (include figure captions, labels, headers etc)   
-`  * Avoid too many acronyms `
+- Leave serious proofreading for a final draft 
+- Finding spelling mistakes: read your manuscript backwards, word for word. 
+- Check consistency of used acronyms, greek letters, definitions (include figure captions, labels, headers etc)   
+- Avoid too many acronyms `
 
-###### Resources
+## Resources
 
 - [Quick guide](https://spie.org/news/photonics-focus/janfeb-2020/how-to-write-a-scientific-paper "wikilink")` on how to structure/start writing and what order is useful. 
 - Dukes guide for [scientific writing](https://sites.duke.edu/scientificwriting/ "wikilink")` (comprehensive guide, focussed on bio) 
@@ -247,7 +246,7 @@ biblatex references. Generally, the convention is to use
 - [https://www.sciencedirect.com/science/article/pii/S1878764915001606](https://www.sciencedirect.com/science/article/pii/S1878764915001606)`  
 - `
 
-###### Where to publish?  
+## Where to publish?  
 
 Papers in our group often are published in those \"standard\" journals:
 
@@ -269,7 +268,7 @@ journals that reach the intended audience:
 - Fluids: Physical Review Fluids   
 - Computational methods: Computational Materials Science, Computer Physics Communications 
 - Tutorials, Best Practices, etc: [Living Journal of Computational Molecular Science](https://livecomsjournal.org/index.php/livecoms/index "wikilink")\
-- etc `
+- etc 
 
 Other journals to consider if something needs to be published:
 

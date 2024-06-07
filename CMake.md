@@ -1,4 +1,8 @@
-###### General cmake installation recipe  
+# CMake 
+
+CMake is a tool for compiling/installing software. It is commonly used (LAMMPS,HOOMD-Blue, etc).
+
+## General cmake installation recipe  
 
 Many programs and packages can be installed by the same general recipe:
 
@@ -11,14 +15,14 @@ Some examples can be found here:
 - Gromacs: [ installation guide](http://manual.gromacs.org/documentation/current/install-guide/index.html "wikilink")\
 - Ovito: [ installation guide ](https://www.ovito.org/docs/current/development.build_linux.php "wikilink")` `
 
-===== Download source code ====
+### Download source code
 
 The first step is to download the code. Usually, this has to be done
 only once, especially if *git* (see
 
 [`here](coding:git "wikilink")` for more details)) is involved. If the code is hosted on a github/gitlab/bitbucket page, it looks like this `*`git clone [https://url-to-code](https://url-to-code)*`. This downloads the source code and puts it in a new folder in the current directory. The folder name is usually the name of the repository or program, but can be changed by using `*`git clone [https://url-to-code](https://url-to-code)` ``<foldername>`{=html}*`. If the code isn't hosted anywhere, manual download of a tarball `*`.tar`*` or `*`.zip`*` can replace this step. Either way, the source code has to come from somewhere. `
 
-===== Compile the source code ====
+### Compile the source code 
 
 The details of how to compile a code strongly depend on the code.
 
@@ -68,7 +72,7 @@ typing *make `<target>`{=html}* in the terminal instead of the *g++
 manual, as each target has to be added depending on operating system,
 locations, paths, etc.
 
--   -   CMake\*\* is a generator of buildsystems, e.g. it adds a layer
+ CMake\*\* is a generator of buildsystems, e.g. it adds a layer
         above the Makefile. It can produce Makefiles, it can produce
         Ninja build files, it can produce KDEvelop or Xcode projects, it
         can produce Visual Studio solutions, depending on the code and
@@ -94,21 +98,21 @@ locations, paths, etc.
 
 `It can be somewhat difficult to remember all the potential flags, `*`ccmake .`*` (executed in the `*`build`*` folder) is a little tool which will provide a list of flags and their current set values. Both `*`cmake`*` and `*`make`*` are always executed in the `*`build`*` folder. Once this recipe is set up correctly,  a user does not need to remember or know details (like specific linking paths etc) about this process and can simply use the cmake flags to steer the compiler from the outside. `
 
-==== Testing the code ===
+### Testing the code 
 
 Modern code should come with some tests which can be executed to check
 that it compiled correctly. Often, *make test*, *make tests* or similar
 will run them. *test* here is what a //target// would be for a normal
 Makefile.
 
-==== Installing the code ===
+### Installing the code 
 
 The last step is installing the code, after it got compiled correctly.
 *make install*, again *install* is the //target//. This is usually
 pretty fast, it is //just// copying the executable (and potentially
 other things) to the right folder.
 
-===== When to execute what part of the recipe ====
+### When to execute what part of the recipe
 
 Sometimes it can be difficult to know that to execute when.
 
@@ -156,6 +160,3 @@ for some reason, git can be used to recover the file or state of the
 code. Depending on the severity it can also be really useful to
 re-execute the *cmake -D flags* step.
 
-```{=mediawiki}
-{{tag>[installation]}}
-```

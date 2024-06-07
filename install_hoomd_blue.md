@@ -278,9 +278,9 @@ things it did not find. Have a look, try to install missing things, or
 adjust the flags to make it find the right thing. Often this is related
 to the cmake flags:
 
-` *`*`PYTHON_EXECUTABLE`*\
-` *`*`ENABLE_CUDA`*\
-` *`*`ENABLE_MPI`*
+- `*`PYTHON_EXECUTABLE`*\
+- `*`ENABLE_CUDA`*\
+- `*`ENABLE_MPI`*
 
 Warning: Hoomd-3 has changed most cmake flags.
 

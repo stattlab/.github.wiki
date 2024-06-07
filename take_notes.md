@@ -6,7 +6,7 @@ into coherent explanations of your approach and fndings, and reliably
 condense them into knowledge. At least the following components of your
 work should easily be covered by the notes you are taking:
 
-` *commenting code (to make your scripts and algorithms understandable to your colleagues and your future self ) 
+- commenting code (to make your scripts and algorithms understandable to your colleagues and your future self ) 
 - documenting simulations (to track which variations of a computer experiments you have attempted, and how you created the data that you are using; essential to plan future simulations, and to write papers and your dissertation about your data) 
 - documenting daily / weekly activities and progress (to facilitate progress tracking and assure yourself that you have done your work, even if not all your approaches and attempts will be successful; also helps with improving your intuition of how long certain tasks take, for time and project management purposes)`
 
