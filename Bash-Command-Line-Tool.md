@@ -12,7 +12,7 @@ You can also “chain” different commands, by piping (``|``) one output into t
 
 `ls . | grep .txt`
 
-``` 
+```python 
 code
 for i in k:
    print(i)
