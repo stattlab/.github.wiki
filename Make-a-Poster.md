@@ -1,4 +1,3 @@
-# Make a scientific poster  
 
 Less text is more. Big font size, clear, simple. Consistent style is
 very important.
