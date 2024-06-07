@@ -42,11 +42,11 @@ initalize
 
 `   snapshot = hoomd.data.make_snapshot( N=2, particle_types=['A'], box=data.boxdim(L=10))`
 
-`   snapshot.particles.position[0]=(0,0,4)`\
+`   snapshot.particles.position[0]=(0,0,4) 
 `   snapshot.particles.position[1]=(0,0,-4)`
 
-`   snapshot.particles.velocity[:]=np.random.normal(0,np.sqrt(1.0),size=(2,3))`\
-`   snapshot.particles.velocity[:] -= np.average(snapshot.particles.velocity,axis=0)`\
+`   snapshot.particles.velocity[:]=np.random.normal(0,np.sqrt(1.0),size=(2,3)) 
+`   snapshot.particles.velocity[:] -= np.average(snapshot.particles.velocity,axis=0) 
 `   system = hoomd.init.read_snapshot(snapshot)`
 
 else: \# restart file exists - read it
@@ -117,5 +117,5 @@ of the trajectory can be used for restarting, too.
 
 ###### Future reading {#future_reading}
 
-` * `[`https://lammps.sandia.gov/doc/Howto_restart.html`](https://lammps.sandia.gov/doc/Howto_restart.html)\
-` * `[`https://hoomd-blue.readthedocs.io/en/stable/restartable-jobs.html`](https://hoomd-blue.readthedocs.io/en/stable/restartable-jobs.html)
+- [https://lammps.sandia.gov/doc/Howto_restart.html](https://lammps.sandia.gov/doc/Howto_restart.html)\
+- [https://hoomd-blue.readthedocs.io/en/stable/restartable-jobs.html](https://hoomd-blue.readthedocs.io/en/stable/restartable-jobs.html)

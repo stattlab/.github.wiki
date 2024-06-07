@@ -39,40 +39,40 @@ Pseudocode for calculating the pcf from an MD simulation:
 `<code python>`{=html} def calc_pair_corr(coords, sigma, rmax, nbins,
 L):
 
-`   '''Calculate and return the pair correlation function `\
-`      as a histogram.   `\
-`      args:`\
-`          coords: N by 3 array of particle coordinates`\
-`          sigma: particle diameter`\
-`          rmax: maximum radial coordinate for g(r)`\
-`          nbins: number of histogram bins`\
-`          L: length of cubic box`\
-`      returns:`\
-`          g: nbins by 1 pair correlation function`\
-`      There are easier, more efficient ways of doing this `\
-`      (see np.histogram) but this simple pseudocode is`\
-`      written for illustrative purposes. `\
-`   '''`\
-`   N = len(coords)      # particle number`\
-`   dr = rmax / nbins    # histogram bin width`\
-`   rho = N / L**3       # particle number density`\
-`   g = []               # pair correlation function`\
-`   `\
-`   for r in np.linspace(sigma, rmax, nbins+1)[:-1]:`\
-`       total = 0`\
-`       for vec in coords:`\
-`           distances = np.linalg.norm(minimum_image(coords - vec, 1.0), axis=-1) `\
-`           # find distances of other particles from given particle `\
-`           # (remembering the minimum image convention!)`\
-`           `\
-`           total += ((r <= distances) & (distances < r + dr)).sum()              `\
-`           # count how many are within [r, r+dr] of given particle`\
-`           `\
-`       V_shell = (4/3) * np.pi * ((r + dr)**3 - r**3) # spherical shell volume`\
-`       total = total / (rho * V_shell * N)            # normalization `\
-`       `\
-`       g.append(total)`\
-`       `\
+`   '''Calculate and return the pair correlation function  
+`      as a histogram.    
+`      args: 
+`          coords: N by 3 array of particle coordinates 
+`          sigma: particle diameter 
+`          rmax: maximum radial coordinate for g(r) 
+`          nbins: number of histogram bins 
+`          L: length of cubic box 
+`      returns: 
+`          g: nbins by 1 pair correlation function 
+`      There are easier, more efficient ways of doing this  
+`      (see np.histogram) but this simple pseudocode is 
+`      written for illustrative purposes.  
+`   ''' 
+`   N = len(coords)      # particle number 
+`   dr = rmax / nbins    # histogram bin width 
+`   rho = N / L**3       # particle number density 
+`   g = []               # pair correlation function 
+`    
+`   for r in np.linspace(sigma, rmax, nbins+1)[:-1]: 
+`       total = 0 
+`       for vec in coords: 
+`           distances = np.linalg.norm(minimum_image(coords - vec, 1.0), axis=-1)  
+`           # find distances of other particles from given particle  
+`           # (remembering the minimum image convention!) 
+`            
+`           total += ((r <= distances) & (distances < r + dr)).sum()               
+`           # count how many are within [r, r+dr] of given particle 
+`            
+`       V_shell = (4/3) * np.pi * ((r + dr)**3 - r**3) # spherical shell volume 
+`       total = total / (rho * V_shell * N)            # normalization  
+`        
+`       g.append(total) 
+`        
 `   return np.array(g)`
 
 `</code>`{=html}
@@ -94,10 +94,10 @@ rdf = freud.density.RDF(bins=bins, r_max=args.max)
 
 for f in frames_to_take:
 
-`   # sys write out statements `\
-`   frame = trajectory[int(f)]`\
-`   points=frame.particles.position`\
-`   box = frame.configuration.box`\
+`   # sys write out statements  
+`   frame = trajectory[int(f)] 
+`   points=frame.particles.position 
+`   box = frame.configuration.box 
 `   rdf.compute(system=(box, points), reset=False)`
 
 np.savetxt(args.output_file,
@@ -112,20 +112,20 @@ Here\'s an implementation using np.histogram and scipy.spatial.distance:
 def calc_pair_corr_hist(coords, sigma, rmax, nbins, L):
 
 `   `**`Same as above but uses np.histogram`**\
-`   N = len(coords)      # particle number`\
-`   dr = rmax / nbins    # histogram bin width`\
-`   rho = N / L**3       # particle number density`\
-`   g = []               # pair correlation function`\
-`   `\
-`   # problem is to convert an N by 3 coordinate list into`\
-`   # an N(N-1)/2 by 1 list of pairwise distances. This is easily `\
-`   # done with scipy.spatial.distance.pdist`\
-`   `\
-`   from scipy.spatial.distance import pdist`\
-`   histogram = np.histogram(pdist(coords), bins=nbins, range=(0, nbins*dr))`\
-`   r = (histogram[1] + dr/2)[:-1] # centers of the bins`\
-`   r_shell_Vols = (4 * np.pi / 3) * ((r + dr/2)**3 - (r - dr/2)**3)`\
-`   hi_r = rho * r_shell_Vols`\
+`   N = len(coords)      # particle number 
+`   dr = rmax / nbins    # histogram bin width 
+`   rho = N / L**3       # particle number density 
+`   g = []               # pair correlation function 
+`    
+`   # problem is to convert an N by 3 coordinate list into 
+`   # an N(N-1)/2 by 1 list of pairwise distances. This is easily  
+`   # done with scipy.spatial.distance.pdist 
+`    
+`   from scipy.spatial.distance import pdist 
+`   histogram = np.histogram(pdist(coords), bins=nbins, range=(0, nbins*dr)) 
+`   r = (histogram[1] + dr/2)[:-1] # centers of the bins 
+`   r_shell_Vols = (4 * np.pi / 3) * ((r + dr/2)**3 - (r - dr/2)**3) 
+`   hi_r = rho * r_shell_Vols 
 `   return 2 * histogram[0] / hi_r / (N - 1)`
 
 `</code>`{=html}
@@ -214,21 +214,21 @@ bond_dist_avg_hist = \[\]
 
 for f in frames_to_take:
 
-`   sys.stdout.write("\rCurrent frame %3d/%3d"%(f,N_frames))`\
-`   sys.stdout.flush()`\
-`   frame = trajectory[int(f)]`\
-`   box = frame.configuration.box`\
+`   sys.stdout.write("\rCurrent frame %3d/%3d"%(f,N_frames)) 
+`   sys.stdout.flush() 
+`   frame = trajectory[int(f)] 
+`   box = frame.configuration.box 
 `   bonds = frame.bonds.group`
 
-`   bond_distances = np.linalg.norm(my_disp_in_box(\`\
-`                     frame.particles.position[bonds[:,1]] - \`\
-`                     frame.particles.position[bonds[:,0]], \`\
-`                     frame.configuration.box[0:3]), axis=-1) # my_disp_in_box implements MIC`\
-`   bond_dist_hist, bin_edges = np.histogram(\`\
-`                   bond_distances, bins=args.num_bins)`\
-`   bond_dist_hist = bond_dist_hist / np.sum(bond_dist_hist) # normalizes density to unity `\
-`   bin_centers = (bin_edges[1:] + bin_edges[:-1]) / 2`\
-`   shellVols = (4 * np.pi / 3) * (bin_edges[1:]**3 - bin_edges[:-1]**3)`\
+`   bond_distances = np.linalg.norm(my_disp_in_box(\ 
+`                     frame.particles.position[bonds[:,1]] - \ 
+`                     frame.particles.position[bonds[:,0]], \ 
+`                     frame.configuration.box[0:3]), axis=-1) # my_disp_in_box implements MIC 
+`   bond_dist_hist, bin_edges = np.histogram(\ 
+`                   bond_distances, bins=args.num_bins) 
+`   bond_dist_hist = bond_dist_hist / np.sum(bond_dist_hist) # normalizes density to unity  
+`   bin_centers = (bin_edges[1:] + bin_edges[:-1]) / 2 
+`   shellVols = (4 * np.pi / 3) * (bin_edges[1:]**3 - bin_edges[:-1]**3) 
 `   bond_dist_avg_hist.append(bond_dist_hist / shellVols)`
 
 bond_dist_avg_hist = np.array(bond_dist_avg_hist)
@@ -246,8 +246,8 @@ bond_len_hist\") `</code>`{=html}
 
 ##### References
 
-` - D. Keffer, Structural Properties from Molecular Dynamics Simulation. MSE 614, Dept. of Materials Science & Engineering, University of Tennessee, Knoxville TN.`\
-` - Dror, Ron. Energy functions and their relationship to molecular conformation. CS/CME/BioE/Biophys/BMI 279, Stanford University, Stanford CA. Sept. 22 and 24, 2020 `\
-` - Sukhomlinov, Sergey V.; Müser, Martin H.  (2017). Determination of accurate, mean bond      lengths from radial distribution functions. The Journal of Chemical Physics, 146(2),            024506–. `[`doi:10.1063/1.4973804`](doi:10.1063/1.4973804)`  `\
-` - Allen, Michael P., and Dominic J. Tildesley. Computer Simulation of Liquids. 2017.`\
-` - `[`http://www.physics.emory.edu/faculty/weeks//idl/gofr.html`](http://www.physics.emory.edu/faculty/weeks//idl/gofr.html)
+` - D. Keffer, Structural Properties from Molecular Dynamics Simulation. MSE 614, Dept. of Materials Science & Engineering, University of Tennessee, Knoxville TN. 
+` - Dror, Ron. Energy functions and their relationship to molecular conformation. CS/CME/BioE/Biophys/BMI 279, Stanford University, Stanford CA. Sept. 22 and 24, 2020  
+` - Sukhomlinov, Sergey V.; Müser, Martin H.  (2017). Determination of accurate, mean bond      lengths from radial distribution functions. The Journal of Chemical Physics, 146(2),            024506–. [doi:10.1063/1.4973804](doi:10.1063/1.4973804)`   
+` - Allen, Michael P., and Dominic J. Tildesley. Computer Simulation of Liquids. 2017. 
+` - [http://www.physics.emory.edu/faculty/weeks//idl/gofr.html](http://www.physics.emory.edu/faculty/weeks//idl/gofr.html)

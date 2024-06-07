@@ -7,7 +7,7 @@ package options are here:
 
 In general, it follows the very same (git) recipe for any installation:
 
-`cd programs/ git clone `[`https://github.com/lammps/lammps.git`](https://github.com/lammps/lammps.git)` cd lammps/ mkdir build cd build/ cmake ../cmake -DCMAKE_INSTALL_PREFIX="~/Programs/lammps-19Sep2019" -DPKG_MOLECULE=yes -DPKG_OPT=yes make install`
+`cd programs/ git clone [https://github.com/lammps/lammps.git](https://github.com/lammps/lammps.git)` cd lammps/ mkdir build cd build/ cmake ../cmake -DCMAKE_INSTALL_PREFIX="~/Programs/lammps-19Sep2019" -DPKG_MOLECULE=yes -DPKG_OPT=yes make install`
 
 Lammps stores its cmake files NOT in the main directory but in a
 subdirectory called *cmake*, so *../cmake* has to be used to tell cmake
@@ -43,9 +43,9 @@ Even though installation and cmake outputs seem normal *mpirun -np 4*
 may run 4 of the same simulation instead of parallelizing the same
 simulation by 4. If that is the case below can be the solution:
 
-` * Remove the current lammps build `\
-` * Reinstall/install open-MPI with `*`sudo apt-get install openmpi-bin libopenmpi-dev`*` `\
-` * Rebuild lammps as before `
+- Remove the current lammps build  
+- Reinstall/install open-MPI with `*`sudo apt-get install openmpi-bin libopenmpi-dev`*`  
+- Rebuild lammps as before `
 
 ========= Run lammps =========
 

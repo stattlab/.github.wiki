@@ -24,16 +24,16 @@ makes sense.
 
 General tips:
 
-` * Write what you mean, plain, short sentences `\
-` * It's easier to edit bad text than to write good text right away`\
-` * Often starting in the middle is easier than at the beginning`\
-` * Show a first draft to someone else, get feedback on main messages, scope and flow early on`\
-` * Give it a working title, decide on actual title last`\
-` * Identify co-authors as early as possible. Consider all contributions and ask Antonia and senior authors for advice on composing the author list. Then, ask co-authors for permission to include them and iterate the paper draft with them when appropriate.`\
-` * Your aaffiliation is your department or program; Antonia's main affiliation is the MSE department.`\
-` *Acknowledgements in papers cover helpful collaborators and funding attributions. For the latter, list your fellowships and ask Antonia for her input.`\
-` * Journals are selected by the target audience of a paper, the specific research field, and the expected impact of the findings. Important aspects to take into account are journal impact factor, open-access publishing policies, and your co-authors' opinion and guidance. (Beware of predatory open-access publishers.)`\
-` * Use official journal abbreviations for citations (as given on journal websites or on Wikipedia).`
+- Write what you mean, plain, short sentences  
+- It's easier to edit bad text than to write good text right away 
+- Often starting in the middle is easier than at the beginning 
+- Show a first draft to someone else, get feedback on main messages, scope and flow early on 
+- Give it a working title, decide on actual title last 
+- Identify co-authors as early as possible. Consider all contributions and ask Antonia and senior authors for advice on composing the author list. Then, ask co-authors for permission to include them and iterate the paper draft with them when appropriate. 
+- Your aaffiliation is your department or program; Antonia's main affiliation is the MSE department. 
+` *Acknowledgements in papers cover helpful collaborators and funding attributions. For the latter, list your fellowships and ask Antonia for her input. 
+- Journals are selected by the target audience of a paper, the specific research field, and the expected impact of the findings. Important aspects to take into account are journal impact factor, open-access publishing policies, and your co-authors' opinion and guidance. (Beware of predatory open-access publishers.) 
+- Use official journal abbreviations for citations (as given on journal websites or on Wikipedia).`
 
 Also check out the additional [resources
 below](literature_and_writing:write_paper#Resources "wikilink")
@@ -60,10 +60,10 @@ thesis.](https://www.amherst.edu/system/files/latextips.pdf "wikilink")
 
 Overleaf has a really good help overall as well, for example:
 
-` * References: `[`https://www.overleaf.com/learn/latex/Bibliography_management_with_biblatex`](https://www.overleaf.com/learn/latex/Bibliography_management_with_biblatex)\
-` * Images: `[`https://www.overleaf.com/learn/latex/Inserting_Images`](https://www.overleaf.com/learn/latex/Inserting_Images)\
-` * Equations: `[`https://www.overleaf.com/learn/latex/Aligning_equations_with_amsmath`](https://www.overleaf.com/learn/latex/Aligning_equations_with_amsmath)\
-` * ...`
+- References: [https://www.overleaf.com/learn/latex/Bibliography_management_with_biblatex](https://www.overleaf.com/learn/latex/Bibliography_management_with_biblatex)\
+- Images: [https://www.overleaf.com/learn/latex/Inserting_Images](https://www.overleaf.com/learn/latex/Inserting_Images)\
+- Equations: [https://www.overleaf.com/learn/latex/Aligning_equations_with_amsmath](https://www.overleaf.com/learn/latex/Aligning_equations_with_amsmath)\
+- ...`
 
 The simplest latex document looks like this: `<code latex>`{=html}
 
@@ -104,10 +104,10 @@ Greek letters are usually available in math/equation mode and are simply
 their name with a *\\* in front, e.g. *\$\\sigma\$*, turns into
 \$\\sigma\$.
 
-` * See here for a quick sheet with important equations: `[`https://mirror.mwt.me/ctan/info/undergradmath/undergradmath.pdf`](https://mirror.mwt.me/ctan/info/undergradmath/undergradmath.pdf)` `\
-` * Symbols: `[`http://tug.ctan.org/info/symbols/comprehensive/symbols-a4.pdf`](http://tug.ctan.org/info/symbols/comprehensive/symbols-a4.pdf)\
-` * (more fun for symbols: draw them! `[`https://detexify.kirelabs.org/classify.html`](https://detexify.kirelabs.org/classify.html)`)`\
-` * `[`https://www.overleaf.com/learn/latex/Mathematical_expressions`](https://www.overleaf.com/learn/latex/Mathematical_expressions)
+- See here for a quick sheet with important equations: [https://mirror.mwt.me/ctan/info/undergradmath/undergradmath.pdf](https://mirror.mwt.me/ctan/info/undergradmath/undergradmath.pdf)`  
+- Symbols: [http://tug.ctan.org/info/symbols/comprehensive/symbols-a4.pdf](http://tug.ctan.org/info/symbols/comprehensive/symbols-a4.pdf)\
+- (more fun for symbols: draw them! [https://detexify.kirelabs.org/classify.html](https://detexify.kirelabs.org/classify.html)`) 
+- [https://www.overleaf.com/learn/latex/Mathematical_expressions](https://www.overleaf.com/learn/latex/Mathematical_expressions)
 
 You can copy most equations from wikipedia pages and get the LaTeX code,
 there is just a bit of additional junk surrounding them (directly copy
@@ -138,9 +138,9 @@ in fig.\~\\ref{fig:label}. As visible, the cube aggregates\...
 
 \\begin{figure}
 
-`   \centering`\
-`   \includegraphics{figure.pdf}`\
-`   \caption{Figure caption for figure}`\
+`   \centering 
+`   \includegraphics{figure.pdf} 
+`   \caption{Figure caption for figure} 
 `   \label{fig:label}`
 
 \\end{figure}
@@ -186,27 +186,27 @@ items.
 *sample.bib* needs to contain the references: `<code latex>`{=html}
 \@article{einstein,
 
-`   author = "Albert Einstein",`\
-`   title = "{Zur Elektrodynamik bewegter K{\"o}rper}. ({German})`\
-`   [{On} the electrodynamics of moving bodies]",`\
-`   journal = "Annalen der Physik",`\
-`   volume = "322",`\
-`   number = "10",`\
-`   pages = "891--921",`\
-`   year = "1905",`\
-`   DOI = "`[`http://dx.doi.org/10.1002/andp.19053221004`](http://dx.doi.org/10.1002/andp.19053221004)`",`\
+`   author = "Albert Einstein", 
+`   title = "{Zur Elektrodynamik bewegter K{\"o}rper}. ({German}) 
+`   [{On} the electrodynamics of moving bodies]", 
+`   journal = "Annalen der Physik", 
+`   volume = "322", 
+`   number = "10", 
+`   pages = "891--921", 
+`   year = "1905", 
+`   DOI = "[http://dx.doi.org/10.1002/andp.19053221004](http://dx.doi.org/10.1002/andp.19053221004)`", 
 `   keywords = "physics"`
 
 }
 
 \@book{dirac,
 
-`   title = {The Principles of Quantum Mechanics},`\
-`   author = {Paul Adrien Maurice Dirac},`\
-`   isbn = {9780198520115},`\
-`   series = {International series of monographs on physics},`\
-`   year = {1981},`\
-`   publisher = {Clarendon Press},`\
+`   title = {The Principles of Quantum Mechanics}, 
+`   author = {Paul Adrien Maurice Dirac}, 
+`   isbn = {9780198520115}, 
+`   series = {International series of monographs on physics}, 
+`   year = {1981}, 
+`   publisher = {Clarendon Press}, 
 `   keywords = {physics}`
 
 } `</code>`{=html}
@@ -218,61 +218,61 @@ biblatex references. Generally, the convention is to use
 
 ###### Formatting
 
-` *Use the Oxford comma.`\
-` *Typeset Latin phrases in italic (//e.g., i.e., via, etc.//). Follow //e.g.// and //i.e.// with a comma.`\
-` *Follow mid-sentence periods (//e.g.,// in abbreviations or in initials) with a backslash n.`\
-` *Use fonts with serifs in running text; fonts without serifs in titles or on slides.`\
-` *Be mindful of your readers when you write, be educational, be clear.`\
-` *Use colors to support readability of your data in plots, keep color-blindness in mind, and how it would look printed.`\
-` * `[`https://www.ece.ucdavis.edu/~jowens/commonerrors.html`](https://www.ece.ucdavis.edu/~jowens/commonerrors.html)` `\
-` * Discussion on spacing: `[`https://tex.stackexchange.com/questions/5511/good-practice-on-spacing#comment8522_5518`](https://tex.stackexchange.com/questions/5511/good-practice-on-spacing#comment8522_5518)\
-` * `
+` *Use the Oxford comma. 
+` *Typeset Latin phrases in italic (//e.g., i.e., via, etc.//). Follow //e.g.// and //i.e.// with a comma. 
+` *Follow mid-sentence periods (//e.g.,// in abbreviations or in initials) with a backslash n. 
+` *Use fonts with serifs in running text; fonts without serifs in titles or on slides. 
+` *Be mindful of your readers when you write, be educational, be clear. 
+` *Use colors to support readability of your data in plots, keep color-blindness in mind, and how it would look printed. 
+- [https://www.ece.ucdavis.edu/~jowens/commonerrors.html](https://www.ece.ucdavis.edu/~jowens/commonerrors.html)`  
+- Discussion on spacing: [https://tex.stackexchange.com/questions/5511/good-practice-on-spacing#comment8522_5518](https://tex.stackexchange.com/questions/5511/good-practice-on-spacing#comment8522_5518)\
+- `
 
 ###### Proofreading/Polishing
 
-`  * Leave serious proofreading for a final draft`\
-`  * Finding spelling mistakes: read your manuscript backwards, word for word.`\
-`  * Check consistency of used acronyms, greek letters, definitions (include figure captions, labels, headers etc)  `\
+`  * Leave serious proofreading for a final draft 
+`  * Finding spelling mistakes: read your manuscript backwards, word for word. 
+`  * Check consistency of used acronyms, greek letters, definitions (include figure captions, labels, headers etc)   
 `  * Avoid too many acronyms `
 
 ###### Resources
 
-` * `[`Quick guide`](https://spie.org/news/photonics-focus/janfeb-2020/how-to-write-a-scientific-paper "wikilink")` on how to structure/start writing and what order is useful.`\
-` * Dukes guide for `[`scientific writing`](https://sites.duke.edu/scientificwriting/ "wikilink")` (comprehensive guide, focussed on bio)`\
-` * `[`Common mistakes`](https://www.annaclemens.com/blog/introduction-section-scientific-paper-article "wikilink")` to avoid in introductions`\
-` * `[` Whitesides' Group: Writing a Paper`](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767 "wikilink")\
-` * `[`General tips`](https://www.americanscientist.org/blog/the-long-view/the-science-of-scientific-writing "wikilink")\
-` * `[`Novelist guide to writing a scientific paper`](https://www.nature.com/articles/d41586-019-02918-5 "wikilink")\
-` * `[`https://mcneilgroup.chem.lsa.umich.edu/wp-content/uploads/2020/04/How-to-Write-a-Paper-April-2020.pdf`](https://mcneilgroup.chem.lsa.umich.edu/wp-content/uploads/2020/04/How-to-Write-a-Paper-April-2020.pdf)\
-` * `[`https://www.sciencedirect.com/science/article/pii/S1878764915001606`](https://www.sciencedirect.com/science/article/pii/S1878764915001606)` `\
-` * `
+- [Quick guide](https://spie.org/news/photonics-focus/janfeb-2020/how-to-write-a-scientific-paper "wikilink")` on how to structure/start writing and what order is useful. 
+- Dukes guide for [scientific writing](https://sites.duke.edu/scientificwriting/ "wikilink")` (comprehensive guide, focussed on bio) 
+- [Common mistakes](https://www.annaclemens.com/blog/introduction-section-scientific-paper-article "wikilink")` to avoid in introductions 
+- [ Whitesides' Group: Writing a Paper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767 "wikilink")\
+- [General tips](https://www.americanscientist.org/blog/the-long-view/the-science-of-scientific-writing "wikilink")\
+- [Novelist guide to writing a scientific paper](https://www.nature.com/articles/d41586-019-02918-5 "wikilink")\
+- [https://mcneilgroup.chem.lsa.umich.edu/wp-content/uploads/2020/04/How-to-Write-a-Paper-April-2020.pdf](https://mcneilgroup.chem.lsa.umich.edu/wp-content/uploads/2020/04/How-to-Write-a-Paper-April-2020.pdf)\
+- [https://www.sciencedirect.com/science/article/pii/S1878764915001606](https://www.sciencedirect.com/science/article/pii/S1878764915001606)`  
+- `
 
 ###### Where to publish? {#where_to_publish}
 
 Papers in our group often are published in those \"standard\" journals:
 
-` * `[`Soft Matter`](https://pubs.rsc.org/en/journals/journalissues/sm#!recentarticles&adv "wikilink")`, Impact Factor ~4 `\
-` * `[`Jounral of Chemical Physics`](https://aip.scitation.org/journal/jcp "wikilink")`, Impact Factor ~3.5`\
-` * `[` ACS Polymers Au `](https://pubs.acs.org/journal/apaccd "wikilink")
+- [Soft Matter](https://pubs.rsc.org/en/journals/journalissues/sm#!recentarticles&adv "wikilink")`, Impact Factor ~4  
+- [Jounral of Chemical Physics](https://aip.scitation.org/journal/jcp "wikilink")`, Impact Factor ~3.5 
+- [ ACS Polymers Au ](https://pubs.acs.org/journal/apaccd "wikilink")
 
 If it\'s an experimental collaboration or very \"shiny\", the following
 can be considered:
 
-` * `[` Macromolecules`](https://pubs.acs.org/journal/mamobx "wikilink")`, Impact factor ~ 6 `\
-` * `[` ACS Macro Letters`](https://pubs.acs.org/journal/amlccd "wikilink")`, Impact factor ~ 7`\
-` * `[` Physical review letters `](https://journals.aps.org/prl/about "wikilink")`, Impact factor ~ 10`\
-` * Nature, Science etc.`
+- [ Macromolecules](https://pubs.acs.org/journal/mamobx "wikilink")`, Impact factor ~ 6  
+- [ ACS Macro Letters](https://pubs.acs.org/journal/amlccd "wikilink")`, Impact factor ~ 7 
+- [ Physical review letters ](https://journals.aps.org/prl/about "wikilink")`, Impact factor ~ 10 
+- Nature, Science etc.`
 
 If it is intended for a specific audience/research field, there are
 journals that reach the intended audience:
 
-` * Fluids: Physical Review Fluids  `\
-` * Computational methods: Computational Materials Science, Computer Physics Communications`\
-` * Tutorials, Best Practices, etc: `[`Living Journal of Computational Molecular Science`](https://livecomsjournal.org/index.php/livecoms/index "wikilink")\
-` * etc `
+- Fluids: Physical Review Fluids   
+- Computational methods: Computational Materials Science, Computer Physics Communications 
+- Tutorials, Best Practices, etc: [Living Journal of Computational Molecular Science](https://livecomsjournal.org/index.php/livecoms/index "wikilink")\
+- etc `
 
 Other journals to consider if something needs to be published:
 
-` * `[`Phys Rev E `](https://journals.aps.org/pre/about "wikilink")`, Impact factor ~ 3`\
-` * `[`Journal of Physics: Condensed Matter`](https://iopscience.iop.org/journal/0953-8984 "wikilink")`, Impact factor ~ 3`\
-` * `[` Molecular Physics`](https://www.tandfonline.com/journals/tmph20 "wikilink")`, Impact factor ~2`
+- [Phys Rev E ](https://journals.aps.org/pre/about "wikilink")`, Impact factor ~ 3 
+- [Journal of Physics: Condensed Matter](https://iopscience.iop.org/journal/0953-8984 "wikilink")`, Impact factor ~ 3 
+- [ Molecular Physics](https://www.tandfonline.com/journals/tmph20 "wikilink")`, Impact factor ~2`

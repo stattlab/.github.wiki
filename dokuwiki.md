@@ -28,42 +28,42 @@ description](syntax "wikilink") is maintained in the DokuWiki at
 
 -   -   About DokuWiki\*\*
 
-` * `[`A feature list`](doku>features "wikilink")` :!:`\
-` * `[`Happy Users`](doku>users "wikilink")\
-` * `[`Who wrote about it`](doku>press "wikilink")\
-` * `[`What Bloggers think`](doku>blogroll "wikilink")\
-` * `[`Compare it with other wiki software`](https://www.wikimatrix.org/show/DokuWiki "wikilink")
+- [A feature list](doku>features "wikilink")` :!: 
+- [Happy Users](doku>users "wikilink")\
+- [Who wrote about it](doku>press "wikilink")\
+- [What Bloggers think](doku>blogroll "wikilink")\
+- [Compare it with other wiki software](https://www.wikimatrix.org/show/DokuWiki "wikilink")
 
 -   -   Installing DokuWiki\*\*
 
-` * `[`System Requirements`](doku>requirements "wikilink")\
-` * `[`Download DokuWiki`](https://download.dokuwiki.org/ "wikilink")` :!:`\
-` * `[`Change Log`](doku>changes "wikilink")\
-` * `[`How to install or upgrade`](doku>Install "wikilink")` :!:`\
-` * `[`Configuration`](doku>config "wikilink")
+- [System Requirements](doku>requirements "wikilink")\
+- [Download DokuWiki](https://download.dokuwiki.org/ "wikilink")` :!: 
+- [Change Log](doku>changes "wikilink")\
+- [How to install or upgrade](doku>Install "wikilink")` :!: 
+- [Configuration](doku>config "wikilink")
 
 -   -   Using DokuWiki\*\*
 
-` * `[`Wiki Syntax`](doku>syntax "wikilink")\
-` * `[`The manual`](doku>manual "wikilink")` :!:`\
-` * `[`Frequently Asked Questions (FAQ)`](doku>FAQ "wikilink")\
-` * `[`Glossary`](doku>glossary "wikilink")
+- [Wiki Syntax](doku>syntax "wikilink")\
+- [The manual](doku>manual "wikilink")` :!: 
+- [Frequently Asked Questions (FAQ)](doku>FAQ "wikilink")\
+- [Glossary](doku>glossary "wikilink")
 
 -   -   Customizing DokuWiki\*\*
 
-` * `[`Tips and Tricks`](doku>tips "wikilink")\
-` * `[`How to create and use templates`](doku>Template "wikilink")\
-` * `[`Installing plugins`](doku>plugins "wikilink")\
-` * `[`Development Resources`](doku>development "wikilink")
+- [Tips and Tricks](doku>tips "wikilink")\
+- [How to create and use templates](doku>Template "wikilink")\
+- [Installing plugins](doku>plugins "wikilink")\
+- [Development Resources](doku>development "wikilink")
 
 -   -   DokuWiki Feedback and Community\*\*
 
-` * `[`Subscribe to the newsletter`](doku>newsletter "wikilink")` :!:`\
-` * `[`Join the mailing list`](doku>mailinglist "wikilink")\
-` * `[`Check out the user forum`](https://forum.dokuwiki.org "wikilink")\
-` * `[`Talk to other users in the IRC channel`](doku>irc "wikilink")\
-` * `[`Submit bugs and feature wishes`](https://github.com/splitbrain/dokuwiki/issues "wikilink")\
-` * `[`Some humble thanks`](doku>thanks "wikilink")
+- [Subscribe to the newsletter](doku>newsletter "wikilink")` :!: 
+- [Join the mailing list](doku>mailinglist "wikilink")\
+- [Check out the user forum](https://forum.dokuwiki.org "wikilink")\
+- [Talk to other users in the IRC channel](doku>irc "wikilink")\
+- [Submit bugs and feature wishes](https://github.com/splitbrain/dokuwiki/issues "wikilink")\
+- [Some humble thanks](doku>thanks "wikilink")
 
 ##### Copyright
 

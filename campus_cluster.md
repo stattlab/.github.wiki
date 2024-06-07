@@ -36,8 +36,8 @@ Copy the following into a new file in the home directory and name it
 for f in \`find /scratch/users/`<USERNAME_HERE>`{=html} -type f -mtime
 +14\` \# (two weeks or older) do
 
-`   echo $f`\
-`   stat -c %y "$f"`\
+`   echo $f 
+`   stat -c %y "$f" 
 `   touch $f`
 
 done `</code>`{=html}
@@ -64,12 +64,12 @@ rsync -avr ./\*
 `<username>`{=html}\@cc-login.campuscluster.illinois.edu:/scratch/users/`<username>`{=html}/\...
 `</code>`{=html} Notable options:
 
-`   * -r: recursive (calls rsync recursively on sub-directories and files. Required if you are syncing directory)`\
-`   * -a: archive (syncs the files' last modified time in the destination to that of the source file)`\
-`   * -v: verbose (prints out information about the sync as it is running)`\
-`   * -h: human-readable (makes the size information a human-readable format)`\
-`   * -i: information: Provides more detailed information about what it is changing`\
-`   * -n: dry-run: does NOT do the transfer, but gives you information about what it would have done`\
+`   * -r: recursive (calls rsync recursively on sub-directories and files. Required if you are syncing directory) 
+`   * -a: archive (syncs the files' last modified time in the destination to that of the source file) 
+`   * -v: verbose (prints out information about the sync as it is running) 
+`   * -h: human-readable (makes the size information a human-readable format) 
+`   * -i: information: Provides more detailed information about what it is changing 
+`   * -n: dry-run: does NOT do the transfer, but gives you information about what it would have done 
 `   * -u: update: excludes files that exist at both source and destination, but are newer at the destination.`
 
 For -i option, refer to
@@ -88,7 +88,7 @@ scp
 /`<directory at your local computer to store the file>`{=html}
 `</code>`{=html} Notable options:
 
-`   * -r: recursive (calls scp recursively on sub-directories and files. Required if you are syncing directory)`\
+`   * -r: recursive (calls scp recursively on sub-directories and files. Required if you are syncing directory) 
 `   * ... and probably more`
 
 `<WRAP important>`{=html} When transferring a lot of files use the

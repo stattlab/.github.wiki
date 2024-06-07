@@ -38,9 +38,9 @@ is marley:
 
 where the options \'-avr\' are a combination of:
 
-` * -v : verbose`\
-` * -r : copies data recursively (but don’t preserve timestamps and permission while transferring data`\
-` * -a : archive mode, archive mode allows copying files recursively and it also preserves symbolic links, file permissions, user & group ownerships and timestamps`
+- -v : verbose 
+- -r : copies data recursively (but don’t preserve timestamps and permission while transferring data 
+- -a : archive mode, archive mode allows copying files recursively and it also preserves symbolic links, file permissions, user & group ownerships and timestamps`
 
 The same works if you want to copy files from dog to cat:
 `nova@cat:~$ rsync -avr marley@dog:``<path-to-files/folders>`{=html}` ``<destination-directory>`{=html}

@@ -14,7 +14,7 @@ DokuWiki supports \*\*bold\*\*, //italic//, \_\_underlined\_\_ and
 *monospaced* texts. Of course you can \*\*\_\_//*combine*//\_\_\*\* all
 these.
 
-` DokuWiki supports **bold**, //italic//, __underlined__ and `*`monospaced`*` texts.`\
+` DokuWiki supports **bold**, //italic//, __underlined__ and `*`monospaced`*` texts. 
 ` Of course you can **__//`*`combine`*`//__** all these.`
 
 You can use ~subscript~ and ^superscript^, too.
@@ -33,8 +33,8 @@ This is some text with some linebreaks\\\\ Note that the two backslashes
 are only recognized at the end of a line\\\\ or followed by\\\\ a
 whitespace \\\\this happens without it.
 
-` This is some text with some linebreaks\\ Note that the`\
-` two backslashes are only recognized at the end of a line\\`\
+` This is some text with some linebreaks\\ Note that the 
+` two backslashes are only recognized at the end of a line\\ 
 ` or followed by\\ a whitespace \\this happens without it.`
 
 You should use forced newlines only if really needed.
@@ -50,9 +50,9 @@ simply www.google.com - You can set the link text as well: [This Link
 points to google](http://www.google.com "wikilink"). Email addresses
 like this one: \<andi@splitbrain.org\> are recognized, too.
 
-` DokuWiki supports multiple ways of creating links. External links are recognized`\
-` automagically: `[`http://www.google.com`](http://www.google.com)` or simply www.google.com - You can set`\
-` link text as well: `[`This Link points to google`](http://www.google.com "wikilink")`. Email`\
+` DokuWiki supports multiple ways of creating links. External links are recognized 
+` automagically: [http://www.google.com](http://www.google.com)` or simply www.google.com - You can set 
+` link text as well: [This Link points to google](http://www.google.com "wikilink")`. Email 
 ` addresses like this one: <andi@splitbrain.org> are recognized, too.`
 
 #### Internal
@@ -61,8 +61,8 @@ Internal links are created by using square brackets. You can either just
 give a [pagename](pagename "wikilink") or use an additional [link
 text](pagename "wikilink").
 
-` Internal links are created by using square brackets. You can either just give`\
-` a `[`pagename`](pagename "wikilink")` or use an additional `[`link text`](pagename "wikilink")`.`
+` Internal links are created by using square brackets. You can either just give 
+` a [pagename](pagename "wikilink")` or use an additional [link text](pagename "wikilink")`.`
 
 [Wiki pagenames](doku>pagename "wikilink") are converted to lowercase
 automatically, special characters are not allowed.
@@ -70,7 +70,7 @@ automatically, special characters are not allowed.
 You can use [some:namespaces](some:namespaces "wikilink") by using a
 colon in the pagename.
 
-` You can use `[`some:namespaces`](some:namespaces "wikilink")` by using a colon in the pagename.`
+` You can use [some:namespaces](some:namespaces "wikilink")` by using a colon in the pagename.`
 
 For details about namespaces see
 [doku\>namespaces](doku>namespaces "wikilink").
@@ -79,13 +79,13 @@ Linking to a specific section is possible, too. Just add the section
 name behind a hash character as known from HTML. This links to [this
 Section](syntax#internal "wikilink").
 
-` This links to `[`this Section`](syntax#internal "wikilink")`.`
+` This links to [this Section](syntax#internal "wikilink")`.`
 
 Notes:
 
-` * Links to `[`existing pages`](syntax "wikilink")` are shown in a different style from `[`nonexisting`](nonexisting "wikilink")` ones.`\
-` * DokuWiki does not use `[`wp>CamelCase`](wp>CamelCase "wikilink")` to automatically create links by default, but this behavior can be enabled in the `[`doku>config`](doku>config "wikilink")` file. Hint: If DokuWiki is a link, then it's enabled.`\
-` * When a section's heading is changed, its bookmark changes, too. So don't rely on section linking too much.`
+- Links to [existing pages](syntax "wikilink")` are shown in a different style from [nonexisting](nonexisting "wikilink")` ones. 
+- DokuWiki does not use [wp>CamelCase](wp>CamelCase "wikilink")` to automatically create links by default, but this behavior can be enabled in the [doku>config](doku>config "wikilink")` file. Hint: If DokuWiki is a link, then it's enabled. 
+- When a section's heading is changed, its bookmark changes, too. So don't rely on section linking too much.`
 
 #### Interwiki
 
@@ -93,8 +93,8 @@ DokuWiki supports [doku\>Interwiki](doku>Interwiki "wikilink") links.
 These are quick links to other Wikis. For example this is a link to
 Wikipedia\'s page about Wikis: [wp\>Wiki](wp>Wiki "wikilink").
 
-` DokuWiki supports `[`doku>Interwiki`](doku>Interwiki "wikilink")` links. These are quick links to other Wikis.`\
-` For example this is a link to Wikipedia's page about Wikis: `[`wp>Wiki`](wp>Wiki "wikilink")`.`
+` DokuWiki supports [doku>Interwiki](doku>Interwiki "wikilink")` links. These are quick links to other Wikis. 
+` For example this is a link to Wikipedia's page about Wikis: [wp>Wiki](wp>Wiki "wikilink")`.`
 
 #### Windows Shares {#windows_shares}
 
@@ -102,12 +102,12 @@ Windows shares like [this](\\server\share "wikilink") are recognized,
 too. Please note that these only make sense in a homogeneous user group
 like a corporate [wp\>Intranet](wp>Intranet "wikilink").
 
-` Windows Shares like `[`this`](\\server\share "wikilink")` are recognized, too.`
+` Windows Shares like [this](\\server\share "wikilink")` are recognized, too.`
 
 Notes:
 
-` * For security reasons direct browsing of windows shares only works in Microsoft Internet Explorer per default (and only in the "local zone").`\
-` * For Mozilla and Firefox it can be enabled through different workaround mentioned in the `[`Mozilla Knowledge Base`](http://kb.mozillazine.org/Links_to_local_pages_do_not_work "wikilink")`. However, there will still be a JavaScript warning about trying to open a Windows Share. To remove this warning (for all users), put the following line in `*`conf/lang/en/lang.php`*` (more details at `[`localization`](doku>localization#changing_some_localized_texts_and_strings_in_your_installation "wikilink")`): <code - conf/lang/en/lang.php>`
+- For security reasons direct browsing of windows shares only works in Microsoft Internet Explorer per default (and only in the "local zone"). 
+- For Mozilla and Firefox it can be enabled through different workaround mentioned in the [Mozilla Knowledge Base](http://kb.mozillazine.org/Links_to_local_pages_do_not_work "wikilink")`. However, there will still be a JavaScript warning about trying to open a Windows Share. To remove this warning (for all users), put the following line in `*`conf/lang/en/lang.php`*` (more details at [localization](doku>localization#changing_some_localized_texts_and_strings_in_your_installation "wikilink")`): <code - conf/lang/en/lang.php>`
 
 <?php
 /**
@@ -123,7 +123,7 @@ You can also use an image to link to another internal or external page
 by combining the syntax for links and
 [images](#images_and_other_files "wikilink") (see below) like this:
 
-` `[`{{wiki:dokuwiki-128.png}}`{=mediawiki}](http://php.net "wikilink")
+` [{{wiki:dokuwiki-128.png}}`{=mediawiki}](http://php.net "wikilink")
 
 [`{{wiki:dokuwiki-128.png}}`{=mediawiki}](http://php.net "wikilink")
 
@@ -154,8 +154,8 @@ generated automatically \-- this can be disabled by including the string
 
 ## Headline Level 5 {#headline_level_5}
 
-` ==== Headline Level 3 ====`\
-` === Headline Level 4 ===`\
+` ==== Headline Level 3 ==== 
+` === Headline Level 4 === 
 ` == Headline Level 5 ==`
 
 By using four or more dashes, you can make a horizontal line:
@@ -194,7 +194,7 @@ By using left or right whitespaces you can choose the alignment.
 ```
 {{ wiki:dokuwiki-128.png }}
 
-` {{ wiki:dokuwiki-128.png}}`\
+` {{ wiki:dokuwiki-128.png}} 
 ` ``{{wiki:dokuwiki-128.png }}`{=mediawiki}\
 ` {{ wiki:dokuwiki-128.png }}`
 
@@ -253,26 +253,26 @@ Dokuwiki supports ordered and unordered lists. To create a list item,
 indent your text by two spaces and use a *\** for unordered lists or a
 *-* for ordered ones.
 
-` * This is a list`\
-` * The second item`\
-`   * You may have different levels`\
-` * Another item`
+- This is a list 
+- The second item 
+`   * You may have different levels 
+- Another item`
 
-` - The same list but ordered`\
-` - Another item`\
-`   - Just use indention for deeper levels`\
+` - The same list but ordered 
+` - Another item 
+`   - Just use indention for deeper levels 
 ` - That's it`
 
 `<code>`{=html}
 
-` * This is a list`\
-` * The second item`\
-`   * You may have different levels`\
-` * Another item`
+- This is a list 
+- The second item 
+`   * You may have different levels 
+- Another item`
 
-` - The same list but ordered`\
-` - Another item`\
-`   - Just use indention for deeper levels`\
+` - The same list but ordered 
+` - Another item 
+`   - Just use indention for deeper levels 
 ` - That's it`
 
 `</code>`{=html}
@@ -296,27 +296,27 @@ to their graphical equivalents. Those
 configured and extended. Here is an overview of Smileys included in
 DokuWiki:
 
-` * 8-) %%  8-)  %%`\
-` * 8-O %%  8-O  %%`\
-` * :-( %%  :-(  %%`\
-` * :-) %%  :-)  %%`\
-` * =)  %%  =)   %%`\
-` * :-/ %%  :-/  %%`\
-` * :-\ %%  :-\  %%`\
-` * :-? %%  :-?  %%`\
-` * :-D %%  :-D  %%`\
-` * :-P %%  :-P  %%`\
-` * :-O %%  :-O  %%`\
-` * :-X %%  :-X  %%`\
-` * :-| %%  :-|  %%`\
-` * ;-) %%  ;-)  %%`\
-` * ^_^ %%  ^_^  %%`\
-` * m(  %%  m(   %%`\
-` * :?: %%  :?:  %%`\
-` * :!: %%  :!:  %%`\
-` * LOL %%  LOL  %%`\
-` * FIXME %%  FIXME %%`\
-` * DELETEME %% DELETEME %%`
+- 8-) %%  8-)  %% 
+- 8-O %%  8-O  %% 
+- :-( %%  :-(  %% 
+- :-) %%  :-)  %% 
+- =)  %%  =)   %% 
+- :-/ %%  :-/  %% 
+- :-\ %%  :-\  %% 
+- :-? %%  :-?  %% 
+- :-D %%  :-D  %% 
+- :-P %%  :-P  %% 
+- :-O %%  :-O  %% 
+- :-X %%  :-X  %% 
+- :-| %%  :-|  %% 
+- ;-) %%  ;-)  %% 
+- ^_^ %%  ^_^  %% 
+- m(  %%  m(   %% 
+- :?: %%  :?:  %% 
+- :!: %%  :!:  %% 
+- LOL %%  LOL  %% 
+- FIXME %%  FIXME %% 
+- DELETEME %% DELETEME %%`
 
 #### Text to HTML Conversions {#text_to_html_conversions}
 
@@ -377,9 +377,9 @@ DokuWiki supports a simple syntax to create tables.
 Table rows have to start and end with a *\|* for normal rows or a *\^*
 for headers.
 
-` ^ Heading 1      ^ Heading 2       ^ Heading 3          ^`\
-` | Row 1 Col 1    | Row 1 Col 2     | Row 1 Col 3        |`\
-` | Row 2 Col 1    | some colspan (note the double pipe) ||`\
+` ^ Heading 1      ^ Heading 2       ^ Heading 3          ^ 
+` | Row 1 Col 1    | Row 1 Col 2     | Row 1 Col 3        | 
+` | Row 2 Col 1    | some colspan (note the double pipe) || 
 ` | Row 3 Col 1    | Row 3 Col 2     | Row 3 Col 3        |`
 
 To connect cells horizontally, just make the next cell completely empty
@@ -395,9 +395,9 @@ Col 2 \| Row 2 Col 3 \|
 As you can see, it\'s the cell separator before a cell which decides
 about the formatting:
 
-` |              ^ Heading 1            ^ Heading 2          ^`\
-` ^ Heading 3    | Row 1 Col 2          | Row 1 Col 3        |`\
-` ^ Heading 4    | no colspan this time |                    |`\
+` |              ^ Heading 1            ^ Heading 2          ^ 
+` ^ Heading 3    | Row 1 Col 2          | Row 1 Col 3        | 
+` ^ Heading 4    | no colspan this time |                    | 
 ` ^ Heading 5    | Row 2 Col 2          | Row 2 Col 3        |`
 
 You can have rowspans (vertically connected cells) by adding *%%:::%%*
@@ -410,9 +410,9 @@ spans vertically \| Row 1 Col 3 \| \| Row 2 Col 1 \| ::: \| Row 2 Col 3
 Apart from the rowspan syntax those cells should not contain anything
 else.
 
-` ^ Heading 1      ^ Heading 2                  ^ Heading 3          ^`\
-` | Row 1 Col 1    | this cell spans vertically | Row 1 Col 3        |`\
-` | Row 2 Col 1    | :::                        | Row 2 Col 3        |`\
+` ^ Heading 1      ^ Heading 2                  ^ Heading 3          ^ 
+` | Row 1 Col 1    | this cell spans vertically | Row 1 Col 3        | 
+` | Row 2 Col 1    | :::                        | Row 2 Col 3        | 
 ` | Row 3 Col 1    | :::                        | Row 2 Col 3        |`
 
 You can align the table contents, too. Just add at least two whitespaces
@@ -425,9 +425,9 @@ right\| center \| \| xxxxxxxxxxxx \| xxxxxxxxxxxx \| xxxxxxxxxxxx \|
 
 This is how it looks in the source:
 
-` ^           Table with alignment           ^^^`\
-` |         right|    center    |left          |`\
-` |left          |         right|    center    |`\
+` ^           Table with alignment           ^^^ 
+` |         right|    center    |left          | 
+` |left          |         right|    center    | 
 ` | xxxxxxxxxxxx | xxxxxxxxxxxx | xxxxxxxxxxxx |`
 
 Note: Vertical alignment is not supported.
@@ -443,9 +443,9 @@ http://www.splitbrain.org and \*\*formatting\*\*, but nothing is done
 with it. The same is true for %%//\_\_this\_\_ text// with a smiley
 ;-)%%.
 
-` `\
-`  This is some text which contains addresses like this: http://www.splitbrain.org and **formatting**, but nothing is done with it.`\
-`  `\
+`  
+`  This is some text which contains addresses like this: http://www.splitbrain.org and **formatting**, but nothing is done with it. 
+`   
 ` The same is true for %%//__this__ text// with a smiley ;-)%%.`
 
 ##### Code Blocks {#code_blocks}
@@ -466,11 +466,11 @@ Those blocks were created by this source:
 `   This is text is indented by two spaces.`
 
 ` ``<code>`{=html}\
-` This is preformatted code all spaces are preserved: like              <-this`\
+` This is preformatted code all spaces are preserved: like              <-this 
 ` ``</code>`{=html}
 
 ` ``<file>`{=html}\
-` This is pretty much the same, but you could use it to show that you quoted a file.`\
+` This is pretty much the same, but you could use it to show that you quoted a file. 
 ` ``</file>`{=html}
 
 #### Syntax Highlighting {#syntax_highlighting}
@@ -485,14 +485,14 @@ is included inside the tag, e.g. *\<code java\>* or *\<file java\>*.
 
 `<code java>`{=html} /\*\*
 
-`* The HelloWorldApp class implements an application that`\
-`* simply displays "Hello World!" to the standard output.`\
+`* The HelloWorldApp class implements an application that 
+`* simply displays "Hello World!" to the standard output. 
 `*/`
 
 class HelloWorldApp {
 
-`   public static void main(String[] args) {`\
-`       System.out.println("Hello World!"); //Display the string.`\
+`   public static void main(String[] args) { 
+`       System.out.println("Hello World!"); //Display the string. 
 `   }`
 
 } `</code>`{=html}

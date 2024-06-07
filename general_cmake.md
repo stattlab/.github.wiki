@@ -6,17 +6,17 @@ Many programs and packages can be installed by the same general recipe:
 
 Some examples can be found here:
 
-` * Hoomd-blue: `[`install_hoomd_blue`](installation:install_hoomd_blue "wikilink")` and `[`official hoomd installation guide`](https://hoomd-blue.readthedocs.io/en/stable/installation.html#compiling-from-source "wikilink")` `\
-` * LAMMPS: `[`Install lammps`](installation:install_lammps "wikilink")` and `[` official LAMMPS installation guide`](https://lammps.sandia.gov/doc/Install_git.html "wikilink")` `\
-` * Gromacs: `[` installation guide`](http://manual.gromacs.org/documentation/current/install-guide/index.html "wikilink")\
-` * Ovito: `[` installation guide `](https://www.ovito.org/docs/current/development.build_linux.php "wikilink")` `
+- Hoomd-blue: [install_hoomd_blue](installation:install_hoomd_blue "wikilink")` and [official hoomd installation guide](https://hoomd-blue.readthedocs.io/en/stable/installation.html#compiling-from-source "wikilink")`  
+- LAMMPS: [Install lammps](installation:install_lammps "wikilink")` and [ official LAMMPS installation guide](https://lammps.sandia.gov/doc/Install_git.html "wikilink")`  
+- Gromacs: [ installation guide](http://manual.gromacs.org/documentation/current/install-guide/index.html "wikilink")\
+- Ovito: [ installation guide ](https://www.ovito.org/docs/current/development.build_linux.php "wikilink")` `
 
 ===== Download source code ====
 
 The first step is to download the code. Usually, this has to be done
 only once, especially if *git* (see
 
-[`here`](coding:git "wikilink")` for more details)) is involved. If the code is hosted on a github/gitlab/bitbucket page, it looks like this `*`git clone `[`https://url-to-code`](https://url-to-code)*`. This downloads the source code and puts it in a new folder in the current directory. The folder name is usually the name of the repository or program, but can be changed by using `*`git clone `[`https://url-to-code`](https://url-to-code)` ``<foldername>`{=html}*`. If the code isn't hosted anywhere, manual download of a tarball `*`.tar`*` or `*`.zip`*` can replace this step. Either way, the source code has to come from somewhere. `
+[`here](coding:git "wikilink")` for more details)) is involved. If the code is hosted on a github/gitlab/bitbucket page, it looks like this `*`git clone [https://url-to-code](https://url-to-code)*`. This downloads the source code and puts it in a new folder in the current directory. The folder name is usually the name of the repository or program, but can be changed by using `*`git clone [https://url-to-code](https://url-to-code)` ``<foldername>`{=html}*`. If the code isn't hosted anywhere, manual download of a tarball `*`.tar`*` or `*`.zip`*` can replace this step. Either way, the source code has to come from somewhere. `
 
 ===== Compile the source code ====
 

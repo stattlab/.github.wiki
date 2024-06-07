@@ -14,42 +14,42 @@ python more and more for your research.
 
 =
 
-` * `[` Official tutorial`](https://docs.python.org/3/tutorial/ "wikilink")\
-` * `[` Software carpentry tutorial`](https://v4.software-carpentry.org/python/ "wikilink")\
-` * `[` Learn python the hard way`](https://learntocodetogether.com/learn-python-the-hard-way-free-ebook-download/ "wikilink")\
-` * `[` Google's python tutorial`](https://developers.google.com/edu/python/ "wikilink")\
-` * `[` Non-programmer's introduction to python`](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3/Hello,_World "wikilink")\
-` * From the University of Helsinki : `[`https://programming-23.mooc.fi/`](https://programming-23.mooc.fi/)\
-` * (there are many, many more. Just google 'python tutorial')`
+- [ Official tutorial](https://docs.python.org/3/tutorial/ "wikilink")\
+- [ Software carpentry tutorial](https://v4.software-carpentry.org/python/ "wikilink")\
+- [ Learn python the hard way](https://learntocodetogether.com/learn-python-the-hard-way-free-ebook-download/ "wikilink")\
+- [ Google's python tutorial](https://developers.google.com/edu/python/ "wikilink")\
+- [ Non-programmer's introduction to python](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3/Hello,_World "wikilink")\
+- From the University of Helsinki : [https://programming-23.mooc.fi/](https://programming-23.mooc.fi/)\
+- (there are many, many more. Just google 'python tutorial')`
 
 ====== Useful Python packages ===== Install packages using *pip* or
 *conda* (Andaconda, miniconda).
 
-` * `[`math`](https://docs.python.org/3/library/math.html "wikilink")\
-` * `[`matplotlib`](https://matplotlib.org/ "wikilink")` (`[`Tutorial 1`](https://www.datacamp.com/community/tutorials/matplotlib-tutorial-python#gs.XONX1Os "wikilink")`, `[`Tutorial 2`](https://github.com/rougier/matplotlib-tutorial "wikilink")`, `[`Tutorial 3`](https://pbpython.com/effective-matplotlib.html "wikilink")`) Also see `[`Make plots`](simulation:data_plot_images "wikilink")`.`\
-` * `[`NumPy`](https://numpy.org/ "wikilink")` (`[`Tutorial`](https://realpython.com/numpy-tutorial/ "wikilink")`)`\
-` * `[`scikit-learn`](https://scikit-learn.org/stable/ "wikilink")` (`[`Machine Learning in Python tutorial`](http://amueller.github.io/sklearn_tutorial/#/3 "wikilink")`, Clustering,..) `\
-` * `[`SciPy`](https://www.scipy.org/ "wikilink")\
-` * `[`argparse`](https://docs.python.org/3/library/argparse.html "wikilink")\
-` * `[`freud`](https://freud.readthedocs.io/en/latest/ "wikilink")\
-` * `[`signac`](https://docs.signac.io/en/latest/ "wikilink")` `
+- [math](https://docs.python.org/3/library/math.html "wikilink")\
+- [matplotlib](https://matplotlib.org/ "wikilink")` ([Tutorial 1](https://www.datacamp.com/community/tutorials/matplotlib-tutorial-python#gs.XONX1Os "wikilink")`, [Tutorial 2](https://github.com/rougier/matplotlib-tutorial "wikilink")`, [Tutorial 3](https://pbpython.com/effective-matplotlib.html "wikilink")`) Also see [Make plots](simulation:data_plot_images "wikilink")`. 
+- [NumPy](https://numpy.org/ "wikilink")` ([Tutorial](https://realpython.com/numpy-tutorial/ "wikilink")`) 
+- [scikit-learn](https://scikit-learn.org/stable/ "wikilink")` ([Machine Learning in Python tutorial](http://amueller.github.io/sklearn_tutorial/#/3 "wikilink")`, Clustering,..)  
+- [SciPy](https://www.scipy.org/ "wikilink")\
+- [argparse](https://docs.python.org/3/library/argparse.html "wikilink")\
+- [freud](https://freud.readthedocs.io/en/latest/ "wikilink")\
+- [signac](https://docs.signac.io/en/latest/ "wikilink")` `
 
 ###### Useful links {#useful_links}
 
-` * `[` Style guide`](https://www.python.org/dev/peps/pep-0008/ "wikilink")`, also `[`| Google style guide`](https://google.github.io/styleguide/pyguide.html "wikilink")\
-` * `[`Think Python: How to Think Like a Computer Scientist`](https://www.greenteapress.com/thinkpython/thinkpython.html "wikilink")\
-` * `[` Automate the Boring Stuff with Python`](https://automatetheboringstuff.com/ "wikilink")
+- [ Style guide](https://www.python.org/dev/peps/pep-0008/ "wikilink")`, also [| Google style guide](https://google.github.io/styleguide/pyguide.html "wikilink")\
+- [Think Python: How to Think Like a Computer Scientist](https://www.greenteapress.com/thinkpython/thinkpython.html "wikilink")\
+- [ Automate the Boring Stuff with Python](https://automatetheboringstuff.com/ "wikilink")
 
 ###### General tips {#general_tips}
 
-` * avoid “spaghetti” code with lots of nested loops and long code. If that happens, I try to reorganize into functions/classes so that I can actually see what the algorithm is doing and it looks more simple`\
-` * use packages once you know what you want to calculate, otherwise you might end up using packages as “black” boxes. Good ones to look into: freud, mdanalysis, scipy, numpy, networkx,...`\
-` * copying code from other sources it totally fine, but make sure to rename/clean up such that it is consistent`\
-` * avoid global variables at all costs. they are just going to confuse everything in python. variable names should be unique and descriptive`\
-` * use general idea that one piece of code should only be in one spot of your script. think of it in “units” (related to unit testing) a function should do one thing with well-defined input and output. I.e., if you calculate distances with pbc, don’t copy paste the equations all over the place, instead write a function or class. this means if you need to fix something or change it, you only need to change it in one spot. it also means the code is shorter and more readable. It also means you can test the functions independently to make sure they do work properly (unit testing)`\
-` * be consistent with naming schemes. Ie I do “velocity_x” not VelocityX or XVelocity,… and I always follow the same style`\
-` * be super consistent with indentation`\
-` * no trailing commas or other useless leftover stuff, clean up your code regularly to delete old comments/leftover lines.`
+- avoid “spaghetti” code with lots of nested loops and long code. If that happens, I try to reorganize into functions/classes so that I can actually see what the algorithm is doing and it looks more simple 
+- use packages once you know what you want to calculate, otherwise you might end up using packages as “black” boxes. Good ones to look into: freud, mdanalysis, scipy, numpy, networkx,... 
+- copying code from other sources it totally fine, but make sure to rename/clean up such that it is consistent 
+- avoid global variables at all costs. they are just going to confuse everything in python. variable names should be unique and descriptive 
+- use general idea that one piece of code should only be in one spot of your script. think of it in “units” (related to unit testing) a function should do one thing with well-defined input and output. I.e., if you calculate distances with pbc, don’t copy paste the equations all over the place, instead write a function or class. this means if you need to fix something or change it, you only need to change it in one spot. it also means the code is shorter and more readable. It also means you can test the functions independently to make sure they do work properly (unit testing) 
+- be consistent with naming schemes. Ie I do “velocity_x” not VelocityX or XVelocity,… and I always follow the same style 
+- be super consistent with indentation 
+- no trailing commas or other useless leftover stuff, clean up your code regularly to delete old comments/leftover lines.`
 
 ###### Useful snippets of code {#useful_snippets_of_code}
 

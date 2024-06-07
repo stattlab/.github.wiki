@@ -12,9 +12,9 @@ hoomd-blue gsd files.
 
 Prerequisites
 
-` * tcl: `[`https://www.activestate.com/products/tcl/downloads/`](https://www.activestate.com/products/tcl/downloads/)\
-` * fltk `*`brew install fltk`*\
-` * `[`tachyon`](http://formalverification.cs.utah.edu/MPI_Tests/tachyon/docs/tachyon/node4.html "wikilink")` download and untar it, move it to a folder in your home (`*`~/Programs`*` or similar). ``cd ~/Programs/tachyon/unix make macosx`` `
+- tcl: [https://www.activestate.com/products/tcl/downloads/](https://www.activestate.com/products/tcl/downloads/)\
+- fltk `*`brew install fltk`*\
+- [tachyon](http://formalverification.cs.utah.edu/MPI_Tests/tachyon/docs/tachyon/node4.html "wikilink")` download and untar it, move it to a folder in your home (`*`~/Programs`*` or similar). ``cd ~/Programs/tachyon/unix make macosx`` `
 
 Download the pre-compiled source code:
 <https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD>.
@@ -22,7 +22,7 @@ You\'ll have to register with an e-mail address and password. Unpack it
 and copy it to a folder in your home (*\~/Programs* or similar).
 
 The gsd-vmd plugin can be installed after vmd:
-`cd ~/Programs git clone `[`https://github.com/mphoward/gsd-vmd.git`](https://github.com/mphoward/gsd-vmd.git)` cd gsd-vmd mkdir build cd build cmake .. -DVMD_PLUGIN_MOLFILE_PATH="/Users/statt/Programs/vmd-1.9.3/Contents/vmd/plugins/include/" -DVMD_PLUGIN_INCLUDE_PATH="/Users/statt/Programs/vmd-1.9.3/Contents/vmd/plugins/include/" make install`
+`cd ~/Programs git clone [https://github.com/mphoward/gsd-vmd.git](https://github.com/mphoward/gsd-vmd.git)` cd gsd-vmd mkdir build cd build cmake .. -DVMD_PLUGIN_MOLFILE_PATH="/Users/statt/Programs/vmd-1.9.3/Contents/vmd/plugins/include/" -DVMD_PLUGIN_INCLUDE_PATH="/Users/statt/Programs/vmd-1.9.3/Contents/vmd/plugins/include/" make install`
 
 ======= Ovito ========
 
@@ -44,7 +44,7 @@ Install ovito on mac from source code:
 Install prerequisites first: `brew install qt boost netcdf libssh`
 
 Download the source code:
-`cd ~/programs/code git clone `[`https://gitlab.com/stuko/ovito.git`](https://gitlab.com/stuko/ovito.git)` cd ovito mkdir build cd build`
+`cd ~/programs/code git clone [https://gitlab.com/stuko/ovito.git](https://gitlab.com/stuko/ovito.git)` cd ovito mkdir build cd build`
 
 Compile and Install:
 `cmake .. -DCMAKE_INSTALL_PREFIX="~/Programs/ovito-2.9.0" -DCMAKE_PREFIX_PATH="/usr/local/Cellar/qt/5.14.0" make -j4 make install`
@@ -64,7 +64,7 @@ It can be a bit of work to find your way around, but for many tasks
 worthwhile.
 
 Install with:
-`conda install --strict-channel-priority -c `[`https://conda.ovito.org`](https://conda.ovito.org)` -c conda-forge ovito`
+`conda install --strict-channel-priority -c [https://conda.ovito.org](https://conda.ovito.org)` -c conda-forge ovito`
 
 It is important to note that simply *conda install ovito* will NOT work.
 
@@ -78,7 +78,7 @@ examples and info on how to write python ovito scripts.
 
 To load remote .gsd files in Ovito, go to File \> Load Remote File, and
 use the following syntax:
-[`sftp://user@hostname.matse.illinois.edu/home/user/path_to_trajectory/trajectory_kT_number_rho_number.gsd`](sftp://user@hostname.matse.illinois.edu/home/user/path_to_trajectory/trajectory_kT_number_rho_number.gsd)
+[`sftp://user@hostname.matse.illinois.edu/home/user/path_to_trajectory/trajectory_kT_number_rho_number.gsd](sftp://user@hostname.matse.illinois.edu/home/user/path_to_trajectory/trajectory_kT_number_rho_number.gsd)
 Enter your password when prompted. Make sure that you are in the same
 network or connected via vpn (i.e. that a terminal *ssh
 user@hostname.matse.illinois.edu* connection to the computer with the
@@ -94,17 +94,17 @@ Also, [MDanalysis](https://www.mdanalysis.org/docs/ "wikilink") and
 
 On ubuntu rasmol works, but the image looks ugly.
 
-` * `*`sudo apt-get update -y`*\
-` * `*`sudo apt-get install -y rasmol`*\
-` * `*`rasmol molecule.pdb`*
+- `*`sudo apt-get update -y`*\
+- `*`sudo apt-get install -y rasmol`*\
+- `*`rasmol molecule.pdb`*
 
 ======= Rendering Nice Looking Snapshots ========
 
-` * Convert gsd to lammps dump, and open it with VMD.`\
-` * Graphics -> Representations -> Drawing Method -> VDW  (shows the particles instead of bonds)`\
-` * Graphics -> Representations -> Coloring Method -> Type `\
-` * Before rendering Graphics -> Representations -> Sphere Resolution -> ~ 35 (computer may slow down) `\
-` * Graphics -> Colors -> Categories -> Type (Under names column if you scroll below elements (C,H,N etc.) you will find your particle types 0,1,2 etc. Select each type and assign a color from 3rd column) `
+- Convert gsd to lammps dump, and open it with VMD. 
+- Graphics -> Representations -> Drawing Method -> VDW  (shows the particles instead of bonds) 
+- Graphics -> Representations -> Coloring Method -> Type  
+- Before rendering Graphics -> Representations -> Sphere Resolution -> ~ 35 (computer may slow down)  
+- Graphics -> Colors -> Categories -> Type (Under names column if you scroll below elements (C,H,N etc.) you will find your particle types 0,1,2 etc. Select each type and assign a color from 3rd column) `
 
 On VMD, tachyon rendering looks good :
 <https://www.ks.uiuc.edu/Research/vmd/minitutorials/tachyonao/>

@@ -6,7 +6,7 @@ Carlo simulations can be run multiple ways:
 
 ` - On a single CPU on a local computer: `*`./mc_sim -p ParameterFile -o OutputName`*\
 ` - On multiple CPUs on a local computer: `*`mpirun -n 4 mc_sim -p ParameterFile -o OutputName`*\
-` - On a cluster, see `[`General Cluster Usage`](campus_cluster "wikilink")
+` - On a cluster, see [General Cluster Usage](campus_cluster "wikilink")
 
 For using a cluster, usually a job management system will be used. On a
 local computer, simulations can be started manually in the terminal, but
@@ -51,22 +51,22 @@ cmd_list=\[\]
 
 for T in \[0.9,2.0\]:
 
-`   for rho in np.arange(rho_min,rho_max,rho_step):`\
-`       V = N/rho`\
-`       L = (V)**(1/3.)`\
-`       # modify the formatted string to replace the parameters which change`\
-`       p = parameters.replace('BoxDimension [Lx,Ly,Lz]: X X X', 'BoxDimension [Lx,Ly,Lz]: %1.3f %1.3f %1.3f'%(L,L,L))`\
-`       p = p.replace('NumParticles [num_A,num_B,num_C,..]: Y','NumParticles [num_A,num_B,num_C,..]: %d'%(N))`\
-`       p = p.replace('Temperature [temp]: Z','Temperature [temp]: %1.3f'%(T))`\
-`       param_file = open('./Input_%1.3f_%1.3f.par'%(rho,T),'w')`\
-`       param_file.write(p)`\
-`       param_file.close() # important to not leave open file handles around`\
+`   for rho in np.arange(rho_min,rho_max,rho_step): 
+`       V = N/rho 
+`       L = (V)**(1/3.) 
+`       # modify the formatted string to replace the parameters which change 
+`       p = parameters.replace('BoxDimension [Lx,Ly,Lz]: X X X', 'BoxDimension [Lx,Ly,Lz]: %1.3f %1.3f %1.3f'%(L,L,L)) 
+`       p = p.replace('NumParticles [num_A,num_B,num_C,..]: Y','NumParticles [num_A,num_B,num_C,..]: %d'%(N)) 
+`       p = p.replace('Temperature [temp]: Z','Temperature [temp]: %1.3f'%(T)) 
+`       param_file = open('./Input_%1.3f_%1.3f.par'%(rho,T),'w') 
+`       param_file.write(p) 
+`       param_file.close() # important to not leave open file handles around 
 `       cmd_list.append(["./mc_sim", "-p", "Input_%1.3f_%1.3f.par"%(rho,T), "-o", "T_%1.3f_L_%1.3f_N_%d"%(T,L,N),"-W", "00:05:00"])  #this just appends what to do to a list `
 
 def worker(cmd):
 
-`   print("spawn simulation ",cmd)`\
-`   p = subprocess.Popen(cmd) # this executes the actual simulation`\
+`   print("spawn simulation ",cmd) 
+`   p = subprocess.Popen(cmd) # this executes the actual simulation 
 `   p.wait() # wait for result `
 
 pool = multiprocessing.Pool( processes = 4 ) \# run 4 in parallel

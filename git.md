@@ -10,7 +10,7 @@ repository, e.g. the *analyze_scripts*-group repository. First, open a
 terminal and navigate to the directory you want the git repository to be
 saved in. Here, we use *\~/Programs/* as an example.
 
-`cd ~/Programs/ git clone `[`https://github.com/astatt/analyze_scripts.git`](https://github.com/astatt/analyze_scripts.git)
+`cd ~/Programs/ git clone [https://github.com/astatt/analyze_scripts.git](https://github.com/astatt/analyze_scripts.git)
 
 This will create a folder called *\~/Programs/analyze_scripts* and
 download the repositories content into it. You only need to clone a
@@ -57,13 +57,13 @@ remote changes do
 
 To summarize, a simple, typical workflow looks like this:
 
-` * `*`git pull`*` (to make sure you are working with the latest versions)`\
-` * edit some files, test, make changes ...  `\
-` * `*`git add ``<all-files-that-changed>`{=html}*\
-` * `*`git commit`*` `\
-` * (maybe edit more, do more tests, repeat `*`git add`*` and `*`git commit`*` as long as needed)`\
-` * `*`git push`*` (you can push one or many commits)`\
-` * repeat.`
+- `*`git pull`*` (to make sure you are working with the latest versions) 
+- edit some files, test, make changes ...   
+- `*`git add ``<all-files-that-changed>`{=html}*\
+- `*`git commit`*`  
+- (maybe edit more, do more tests, repeat `*`git add`*` and `*`git commit`*` as long as needed) 
+- `*`git push`*` (you can push one or many commits) 
+- repeat.`
 
 Generally, don\'t change too many things at once in a single commit,
 don\'t wait too long between commits, don\'t wait too long between *git
@@ -76,17 +76,17 @@ name with
 
 ###### General git tutorials {#general_git_tutorials}
 
-` * `[`https://learngitbranching.js.org/`](https://learngitbranching.js.org/)\
-` * `[`https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/`](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)\
-` * `[`https://gist.github.com/blackfalcon/8428401`](https://gist.github.com/blackfalcon/8428401)\
-` * `[`https://www.atlassian.com/git/tutorials/comparing-workflows`](https://www.atlassian.com/git/tutorials/comparing-workflows)
+- [https://learngitbranching.js.org/](https://learngitbranching.js.org/)\
+- [https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)\
+- [https://gist.github.com/blackfalcon/8428401](https://gist.github.com/blackfalcon/8428401)\
+- [https://www.atlassian.com/git/tutorials/comparing-workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
 
 ###### Some useful comments {#some_useful_comments}
 
 ## Downloading and updating {#downloading_and_updating}
 
 Downloading/cloning a git repository from GitHub for the first time:
-`git clone `[`https://github.com/`](https://github.com/)`...`
+`git clone [https://github.com/](https://github.com/)`...`
 
 ## Branches
 
@@ -142,13 +142,13 @@ This is especially useful to backup your codes. You may want to create
 github repositories for your analyzing and/or simulation scripts. (Be
 cautious, I advise to make a copy before starting just to be safe.)
 
-` * Open your github account from browser and click on the "+" sign at the top right. Then click new repository. Set the preferences. Dont' add a readme file. Copy the URL. `\
-` * Say you want to backup scripts. Open terminal and `*`cd ~/scripts`*` or wherever they are. `\
-` * `*`git init`*\
-` * `*`git add .`*\
-` * `*`git commit -m "First commit"`*\
-` * `*`git remote add origin ``<copied url>`{=html}*\
-` * `*`git push -u origin master`*` Note : `*`main`*` is currently used by github instead of master. So master will just create a branch called master, I think. Update : When I try with git push -u origin main I get the error error: src refspec main does not match any. Master works (as a new branch)  `
+- Open your github account from browser and click on the "+" sign at the top right. Then click new repository. Set the preferences. Dont' add a readme file. Copy the URL.  
+- Say you want to backup scripts. Open terminal and `*`cd ~/scripts`*` or wherever they are.  
+- `*`git init`*\
+- `*`git add .`*\
+- `*`git commit -m "First commit"`*\
+- `*`git remote add origin ``<copied url>`{=html}*\
+- `*`git push -u origin master`*` Note : `*`main`*` is currently used by github instead of master. So master will just create a branch called master, I think. Update : When I try with git push -u origin main I get the error error: src refspec main does not match any. Master works (as a new branch)  `
 
 ### Initializing your repository with .gitignore {#initializing_your_repository_with_.gitignore}
 

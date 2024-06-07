@@ -20,7 +20,7 @@ here](https://github.com/mphowardlab/azplugins#compiling-azplugins "wikilink").
 First, clone the code into your programs folder (i.e., execute this in a
 terminal in your home/programs folder):
 
-`git clone `[`https://github.com/mphowardlab/azplugins.git`](https://github.com/mphowardlab/azplugins.git)
+`git clone [https://github.com/mphowardlab/azplugins.git](https://github.com/mphowardlab/azplugins.git)
 
 This should create a folder named \"azplugins\". Go into that folder and
 create a \"build\" folder: `cd azplugins mkdir build cd build` Now, we
@@ -85,7 +85,7 @@ To install azplugins on the campus cluster you follow a similar
 installation procedure as the one on Mac. First of all, you go into the
 folder you install programs, let\'s say this folder is called
 \'programs\'. Then you do the following:
-`git clone `[`https://github.com/mphowardlab/azplugins.git`](https://github.com/mphowardlab/azplugins.git)
+`git clone [https://github.com/mphowardlab/azplugins.git](https://github.com/mphowardlab/azplugins.git)
 This creates a folder named azplugins. You can then go in the azplugins
 folder and type: `mkdir build && cd build` Now, in the build folder,
 make sure you are in the right branch of the git repository, for example

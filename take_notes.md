@@ -6,9 +6,9 @@ into coherent explanations of your approach and fndings, and reliably
 condense them into knowledge. At least the following components of your
 work should easily be covered by the notes you are taking:
 
-` *commenting code (to make your scripts and algorithms understandable to your colleagues and your future self )`\
-` * documenting simulations (to track which variations of a computer experiments you have attempted, and how you created the data that you are using; essential to plan future simulations, and to write papers and your dissertation about your data)`\
-` * documenting daily / weekly activities and progress (to facilitate progress tracking and assure yourself that you have done your work, even if not all your approaches and attempts will be successful; also helps with improving your intuition of how long certain tasks take, for time and project management purposes)`
+` *commenting code (to make your scripts and algorithms understandable to your colleagues and your future self ) 
+- documenting simulations (to track which variations of a computer experiments you have attempted, and how you created the data that you are using; essential to plan future simulations, and to write papers and your dissertation about your data) 
+- documenting daily / weekly activities and progress (to facilitate progress tracking and assure yourself that you have done your work, even if not all your approaches and attempts will be successful; also helps with improving your intuition of how long certain tasks take, for time and project management purposes)`
 
 The technical approach to your note taking is mostly up to you. The most
 important aspects of choosing the tools with which you document your
@@ -21,9 +21,9 @@ needs, if applied with purpose.
 
 Possible note taking approaches rely on, for example:
 
-` * paper notebooks`\
-` * `*`*.txt`*`- files (commonly named `*`README`*` for code/project documentation)`\
-` * Microsoft OneNote, powerpoint slides `
+- paper notebooks 
+- `*`*.txt`*`- files (commonly named `*`README`*` for code/project documentation) 
+- Microsoft OneNote, powerpoint slides `
 
 Keep in mind that your notes can and should also serve other group
 members: as an introduction into your research, if they are more junior
@@ -61,10 +61,10 @@ plugin](https://www.dokuwiki.org/plugin:mathjax "wikilink"). Inline math
 between dollar-signs,*\$a+b=c\$* will turn into: \$a+b=c\$ or write
 separate blocks:
 
-` \begin{align*}`\
-` e^x & = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \cdots \\`\
-`   & = \sum_{n\geq 0} \frac{x^n}{n!}`\
-` \end{align*}`\
+` \begin{align*} 
+` e^x & = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \cdots \\ 
+`   & = \sum_{n\geq 0} \frac{x^n}{n!} 
+` \end{align*} 
 ` `
 
 which turns into: \\begin{align\*} e\^x & = 1 + x + \\frac{x\^2}{2} +

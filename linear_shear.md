@@ -2,7 +2,7 @@
 
 We can run simulations of systems under flow in two ways:
 
-` - Using LAMMPS`\
+` - Using LAMMPS 
 ` - Using HOOMD-blue`
 
 In order to simulate a system under flow using HOOMD-blue, we use

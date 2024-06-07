@@ -6,23 +6,23 @@ There are many different programs to make figures, e.g. gnuplot,
 matplotlib, inkscape,.. When designing figures the following things
 should be kept in mind:
 
-` * Clarity - no ambiguity and confusion, clear color/symbol choices for both color and b/w printing, be mindful of colorblindness, use labels (with units!) + figure captions, fontsize/type should match manuscript text (although there is debate over serif vs. sans-serif font), avoid excessive abbreviations whenever possible, all plots/graphs consistent in style`\
-` * Precision - truthful results and distortion free presentation, be careful about unconventional scaling and x/y axis choices, 3D representations, non-zero y-axis `\
-` * Efficiency - no unnecessary “junk” in your graphs, appropriate for the intended medium (talk, paper, poster)`\
-` * Resources:`\
-`   * `[`Ten Simple Rules for Better Figures, Rougier, Droettboom, Bourne, 2014`](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833 "wikilink")\
-`   * `[`http://www.roymfrancis.com/elegant-scientific-graphs-learning-from-examples/`](http://www.roymfrancis.com/elegant-scientific-graphs-learning-from-examples/)`  `\
-`   * `[`https://betterfigures.org/`](https://betterfigures.org/)` `\
-`   * `[`http://betterposters.blogspot.com/`](http://betterposters.blogspot.com/)`   `\
-`   * Color choices: `\
-`          * `[`http://www.stonesc.com/pubs/Expert%20Color%20Choices.pdf`](http://www.stonesc.com/pubs/Expert%20Color%20Choices.pdf)\
-`          * `[`http://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3`](http://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3)\
-`          * `[`https://personal.sron.nl/~pault/`](https://personal.sron.nl/~pault/)
+- Clarity - no ambiguity and confusion, clear color/symbol choices for both color and b/w printing, be mindful of colorblindness, use labels (with units!) + figure captions, fontsize/type should match manuscript text (although there is debate over serif vs. sans-serif font), avoid excessive abbreviations whenever possible, all plots/graphs consistent in style 
+- Precision - truthful results and distortion free presentation, be careful about unconventional scaling and x/y axis choices, 3D representations, non-zero y-axis  
+- Efficiency - no unnecessary “junk” in your graphs, appropriate for the intended medium (talk, paper, poster) 
+- Resources: 
+`   * [Ten Simple Rules for Better Figures, Rougier, Droettboom, Bourne, 2014](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833 "wikilink")\
+`   * [http://www.roymfrancis.com/elegant-scientific-graphs-learning-from-examples/](http://www.roymfrancis.com/elegant-scientific-graphs-learning-from-examples/)`   
+`   * [https://betterfigures.org/](https://betterfigures.org/)`  
+`   * [http://betterposters.blogspot.com/](http://betterposters.blogspot.com/)`    
+`   * Color choices:  
+`          * [http://www.stonesc.com/pubs/Expert%20Color%20Choices.pdf](http://www.stonesc.com/pubs/Expert%20Color%20Choices.pdf)\
+`          * [http://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3](http://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3)\
+`          * [https://personal.sron.nl/~pault/](https://personal.sron.nl/~pault/)
 
 Histograms:
 
-` * Picking bin widths: `[`https://onlinelibrary.wiley.com/doi/10.1002/pmrj.12145`](https://onlinelibrary.wiley.com/doi/10.1002/pmrj.12145)\
-` * General tips: `[`https://towardsdatascience.com/histograms-why-how-431a5cfbfcd5`](https://towardsdatascience.com/histograms-why-how-431a5cfbfcd5)
+- Picking bin widths: [https://onlinelibrary.wiley.com/doi/10.1002/pmrj.12145](https://onlinelibrary.wiley.com/doi/10.1002/pmrj.12145)\
+- General tips: [https://towardsdatascience.com/histograms-why-how-431a5cfbfcd5](https://towardsdatascience.com/histograms-why-how-431a5cfbfcd5)
 
 ===== Matplotlib ====
 
@@ -35,8 +35,8 @@ np
 
 def LJ_potential(r,sigma,epsilon,r_cut):
 
-`   conds = [r < r_cut, r >= r_cut]`\
-`   funcs = [lambda x: 4*epsilon*((sigma/x)**(12)-(sigma/x)**6) , lambda x: 0]`\
+`   conds = [r < r_cut, r >= r_cut] 
+`   funcs = [lambda x: 4*epsilon*((sigma/x)**(12)-(sigma/x)**6) , lambda x: 0] 
 `   return np.piecewise(r, conds, funcs)`
 
 fig, ax = plt.subplots(1, 1)
@@ -98,14 +98,14 @@ mpl.rcParams\[\'ytick.direction\'\] = \"in\"
 
 def LJ_potential(r,sigma,epsilon,r_cut):
 
-`   conds = [r < r_cut, r >= r_cut]`\
-`   funcs = [lambda x: 4*epsilon*((sigma/x)**(12)-(sigma/x)**6) , lambda x: 0]`\
+`   conds = [r < r_cut, r >= r_cut] 
+`   funcs = [lambda x: 4*epsilon*((sigma/x)**(12)-(sigma/x)**6) , lambda x: 0] 
 `   return np.piecewise(r, conds, funcs)`
 
 fig, ax = plt.subplots(1, 1, figsize=(6,4)) axins = inset_axes(ax,
 width=\"60%\", height=\"50%\", loc=1,
 
-`                  bbox_to_anchor=(.2, .4, .6, .5),`\
+`                  bbox_to_anchor=(.2, .4, .6, .5), 
 `                  bbox_transform=ax.transAxes)`
 
 r = np.arange(0.6,4,0.001) ax.plot(r,
@@ -166,9 +166,9 @@ Then, in your LaTeX document one can simply include this figure with:
 
 `<code LaTeX>`{=html} \\begin{figure}\[!t\]
 
-`   \centering`\
-`   \includegraphics{my_shiny_plot.pdf}`\
-`   \caption{A shiny plot}`\
+`   \centering 
+`   \includegraphics{my_shiny_plot.pdf} 
+`   \caption{A shiny plot} 
 `   \label{fig:shiny}`
 
 \\end{figure}
@@ -219,16 +219,16 @@ matplotlib.pyplot as plt
 
 files_to_plot = \[\] for subdir, dirs, files in os.walk(\'./out/\'):
 
-`   for filename in files:`\
-`       filepath = subdir + filename`\
-`       if filepath.endswith(".pressure.dat"):`\
+`   for filename in files: 
+`       filepath = subdir + filename 
+`       if filepath.endswith(".pressure.dat"): 
 `           files_to_plot.append(filepath)`
 
 fig, ax = plt.subplots(1, 1)
 
 for i,f in enumerate(files_to_plot):
 
-`   data = np.genfromtxt(f) # open the file`\
+`   data = np.genfromtxt(f) # open the file 
 `   ax.plot(data[:,0],data[:,1], label="%s"%f) # plot`
 
 ax.set_xlabel(r\'\"time\" \$\\ \[\\mathrm{ MC \\ cycles}\]\$\')
@@ -251,7 +251,7 @@ matplotlib.pyplot as plt from matplotlib import cm
 
 def P_correction(rho,sigma,epsilon,cutoff):
 
-`   c = 16/3.*np.pi*rho**2*sigma**3*epsilon*(2/3.0*(sigma/cutoff)**9-(sigma/cutoff)**3)`\
+`   c = 16/3.*np.pi*rho**2*sigma**3*epsilon*(2/3.0*(sigma/cutoff)**9-(sigma/cutoff)**3) 
 `   return c`
 
 1.  find all files in a folder which end on \"pressure.dat\"
@@ -259,15 +259,15 @@ def P_correction(rho,sigma,epsilon,cutoff):
 files_to_plot = \[\] L = \[\] N = \[\] T = \[\] for subdir, dirs, files
 in os.walk(\'./out/\'):
 
-`   for filename in files:`\
-`       filepath = subdir + filename`\
-`       if filepath.endswith(".pressure.dat"):`\
-`           # finds all floats in filename - expecting three (N,L and T)`\
-`           all_floats = re.findall(r"[-+]?\d*\.\d+|\d+", filepath)`\
-`           if len(all_floats)>0:`\
-`               L.append(float(all_floats[1]))`\
-`               N.append(float(all_floats[2]))`\
-`               T.append(float(all_floats[0]))`\
+`   for filename in files: 
+`       filepath = subdir + filename 
+`       if filepath.endswith(".pressure.dat"): 
+`           # finds all floats in filename - expecting three (N,L and T) 
+`           all_floats = re.findall(r"[-+]?\d*\.\d+|\d+", filepath) 
+`           if len(all_floats)>0: 
+`               L.append(float(all_floats[1])) 
+`               N.append(float(all_floats[2])) 
+`               T.append(float(all_floats[0])) 
 `               files_to_plot.append(filepath)`
 
 1.  sorting one list according to values in another list, e.g. make sure
@@ -303,14 +303,14 @@ sigma = 1. epsilon = 1. cutoff = 3.
 
 for i,f in enumerate(files_to_plot):
 
-`   data = np.genfromtxt(f)`\
-`   data = data[20:]`\
-`   rho = N[i]/L[i]**3`\
-`   P = np.average(data[:,1])`\
-`   P_ex = P_correction(rho,sigma,epsilon,cutoff)`\
-`   if T[i]==0.9:`\
-`       ax1.scatter(rho, P+P_ex, label="%1.3f"%rho, color=colors[i])`\
-`   else:`\
+`   data = np.genfromtxt(f) 
+`   data = data[20:] 
+`   rho = N[i]/L[i]**3 
+`   P = np.average(data[:,1]) 
+`   P_ex = P_correction(rho,sigma,epsilon,cutoff) 
+`   if T[i]==0.9: 
+`       ax1.scatter(rho, P+P_ex, label="%1.3f"%rho, color=colors[i]) 
+`   else: 
 `       ax2.scatter(rho, P+P_ex, label="%1.3f"%rho, color=colors[i])`
 
 ax1.set_xlabel(r\'\$\\rho \\ \[m/\\sigma\^3\]\$\') ax1.set_ylabel(r\'\$p
@@ -329,16 +329,16 @@ pretty difficult to read them off by eye, especially if the axes are
 logarithmic. [g3data](https://github.com/pn2200/g3data "wikilink") is a
 nice, but old, tool to do this.
 
-` - install g3data`\
-` - take screenshot of the plot in question and save it as png somewhere`\
-` - open the png with g3data`\
-` - set reference points/values on the axes, set logarithmic axes if needed`\
-` - click on the data points you want to extract`\
+` - install g3data 
+` - take screenshot of the plot in question and save it as png somewhere 
+` - open the png with g3data 
+` - set reference points/values on the axes, set logarithmic axes if needed 
+` - click on the data points you want to extract 
 ` - save as txt somewhere`
 
 ##### install g3data on Mac {#install_g3data_on_mac}
 
-`brew install automake autoconf gtk+ git clone `[`https://github.com/pn2200/g3data.git`](https://github.com/pn2200/g3data.git)` cd g3data/ autoreconf -i ./configure make ./g3data/g3data`
+`brew install automake autoconf gtk+ git clone [https://github.com/pn2200/g3data.git](https://github.com/pn2200/g3data.git)` cd g3data/ autoreconf -i ./configure make ./g3data/g3data`
 
 ##### install g3data on Ubuntu {#install_g3data_on_ubuntu}
 

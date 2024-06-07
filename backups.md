@@ -1,9 +1,9 @@
-###### Backups and other useful file transfer operations {#backups_and_other_useful_file_transfer_operations}
+# Backups and other useful file transfer operations 
 
 Two main reasons for backups:
 
-` * to protect against broken hardware   `\
-` * to protect against your own stupidity `
+- to protect against broken hardware  
+- to protect against your own stupidity
 
 Do backups on a regular basis. Both of your computer/operating system as
 a whole as well as your simulation data. Ideally, you want your
@@ -14,8 +14,8 @@ because most of the time you can recover a broken OS.
 
 There are many programs to do automatic backups, two of them are:
 
-` * backintime - ubuntu backup scheduler `[`https://backintime.readthedocs.io/en/latest`](https://backintime.readthedocs.io/en/latest)\
-` * Time Machine - Mac backup scheduler `[`https://support.apple.com/mac-backup`](https://support.apple.com/mac-backup)
+- backintime - ubuntu backup scheduler [https://backintime.readthedocs.io/en/latest](https://backintime.readthedocs.io/en/latest)
+- Time Machine - Mac backup scheduler [https://support.apple.com/mac-backup](https://support.apple.com/mac-backup)
 
 In general, there are two types of backups, full backups, which means a
 complete copy of all data, usually resulting in large amounts of data
@@ -26,12 +26,12 @@ is needed to restore data.
 
 What to backup:
 
-` * input scripts to run simulations `\
-` * trajectories, log files, other output from simulations (`[`trim`](simulation:modifying_gsd_trajectories "wikilink")` down if too large, make zip/tar archives)`\
-` * analyzing scripts `\
-` * plotting scripts `\
-` * README files `\
-` * Code (should be automatically done with git/github anyway!)`
+- input scripts to run simulations  
+- trajectories, log files, other output from simulations ([trim](simulation:modifying_gsd_trajectories "wikilink")` down if too large, make zip/tar archives) 
+- analyzing scripts  
+- plotting scripts  
+- README files  
+- Code (should be automatically done with git/github anyway!)`
 
 When actively working on a project, a good backup frequency is about \~1
 week and you shouldn\'t delete too much but clean up and update data
@@ -42,11 +42,11 @@ location.
 
 What not to backup:
 
-` * cluster log files (e.g. slurm.out,..)`\
-` * random testing data and files (periodically clean up your projects/folders)`\
-` * unnecessary output`
+- cluster log files (e.g. slurm.out,..) 
+- random testing data and files (periodically clean up your projects/folders) 
+- unnecessary output`
 
-===== Sync files using Globus (webpage) ====
+## Sync files using Globus (webpage) 
 
 Globus - <https://www.globus.org/> is a webpage that helps file
 transferring. It can do a lot of things, but the most important features
@@ -57,7 +57,7 @@ data transfer. Here are some how-to\'s:
 <https://docs.globus.org/how-to/>, also here:
 <https://docs.globus.org/>.
 
-#### Setup for Cluster + Box.com {#setup_for_cluster_box.com}
+## Setup for Cluster + Box.com 
 
 This is very straightforward. Log into Globus <https://www.globus.org/>,
 UIUC has a subscription, you will need to use DUO authentification with
@@ -68,8 +68,8 @@ storage to Globus, they call this a \"Collection\". On the other search
 box you can link a Cluster (Campuscluster or Delta, maybe more). Their
 respective names to search for are:
 
-` * Delta = NCSA Delta Collection`\
-` * CampusCluster = Illinois Research Storage (without BOX)`
+- Delta = NCSA Delta Collection 
+- CampusCluster = Illinois Research Storage (without BOX)`
 
 Now you can transfer between the two, using the \"Transfer/Sync\" Button
 in the middle. There are advanced options under \'Transfer and Timer
@@ -79,7 +79,7 @@ transfer both directions, the arrows on the \"Start\" button indicate
 direction. You can queue multiple transfers at the same time, they show
 up under \"Activities\" as they are progressing.
 
-#### Setup for Local Computer/Laptop + Box.com {#setup_for_local_computerlaptop_box.com}
+## Setup for Local Computer/Laptop + Box.com 
 
 To be able to transfer files from/to your local device (Computer or
 Laptop) you need to install a program called Globus Connect Personal. It
@@ -103,7 +103,7 @@ complex tasks. It also has a Python API
 of these things are not tested by anyone so far. Edit this as we gain
 experience.
 
-##### Sync files with Box.com over ftp (terminal) {#sync_files_with_box.com_over_ftp_terminal}
+## Sync files with Box.com over ftp (terminal)
 
 You might find yourself in the situation that you want or need to
 transfer a larger number of files from or to the box and the webpage
@@ -123,8 +123,8 @@ Now you need to have *ncftp* installed, type it into the terminal to see
 if it is installed. If you have *ssh* installed you probably are good to
 go. If not you need to install it first.
 
-` * Windows users: look into filezilla (?). `\
-` * Mac users: `*`brew install ncftp`*`.`
+- Windows users: look into filezilla (?).  
+- Mac users: `*`brew install ncftp`*`.`
 
 Now to actually transfer files:
 `ncftp -u ``<username>`{=html}` -p ``<password>`{=html}` ftp.box.com`
@@ -165,7 +165,7 @@ For downloading files/folders, use *ncftget*. In practice, all of this
 is fairly limited and clunky. It is best to install a more powerful ftp
 client or program.
 
-#### Sync files with Box.com over ftp in a script (terminal) {#sync_files_with_box.com_over_ftp_in_a_script_terminal}
+## Sync files with Box.com over ftp in a script (terminal) {#sync_files_with_box.com_over_ftp_in_a_script_terminal}
 
 This can be useful if you want to sync an entire folder as is to box.
 Copy this script to the folder to sync, adjust username, passwd, and
@@ -180,15 +180,15 @@ dir=\`pwd\`
 
 files=\`find . -type f -maxdepth 1\` echo \$files for f in \$files do
 
-`   ftp -in <<HERE`\
-`   open $ftp_site`\
-`   user $username $passwd`\
-`   passive on`\
-`   epsv`\
-`   cd $remote/`\
-`   prompt n`\
-`   mput $f`\
-`   close`\
+`   ftp -in <<HERE 
+`   open $ftp_site 
+`   user $username $passwd 
+`   passive on 
+`   epsv 
+`   cd $remote/ 
+`   prompt n 
+`   mput $f 
+`   close 
 `   bye`
 
 HERE done
@@ -197,17 +197,17 @@ HERE done
 
 folder=\`find . -type d\` echo \$folder for f in \$folder do
 
-`   cd $dir/$f`\
-`   ftp -in <<HERE`\
-`   open $ftp_site`\
-`   user $username $passwd`\
-`   passive on`\
-`   epsv`\
-`   mkdir $remote/$f`\
-`   cd $remote/$f`\
-`   prompt n`\
-`   mput *`\
-`   close`\
+`   cd $dir/$f 
+`   ftp -in <<HERE 
+`   open $ftp_site 
+`   user $username $passwd 
+`   passive on 
+`   epsv 
+`   mkdir $remote/$f 
+`   cd $remote/$f 
+`   prompt n 
+`   mput * 
+`   close 
 `   bye`
 
 HERE done
@@ -231,13 +231,13 @@ lftp -u \"\$username\",\"\$passwd\" \$ftp_site \<\<HERE set
 `</code>`{=html} This script will sync the entire folder and subfolders,
 only copying newer files.
 
-#### Sync files with Box.com over ftp from Pitt cluster (terminal) {#sync_files_with_box.com_over_ftp_from_pitt_cluster_terminal}
+## Sync files with Box.com over ftp from Pitt cluster (terminal)
 
 use *lftp*. So, type *lftp* into your terminal. Then *user
 `<username>`{=html}\@illinois.edu*, type your password, then you can use
 the same *lcd*, *cd*, *put*, *get* commands like described above.
 
-##### Rclone for Box.com syncing {#rclone_for_box.com_syncing}
+## Rclone for Box.com syncing 
 
 If ftp or ncftp etc don\'t quite suit your needs, try
 [Rclone](https://rclone.org/box/ "wikilink"). Most common limitation is
@@ -246,15 +246,15 @@ NOT up/down-load ALL files again, but skip the already existing ones.
 
 First, install Rclone:
 
-` * Mac `*`brew install rclone`*` `\
-` * Linux `*`curl `[`https://rclone.org/install.sh`](https://rclone.org/install.sh)` | sudo bash`*` (note: if you don't have admin/sudo rights, try installing from `[`source`](https://rclone.org/install/#install-from-source "wikilink")`))`
+- Mac `*`brew install rclone`*`  
+- Linux `*`curl [https://rclone.org/install.sh](https://rclone.org/install.sh)` | sudo bash`*` (note: if you don't have admin/sudo rights, try installing from [source](https://rclone.org/install/#install-from-source "wikilink")`))`
 
 Then, configure it, following these
 [instructions](https://rclone.org/box/ "wikilink") (usually default
 \'enter\' is fine). Now you can use it.
 
 Most useful commands:
-`rclone sync /local/path/ remote:/remote/path/. #sync, see `[`https://rclone.org/commands/rclone_sync/`](https://rclone.org/commands/rclone_sync/)` rclone lsd remote: #list all remote folders`
+`rclone sync /local/path/ remote:/remote/path/. #sync, see [https://rclone.org/commands/rclone_sync/](https://rclone.org/commands/rclone_sync/)` rclone lsd remote: #list all remote folders`
 Useful flags for *sync* are *\--dry-run* to test first what would
 happen, check that it\'s correct. And also *-P* for progress output. See
 <https://rclone.org/commands/> for a list and documentation of all

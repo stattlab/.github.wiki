@@ -3,10 +3,10 @@
 This is a quick tutorial for turning jupyter notebooks into an
 interactive webpage everyone can see and use. You need:
 
-` * a jupyter notebook you want to put online (which already runs locally)`\
-` * nbinteract (https://www.nbinteract.com/) `\
-` * a github  (https://github.com/) account and a git repository for this project `\
-` * some way of hosting the final webpage (i.e., on the group webpage or on `[`https://pages.github.com/`](https://pages.github.com/)`)`
+- a jupyter notebook you want to put online (which already runs locally) 
+- nbinteract (https://www.nbinteract.com/)  
+- a github  (https://github.com/) account and a git repository for this project  
+- some way of hosting the final webpage (i.e., on the group webpage or on [https://pages.github.com/](https://pages.github.com/)`)`
 
 First, create the notebook as needed. Use ipwidgets or nbinteract
 features for interactive sliders and user input. Commit and push the

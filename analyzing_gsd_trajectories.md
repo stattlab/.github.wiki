@@ -31,12 +31,12 @@ gsd.hoomd.HOOMDTrajectory(in_file) N_frames = int(in_file.nframes)
 
 for i,frame in enumerate(trajectory):
 
-`   # Quantities in the frame are numpy arrays`\
-`   Box = frame.configuration.box[0:3]`\
-`   pos = frame.particles.position`\
-`   vel = frame.particles.velocity   `\
-`   ids = frame.particles.typeid`\
-`    `\
+`   # Quantities in the frame are numpy arrays 
+`   Box = frame.configuration.box[0:3] 
+`   pos = frame.particles.position 
+`   vel = frame.particles.velocity    
+`   ids = frame.particles.typeid 
+`     
 `   # Do calculation on a frame `
 
 1.  Average, save, \... results
@@ -77,8 +77,8 @@ In practice, it is useful to use numpy for this task:
 
 `<code Python>`{=html} def dist_pbc(x0, x1, box):
 
-`   d = x0 - x1`\
-`   d_min_image = np.where(d > 0.5*box, d - box, np.where(d < -0.5*box, d + box , d))`\
+`   d = x0 - x1 
+`   d_min_image = np.where(d > 0.5*box, d - box, np.where(d < -0.5*box, d + box , d)) 
 `   return d_min_image`
 
 `</code>`{=html}
@@ -93,9 +93,9 @@ between the points in *x0* and *x1*.
 For calculating many distances it is worthwhile to look into scipy
 functions and other existing code:
 
-` * `[` scipy.spatial.distance`](https://docs.scipy.org/doc/scipy/reference/spatial.distance.html "wikilink")\
-` * `[` sklearn.neighbors`](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.neighbors "wikilink")\
-` * `[` freud`](https://freud.readthedocs.io/en/stable/modules/density.html "wikilink")
+- [ scipy.spatial.distance](https://docs.scipy.org/doc/scipy/reference/spatial.distance.html "wikilink")\
+- [ sklearn.neighbors](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.neighbors "wikilink")\
+- [ freud](https://freud.readthedocs.io/en/stable/modules/density.html "wikilink")
 
 ##### Calculate the center of mass in a box with periodic boundary conditions {#calculate_the_center_of_mass_in_a_box_with_periodic_boundary_conditions}
 
@@ -106,14 +106,14 @@ a
 
 `<code Python>`{=html} def calc_CM(points,box):
 
-`   # transform coords from -L/2,L/2 to 0,2pi range`\
-`   theta = (points + 0.5*box)/box*2.0*np.pi`\
-`   # calculate average`\
-`   si = np.sin(theta)`\
-`   co = np.cos(theta)`\
-`   theta_av = np.arctan2(-np.average(si,axis=0),-np.average(co,axis=0)) + np.pi`\
-`   # transform coords back to -L/2,L/2 range`\
-`   z_com = box*theta_av/(2.0*np.pi) -  0.5*box`\
+`   # transform coords from -L/2,L/2 to 0,2pi range 
+`   theta = (points + 0.5*box)/box*2.0*np.pi 
+`   # calculate average 
+`   si = np.sin(theta) 
+`   co = np.cos(theta) 
+`   theta_av = np.arctan2(-np.average(si,axis=0),-np.average(co,axis=0)) + np.pi 
+`   # transform coords back to -L/2,L/2 range 
+`   z_com = box*theta_av/(2.0*np.pi) -  0.5*box 
 `   return z_com`
 
 `</code>`{=html}
@@ -126,37 +126,37 @@ Find polymers in a gsd:
 
 def connected_components(lists):
 
-`   R"""`\
+`   R""" 
 `   merges lists with common elements`
 
 `   args: bonds from configuration in gsd file (i.e, frame.bonds.group)`
 
 `   returns: list of connected particles by id (no specific sorting guaranteed) `
 
-`   Useful for finding bonded particles in a configuration, tested for`\
-`   linear polymers with consecutive bonds (e.g., 0-1-2-3-4-5, 6-7-8-9-10,..)`\
-`   and non consecutive ids (e.g., 0-5-6-8-10, 1-4-3-2-9,...). Will also work with `\
-`   stars, combs,... (not sure about ring polymers, not tested.)`\
+`   Useful for finding bonded particles in a configuration, tested for 
+`   linear polymers with consecutive bonds (e.g., 0-1-2-3-4-5, 6-7-8-9-10,..) 
+`   and non consecutive ids (e.g., 0-5-6-8-10, 1-4-3-2-9,...). Will also work with  
+`   stars, combs,... (not sure about ring polymers, not tested.) 
 `   Works with ints as well as str, and probably other types too.`
 
-`   """`\
-`   `\
-`   neighbors = defaultdict(set)`\
-`   seen = set()`\
-`   for each in lists:`\
-`       for item in each:`\
-`           neighbors[item].update(each)`\
-`   def component(node, neighbors=neighbors, seen=seen, see=seen.add):`\
-`       nodes = set([node])`\
-`       next_node = nodes.pop`\
-`       while nodes:`\
-`           node = next_node()`\
-`           see(node)`\
-`           nodes |= neighbors[node] - seen`\
-`           yield node`\
-`   for node in neighbors:`\
-`       if node not in seen:`\
-`           yield sorted(component(node))`\
+`   """ 
+`    
+`   neighbors = defaultdict(set) 
+`   seen = set() 
+`   for each in lists: 
+`       for item in each: 
+`           neighbors[item].update(each) 
+`   def component(node, neighbors=neighbors, seen=seen, see=seen.add): 
+`       nodes = set([node]) 
+`       next_node = nodes.pop 
+`       while nodes: 
+`           node = next_node() 
+`           see(node) 
+`           nodes |= neighbors[node] - seen 
+`           yield node 
+`   for node in neighbors: 
+`       if node not in seen: 
+`           yield sorted(component(node)) 
 `           `
 
 `</code>`{=html} Usage is as simple as this:
@@ -170,7 +170,7 @@ polymers = connected_components(bonds)
 
 for polymer in polymers:
 
-`   # do something with each polymer`\
+`   # do something with each polymer 
 `   print(polymer)`
 
 `</code>`{=html}

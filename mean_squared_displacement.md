@@ -34,20 +34,20 @@ bonds\[np.where((bonds\[:-1,1\]-bonds\[1:,0\])!=0)\[0\]+1\]\[:,0\] time0
 
 for frame in trajectory\[10:\]:
 
-`   unwrapped_positions = frame.particles.position + frame.particles.image*box`\
-`   unwrapped_positions = unwrapped_positions - np.mean(unwrapped_positions,axis=0)`\
-`   all_unwrapped_positions.append(unwrapped_positions)`\
-`   polymers = np.split(unwrapped_positions,polymer_delimiters)`\
-`   unwrapped_coms = []`\
-`   `\
-`   for p in polymers:`\
-`       com = np.mean(p,axis=0)`\
-`       unwrapped_coms.append(com)`\
-`     `\
-`   unwrapped_coms_tiled = np.repeat(unwrapped_coms,len(p),axis=0)`\
+`   unwrapped_positions = frame.particles.position + frame.particles.image*box 
+`   unwrapped_positions = unwrapped_positions - np.mean(unwrapped_positions,axis=0) 
+`   all_unwrapped_positions.append(unwrapped_positions) 
+`   polymers = np.split(unwrapped_positions,polymer_delimiters) 
+`   unwrapped_coms = [] 
+`    
+`   for p in polymers: 
+`       com = np.mean(p,axis=0) 
+`       unwrapped_coms.append(com) 
+`      
+`   unwrapped_coms_tiled = np.repeat(unwrapped_coms,len(p),axis=0) 
 `   all_unwrapped_coms_particles.append(unwrapped_positions-unwrapped_coms_tiled)`
 
-`   all_unwrapped_coms.append(unwrapped_coms)`\
+`   all_unwrapped_coms.append(unwrapped_coms) 
 `   times.append(frame.configuration.step-time0)`
 
 all_unwrapped_positions = np.array(all_unwrapped_positions) \# shape =
@@ -101,21 +101,21 @@ plt.savefig(\'plot_KG_melt_MSD.png\') plt.show()
 Straightforward calculation according to mathematical definition:
 `<code Python>`{=html} def msd_straight_forward(r):
 
-`   R"""`\
+`   R""" 
 `   Default way of calculating mean square displacement`
 
-`   args: r (array) positions of particle/com over time. This only works`\
+`   args: r (array) positions of particle/com over time. This only works 
 `   if the timesteps are evenly spaced.`
 
 `   returns: mean square displacement (array)`
 
-`   """`\
-`   shifts = np.arange(len(r))`\
+`   """ 
+`   shifts = np.arange(len(r)) 
 `   msds = np.zeros(shifts.size)`
 
-`   for i, shift in enumerate(shifts):`\
-`       diffs = r[:-shift if shift else None] - r[shift:]`\
-`       sqdist = np.square(diffs).sum(axis=1)`\
+`   for i, shift in enumerate(shifts): 
+`       diffs = r[:-shift if shift else None] - r[shift:] 
+`       sqdist = np.square(diffs).sum(axis=1) 
 `       msds[i] = sqdist.mean()`
 
 `   return msds`
@@ -126,61 +126,61 @@ More efficient implementation using Fourier transform:
 
 `<code Python>`{=html} def autocorrFFT(x):
 
-`   R"""`\
+`   R""" 
 `   caclulates autocorrelation function of signal`
 
-`   args: x (array) signal`\
+`   args: x (array) signal 
 `   returns: autocorrelation function (array)`
 
-`   There are different convetions to define autocorrelation,`\
-`   convention A is the wikipedia one <`[`https://en.wikipedia.org/wiki/Autocorrelation`](https://en.wikipedia.org/wiki/Autocorrelation)`>`\
+`   There are different convetions to define autocorrelation, 
+`   convention A is the wikipedia one <[https://en.wikipedia.org/wiki/Autocorrelation](https://en.wikipedia.org/wiki/Autocorrelation)`> 
 `   convention B is multiplied by (N-m)`
 
-`   The Wiener Khinchin theorem says that the  power spectral density (PSD)`\
-`   of a function is the Fourier transform of the autocorrelation. See`\
-`   <`[`https://en.wikipedia.org/wiki/Wiener%E2%80%93Khinchin_theorem`](https://en.wikipedia.org/wiki/Wiener%E2%80%93Khinchin_theorem)`>`
+`   The Wiener Khinchin theorem says that the  power spectral density (PSD) 
+`   of a function is the Fourier transform of the autocorrelation. See 
+`   <[https://en.wikipedia.org/wiki/Wiener%E2%80%93Khinchin_theorem](https://en.wikipedia.org/wiki/Wiener%E2%80%93Khinchin_theorem)`>`
 
-`   So, compute PSD of x and back fourier transform it to get the`\
-`   autocorrelation (in convention B). It's the cyclic autocorrelation, so`\
+`   So, compute PSD of x and back fourier transform it to get the 
+`   autocorrelation (in convention B). It's the cyclic autocorrelation, so 
 `   zero-padding is needed to get the non-cyclic autocorrelation.`
 
-`   """`\
-`   N=len(x)`\
-`   F = np.fft.fft(x, n=2*N)  #2*N because of zero-padding`\
-`   PSD = F * F.conjugate()`\
-`   res = np.fft.ifft(PSD)`\
-`   res= (res[:N]).real   #now we have the autocorrelation in convention B`\
-`   n=N*np.ones(N)-np.arange(0,N) #divide res(m) by (N-m)`\
+`   """ 
+`   N=len(x) 
+`   F = np.fft.fft(x, n=2*N)  #2*N because of zero-padding 
+`   PSD = F * F.conjugate() 
+`   res = np.fft.ifft(PSD) 
+`   res= (res[:N]).real   #now we have the autocorrelation in convention B 
+`   n=N*np.ones(N)-np.arange(0,N) #divide res(m) by (N-m) 
 `   return res/n #this is the autocorrelation in convention A`
 
 def msd_fft(r):
 
-`   R"""`\
+`   R""" 
 `   calculates mean square displacement`
 
-`   args: r (array) positions of particle/com over time.`\
+`   args: r (array) positions of particle/com over time. 
 `   returns: mean square displacement (array)`
 
-`   Algorithm as described in section 4.2 and 4.1 of`\
-`   'nMoldyn - Interfacing spectroscopic experiments, molecular dynamics`\
-`   simulations and models for time correlation functions,`\
-`   V. Calandrini, E. Pellegrini, P. Calligari, K. Hinsen, G.R. Kneller`\
-`   <`[`https://doi.org/10.1051/sfn/201112010`](https://doi.org/10.1051/sfn/201112010)`>'`
+`   Algorithm as described in section 4.2 and 4.1 of 
+`   'nMoldyn - Interfacing spectroscopic experiments, molecular dynamics 
+`   simulations and models for time correlation functions, 
+`   V. Calandrini, E. Pellegrini, P. Calligari, K. Hinsen, G.R. Kneller 
+`   <[https://doi.org/10.1051/sfn/201112010](https://doi.org/10.1051/sfn/201112010)`>'`
 
-`   This algorithm works only if the timesteps are evenly spaced.`\
-`   It is faster thant the straightforward implementation and yields the`\
+`   This algorithm works only if the timesteps are evenly spaced. 
+`   It is faster thant the straightforward implementation and yields the 
 `   same results.`
 
-`   """`\
-`   N=len(r)`\
-`   D=np.square(r).sum(axis=1)`\
-`   D=np.append(D,0)`\
-`   S2=sum([autocorrFFT(r[:, i]) for i in range(r.shape[1])])`\
-`   Q=2*D.sum()`\
-`   S1=np.zeros(N)`\
-`   for m in range(N):`\
-`       Q=Q-D[m-1]-D[N-m]`\
-`       S1[m]=Q/(N-m)`\
+`   """ 
+`   N=len(r) 
+`   D=np.square(r).sum(axis=1) 
+`   D=np.append(D,0) 
+`   S2=sum([autocorrFFT(r[:, i]) for i in range(r.shape[1])]) 
+`   Q=2*D.sum() 
+`   S1=np.zeros(N) 
+`   for m in range(N): 
+`       Q=Q-D[m-1]-D[N-m] 
+`       S1[m]=Q/(N-m) 
 `   return S1-2*S2`
 
 `</code>`{=html}
@@ -223,107 +223,107 @@ to_take_all=\[np.arange(0,N_frames,1)\]
 
 for q in range(len(to_take_all)):
 
-`   frames_to_take=to_take_all[q]`\
-`   time=[]`\
-`   # array for all center of masses for all polymers at all times`\
-`   C=[[] for i in range(len(frames_to_take))]`\
-`   # array for all positions`\
-`   Pos=np.zeros((len(frames_to_take),trajectory[0].particles.N,3))`\
-`   Pos_minus_com=np.zeros((len(frames_to_take),trajectory[0].particles.N,3))`\
+`   frames_to_take=to_take_all[q] 
+`   time=[] 
+`   # array for all center of masses for all polymers at all times 
+`   C=[[] for i in range(len(frames_to_take))] 
+`   # array for all positions 
+`   Pos=np.zeros((len(frames_to_take),trajectory[0].particles.N,3)) 
+`   Pos_minus_com=np.zeros((len(frames_to_take),trajectory[0].particles.N,3)) 
 `   image_checksum=0`
 
-`   for k,j in enumerate(frames_to_take):`\
-`       sys.stdout.write("\rCurrent frame %3d/%3d"%(k,N_frames))`\
-`       sys.stdout.flush()`\
-`       # get positions and unwrap them`\
-`       b=trajectory[j].configuration.box[0:3]`\
-`       pos=trajectory[j].particles.position+trajectory[j].particles.image*b`\
-`       Pos[k]=pos`\
-`       # create checksum for images - if images are not written out, msd will be wrong`\
-`       # todo: find better way of doing this`\
-`       image_checksum += np.sum(trajectory[j].particles.image)`\
-`       # get bonds and figure out which particles are in a polymer`\
-`       polymers = connected_components(trajectory[j].bonds.group)`\
-`       pos_minus_com=[]`\
-`       # calculate center of mass for each polymer`\
-`       for pol in polymers:`\
-`           ids=np.unique(pol)`\
-`           com = np.average(pos[ids],axis=0)`\
-`           C[k].append(com)`\
+`   for k,j in enumerate(frames_to_take): 
+`       sys.stdout.write("\rCurrent frame %3d/%3d"%(k,N_frames)) 
+`       sys.stdout.flush() 
+`       # get positions and unwrap them 
+`       b=trajectory[j].configuration.box[0:3] 
+`       pos=trajectory[j].particles.position+trajectory[j].particles.image*b 
+`       Pos[k]=pos 
+`       # create checksum for images - if images are not written out, msd will be wrong 
+`       # todo: find better way of doing this 
+`       image_checksum += np.sum(trajectory[j].particles.image) 
+`       # get bonds and figure out which particles are in a polymer 
+`       polymers = connected_components(trajectory[j].bonds.group) 
+`       pos_minus_com=[] 
+`       # calculate center of mass for each polymer 
+`       for pol in polymers: 
+`           ids=np.unique(pol) 
+`           com = np.average(pos[ids],axis=0) 
+`           C[k].append(com) 
 `           pos_minus_com.append(pos[ids] - com)`
 
-`       Pos_minus_com[k] = np.vstack(pos_minus_com)`\
+`       Pos_minus_com[k] = np.vstack(pos_minus_com) 
 `       time.append(trajectory[j].configuration.step)`
 
-`   # sanity checks`\
-`   # check that images were written out into gsd file`\
-`   if  image_checksum==0:`\
-`       print("""WARNING: either no particle ever left the box or`\
-`       no images were written out in the gsd file - this can lead`\
+`   # sanity checks 
+`   # check that images were written out into gsd file 
+`   if  image_checksum==0: 
+`       print("""WARNING: either no particle ever left the box or 
+`       no images were written out in the gsd file - this can lead 
 `       to a wrong msd calculation""")`
 
-`   # check that timesteps are uniformly spaced - if not, this determination of msd won't work`\
-`   if len(np.unique(np.diff(time)))!=1:`\
-`       print("""ERROR: timesteps are not evenly spaced!`\
-`       mean square displacement is determined with fourier`\
-`       transform method, only works with evenly spaced timesteps""")`\
+`   # check that timesteps are uniformly spaced - if not, this determination of msd won't work 
+`   if len(np.unique(np.diff(time)))!=1: 
+`       print("""ERROR: timesteps are not evenly spaced! 
+`       mean square displacement is determined with fourier 
+`       transform method, only works with evenly spaced timesteps""") 
 `       exit(1)`
 
-`   # acutal calculation of msd COM`\
-`   C=np.array(C)`\
-`   corr=np.zeros((C.shape[1],len(time)))`\
-`   i=0`\
-`   for r in np.rollaxis(C, 1):`\
-`       p=msd_fft(r)`\
-`       corr[i]=p`\
-`       sys.stdout.write("\rCurrent COM %3d/%3d    "%(i,C.shape[1]))`\
-`       sys.stdout.flush()`\
-`       i=i+1`\
-`   mean_x=np.mean(corr,axis=0)`\
-`   f1=open(output_file+'_'+str(q)+"_com.msd", 'w')`\
-`   f1.write("# mean square displacement center of mass polymer\n")`\
-`   f1.write("# timestep g_3(t) \n")`\
-`   i=0`\
-`   for i in range(len(mean_x)):`\
-`       f1.write("%s %f \n"%(str(time[i]-time[0]),mean_x[i]))`\
+`   # acutal calculation of msd COM 
+`   C=np.array(C) 
+`   corr=np.zeros((C.shape[1],len(time))) 
+`   i=0 
+`   for r in np.rollaxis(C, 1): 
+`       p=msd_fft(r) 
+`       corr[i]=p 
+`       sys.stdout.write("\rCurrent COM %3d/%3d    "%(i,C.shape[1])) 
+`       sys.stdout.flush() 
+`       i=i+1 
+`   mean_x=np.mean(corr,axis=0) 
+`   f1=open(output_file+'_'+str(q)+"_com.msd", 'w') 
+`   f1.write("# mean square displacement center of mass polymer\n") 
+`   f1.write("# timestep g_3(t) \n") 
+`   i=0 
+`   for i in range(len(mean_x)): 
+`       f1.write("%s %f \n"%(str(time[i]-time[0]),mean_x[i])) 
 `       i=i+1`
 
-`   # particle msd relative to com`\
-`   C=np.array(Pos_minus_com)`\
-`   corr=np.zeros((C.shape[1],len(time)))`\
-`   i=0`\
-`   for r in np.rollaxis(C, 1):`\
-`       p=msd_fft(r)`\
-`       corr[i]=p`\
-`       sys.stdout.write("\rCurrent particle-com %3d/%3d    "%(i,C.shape[1]))`\
-`       sys.stdout.flush()`\
-`       i=i+1`\
-`   mean_x=np.mean(corr,axis=0)`\
-`   f1=open(output_file+'_'+str(q)+"_particle_com.msd", 'w')`\
-`   f1.write("# mean square displacement monomer-center of mass\n")`\
-`   f1.write("# timestep g_2(t) \n")`\
-`   i=0`\
-`   for i in range(len(mean_x)):`\
-`       f1.write("%s %f \n"%(str(time[i]-time[0]),mean_x[i]))`\
+`   # particle msd relative to com 
+`   C=np.array(Pos_minus_com) 
+`   corr=np.zeros((C.shape[1],len(time))) 
+`   i=0 
+`   for r in np.rollaxis(C, 1): 
+`       p=msd_fft(r) 
+`       corr[i]=p 
+`       sys.stdout.write("\rCurrent particle-com %3d/%3d    "%(i,C.shape[1])) 
+`       sys.stdout.flush() 
+`       i=i+1 
+`   mean_x=np.mean(corr,axis=0) 
+`   f1=open(output_file+'_'+str(q)+"_particle_com.msd", 'w') 
+`   f1.write("# mean square displacement monomer-center of mass\n") 
+`   f1.write("# timestep g_2(t) \n") 
+`   i=0 
+`   for i in range(len(mean_x)): 
+`       f1.write("%s %f \n"%(str(time[i]-time[0]),mean_x[i])) 
 `       i=i+1`
 
-`   # particle msd`\
-`   C=np.array(Pos)`\
-`   corr=np.zeros((C.shape[1],len(time)))`\
-`   i=0`\
-`   for r in np.rollaxis(C, 1):`\
-`       p=msd_fft(r)`\
-`       corr[i]=p`\
-`       sys.stdout.write("\rCurrent particle %3d/%3d    "%(i,C.shape[1]))`\
-`       sys.stdout.flush()`\
-`       i=i+1`\
-`   mean_x=np.mean(corr,axis=0)`\
-`   f1=open(output_file+'_'+str(q)+"_particle.msd", 'w')`\
-`   f1.write("# mean square displacement of monomer\n")`\
-`   f1.write("# timestep g_1(t) \n")`\
-`   i=0`\
-`   for i in range(len(mean_x)):`\
-`       f1.write("%s %f \n"%(str(time[i]-time[0]),mean_x[i]))`\
+`   # particle msd 
+`   C=np.array(Pos) 
+`   corr=np.zeros((C.shape[1],len(time))) 
+`   i=0 
+`   for r in np.rollaxis(C, 1): 
+`       p=msd_fft(r) 
+`       corr[i]=p 
+`       sys.stdout.write("\rCurrent particle %3d/%3d    "%(i,C.shape[1])) 
+`       sys.stdout.flush() 
+`       i=i+1 
+`   mean_x=np.mean(corr,axis=0) 
+`   f1=open(output_file+'_'+str(q)+"_particle.msd", 'w') 
+`   f1.write("# mean square displacement of monomer\n") 
+`   f1.write("# timestep g_1(t) \n") 
+`   i=0 
+`   for i in range(len(mean_x)): 
+`       f1.write("%s %f \n"%(str(time[i]-time[0]),mean_x[i])) 
 `       i=i+1`
 
 sys.stdout.write(\'DONE\\n\') sys.stdout.flush()
@@ -335,4 +335,4 @@ chain can be found here.
 
 ##### References
 
-` * Kremer, Kurt, and Gary S. Grest. "Dynamics of entangled linear polymer melts: A molecular‐dynamics simulation." The Journal of Chemical Physics 92.8 (1990): 5057-5086. `[`doi/10.1063/1.458541`](https://doi.org/10.1063/1.458541 "wikilink")
+- Kremer, Kurt, and Gary S. Grest. "Dynamics of entangled linear polymer melts: A molecular‐dynamics simulation." The Journal of Chemical Physics 92.8 (1990): 5057-5086. [doi/10.1063/1.458541](https://doi.org/10.1063/1.458541 "wikilink")

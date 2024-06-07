@@ -12,10 +12,10 @@ with plugins, compiling from source is preferred by far.
 
 All installations follow the same basic steps:
 
-` * install prerequisites (depends on operating system)`\
-` * download source code (using `[`git`](https://git-scm.com/ "wikilink")` from `[`https://github.com/glotzerlab/hoomd-blue`](https://github.com/glotzerlab/hoomd-blue)`)`\
-` * compile source code (`[` cmake`](https://cmake.org/cmake/help/latest/guide/tutorial/index.html "wikilink")` and `[`make`](https://www.gnu.org/software/make/manual/make.html "wikilink")`)`\
-` * install source code (using make, into a directory in the users home, commonly `*`~/programs`*` or similar)`
+- install prerequisites (depends on operating system) 
+- download source code (using [git](https://git-scm.com/ "wikilink")` from [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)`) 
+- compile source code ([ cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html "wikilink")` and [make](https://www.gnu.org/software/make/manual/make.html "wikilink")`) 
+- install source code (using make, into a directory in the users home, commonly `*`~/programs`*` or similar)`
 
 ###### Installation on different systems {#installation_on_different_systems}
 
@@ -43,7 +43,7 @@ Now we use git to download hoomd-blue. We are going to install hoomd
 into a programs folder. In this example, the programs folder is inside
 of home folder on a Mac. To get to the home folder, create and enter a
 folder called \"programs\", and download hoomd, use these commands:
-`cd mkdir programs cd programs git clone --recursive `[`https://github.com/glotzerlab/hoomd-blue`](https://github.com/glotzerlab/hoomd-blue)
+`cd mkdir programs cd programs git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)
 
 We are then going to enter the folder created from downloading
 hoomd-blue, it is called \"hoomd-blue\", then create and enter a
@@ -98,15 +98,15 @@ your DeveloperTools: (compilers, libraries etc)
 
 Prerequisites:
 
-` * git`\
-` * cmake `\
-` * python3 + packages`\
-` * (optional) nvidia graphics card drivers + cuda  `
+- git 
+- cmake  
+- python3 + packages 
+- (optional) nvidia graphics card drivers + cuda  `
 
 `sudo apt-get install git cmake python3-numpy python3-scipy python3-distutils python3-dev`
 
 Now git can be used to download hoomd-blue:
-`cd ~/programs git clone --recursive `[`https://github.com/glotzerlab/hoomd-blue.git`](https://github.com/glotzerlab/hoomd-blue.git)` cd hoomd-blue git checkout v2.6.0 mkdir build cd build`
+`cd ~/programs git clone --recursive [https://github.com/glotzerlab/hoomd-blue.git](https://github.com/glotzerlab/hoomd-blue.git)` cd hoomd-blue git checkout v2.6.0 mkdir build cd build`
 
 Configure the compilation with cmake. Carefully check that it does find
 the right python, if not use the flag
@@ -116,8 +116,8 @@ compile with make: `<code Bash>`{=html} cmake ../
 -DCMAKE_INSTALL_PREFIX=\"../../hoomd-2.6.0\" -DENABLE_CUDA=OFF
 -DSINGLE_PRECISION=OFF\\
 
-`-DBUILD_TESTING=ON -DENABLE_MPI=OFF\`\
-`-DBUILD_CGCMM=OFF -DBUILD_DEPRECATED=OFF -DENABLE_HPMC_MIXED_PRECISION=OFF \`\
+`-DBUILD_TESTING=ON -DENABLE_MPI=OFF\ 
+`-DBUILD_CGCMM=OFF -DBUILD_DEPRECATED=OFF -DENABLE_HPMC_MIXED_PRECISION=OFF \ 
 `-DBUILD_METAL=OFF -DBUILD_HPMC=OFF -DENABLE_MPI_CUDA=OFF`
 
 `</code>`{=html} if there is a cuda/mpi installation, it should
@@ -152,7 +152,7 @@ and hoomd-blue in the same script executed by the python3 executable.
 `pip install numpy scipy gsd`
 
 Now we download and install hoomd-blue:
-`cd programs/ git clone --recursive `[`https://github.com/glotzerlab/hoomd-blue`](https://github.com/glotzerlab/hoomd-blue)` cd hoomd-blue git checkout v2.9.7 # adjust version number as needed mkdir build && cd build`
+`cd programs/ git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)` cd hoomd-blue git checkout v2.9.7 # adjust version number as needed mkdir build && cd build`
 
 Now we load modules we need for compiling hoomd-blue, again, check
 periodically for the newest versions (But ask about compatibility if
@@ -170,9 +170,9 @@ We use cmake to generate the make files we\'ll need:
 
 Check that everything looks alright. This includes:
 
-` * No error messages because of missing prerequisites`\
-` * Found the correct python executable and library locations (should be the anaconda one)`\
-` * found cuda `
+- No error messages because of missing prerequisites 
+- Found the correct python executable and library locations (should be the anaconda one) 
+- found cuda `
 
 If everything went well, we can actually compile the code `make -j4`
 This may take a while.
@@ -197,7 +197,7 @@ conda and python 3.8 are:
 
 Then you clone the git folder of hoomd and follow a similar procedure as
 the one above:
-`cd programs/ git clone --recursive `[`https://github.com/glotzerlab/hoomd-blue`](https://github.com/glotzerlab/hoomd-blue)` cd hoomd-blue git checkout v2.x.x # adjust version number as needed mkdir build && cd build`
+`cd programs/ git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)` cd hoomd-blue git checkout v2.x.x # adjust version number as needed mkdir build && cd build`
 
 We use cmake to generate the make files we\'ll need:
 `<code Bash>`{=html} cmake ..
@@ -229,13 +229,13 @@ Then, use *conda* to install the python packages required by HOOMD-blue
 
 In the event that the conda install of eigen fails, use the following
 code snippet to install eigen from gitlab.
-`cd ~/scratch mkdir programs cd programs wget `[`https://gitlab.com/libeigen/eigen/-/archive/3.3.9/eigen-3.3.9.tar.bz2`](https://gitlab.com/libeigen/eigen/-/archive/3.3.9/eigen-3.3.9.tar.bz2)` tar -xvf eigen-3.3.9.tar.bz2 cd eigen-3.3.9 mkdir build cd build cmake ../ -DCMAKE_INSTALL_PREFIX=../../eigen-3.3.9_compiled/ make install`
+`cd ~/scratch mkdir programs cd programs wget [https://gitlab.com/libeigen/eigen/-/archive/3.3.9/eigen-3.3.9.tar.bz2](https://gitlab.com/libeigen/eigen/-/archive/3.3.9/eigen-3.3.9.tar.bz2)` tar -xvf eigen-3.3.9.tar.bz2 cd eigen-3.3.9 mkdir build cd build cmake ../ -DCMAKE_INSTALL_PREFIX=../../eigen-3.3.9_compiled/ make install`
 
 Once the necessary packages are installed, we can follow steps similar
 to those described on the HOOMD-blue documentation. Here, we will be
 installing HOOMD-Blue 3.7, as v3.8.0 appears to have installation issues
 at the time of writing.
-`git clone --recursive `[`https://github.com/glotzerlab/hoomd-blue`](https://github.com/glotzerlab/hoomd-blue)` cd hoomd-blue git checkout v3.7.0 git submodule update --init mkdir build cd build cmake .. -DENABLE_GPU=ON -DCMAKE_INSTALL_PREFIX=../../hoomd-blue-3-DHOOMD_GPU_PLATFORM=CUDA-DBUILD_HPMC=OFF -DBUILD_METAL=OFF make install -j4`
+`git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)` cd hoomd-blue git checkout v3.7.0 git submodule update --init mkdir build cd build cmake .. -DENABLE_GPU=ON -DCMAKE_INSTALL_PREFIX=../../hoomd-blue-3-DHOOMD_GPU_PLATFORM=CUDA-DBUILD_HPMC=OFF -DBUILD_METAL=OFF make install -j4`
 
 ##### Install hoomd-blue on Delta Cluster {#install_hoomd_blue_on_delta_cluster}
 
@@ -290,14 +290,14 @@ If you seemingly have a working hoomd installation, but python says:
 *module hoomd not found* or similar import errors. First, let\'s gather
 some information:
 
-` * `*`git status`*` somewhere in the hoomd folder will tell you what version of hoomd you have. You can change it with `*`git checkout v2.6.0`*` etc.  Note the version number.`\
-` * `*`ccmake .`*` in the `*`hoomd/build`*` folder shows you all the flags/configuration used for `*`cmake`*`. Note the folder hoomd is or will be installed in (`*`CMAKE_INSTALL_PREFIX`*`). If you hit `*`t`*`, you will toggle the extended view on, where you can scroll down (down arrow key) to also see the python executable (`*`PYTHON_EXECUTABLE`*`), for example `*`/usr/bin/python3`*` or `*`/usr/local/bin/python3`*`. Hit `*`q`*` to exit. You can also modify any settings here and re-run `*`make`*`. `
+- `*`git status`*` somewhere in the hoomd folder will tell you what version of hoomd you have. You can change it with `*`git checkout v2.6.0`*` etc.  Note the version number. 
+- `*`ccmake .`*` in the `*`hoomd/build`*` folder shows you all the flags/configuration used for `*`cmake`*`. Note the folder hoomd is or will be installed in (`*`CMAKE_INSTALL_PREFIX`*`). If you hit `*`t`*`, you will toggle the extended view on, where you can scroll down (down arrow key) to also see the python executable (`*`PYTHON_EXECUTABLE`*`), for example `*`/usr/bin/python3`*` or `*`/usr/local/bin/python3`*`. Hit `*`q`*` to exit. You can also modify any settings here and re-run `*`make`*`. `
 
 Now you should know:
 
-` * which version of hoomd (v.2.6.0)`\
-` * where it is installed  (`*`CMAKE_INSTALL_PREFIX`*`)`\
-` * and what python it uses (`*`PYTHON_EXECUTABLE`*`)`
+- which version of hoomd (v.2.6.0) 
+- where it is installed  (`*`CMAKE_INSTALL_PREFIX`*`) 
+- and what python it uses (`*`PYTHON_EXECUTABLE`*`)`
 
 Now, we can try to figure out what is happening. First, we need to make
 sure that we are using the same python version as the one hoomd

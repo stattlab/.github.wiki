@@ -16,17 +16,17 @@ total times
 
 for i in array:
 
-`  t_0[0] = time.time()`\
-`  func0(i)`\
-`  t[0] = t[0] + (time.time() - t_0[0])`\
-`  ..`\
-`  t_0[1] = time.time()`\
-`  func1(i)`\
-`  t[1] = t[1] + (time.time() - t_0[1])`\
-`  ..`\
-`  t_0[2] = time.time()`\
-`  func2(i)`\
-`  t[2] = t[2] + (time.time() - t_0[2])`\
+`  t_0[0] = time.time() 
+`  func0(i) 
+`  t[0] = t[0] + (time.time() - t_0[0]) 
+`  .. 
+`  t_0[1] = time.time() 
+`  func1(i) 
+`  t[1] = t[1] + (time.time() - t_0[1]) 
+`  .. 
+`  t_0[2] = time.time() 
+`  func2(i) 
+`  t[2] = t[2] + (time.time() - t_0[2]) 
 `  ..`
 
 print(\"t0: \", t\[0\] ) \### values are in second as floats print(\"t1:

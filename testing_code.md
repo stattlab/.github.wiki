@@ -48,13 +48,13 @@ of a similar feature as a starting point to develop your own. It is
 difficult to give general guidelines because the tests depend on the
 feature, but it is good to think about these questions:
 
-` * Can the object be created and destroyed?`\
-` * What are parameters which need to be provided by the user? What is supposed to happen if the user does not provide them or provides a wrong type ? Are there default values, can the be left blank or do I need to throw an error?`\
-` * Do my `*`set_parameter()`*` and `*`get_parameter()`*`-type of functions work, if I have them?`\
-` * Does my code work with MPI/CUDA? If not, make sure it is excluded from those and that it either gives a warning or error where appropriate. `\
-` * If I calculate the expected behavior in a certain situation by hand, does this match with the output of the code? (E.g. pair potential value at a certain distance, position and velocity after a collision, ..) `\
-` * Does my feature need to notify or be notified if things change during the simulation (e.g. what happens if the box size changes? Particle types?)`\
-` * Is there an existing part of the code (module or feature) you know is incompatible or untested with your new feature? If so is there a error implemented to guard against the usage of the incompatible parts?`
+- Can the object be created and destroyed? 
+- What are parameters which need to be provided by the user? What is supposed to happen if the user does not provide them or provides a wrong type ? Are there default values, can the be left blank or do I need to throw an error? 
+- Do my `*`set_parameter()`*` and `*`get_parameter()`*`-type of functions work, if I have them? 
+- Does my code work with MPI/CUDA? If not, make sure it is excluded from those and that it either gives a warning or error where appropriate.  
+- If I calculate the expected behavior in a certain situation by hand, does this match with the output of the code? (E.g. pair potential value at a certain distance, position and velocity after a collision, ..)  
+- Does my feature need to notify or be notified if things change during the simulation (e.g. what happens if the box size changes? Particle types?) 
+- Is there an existing part of the code (module or feature) you know is incompatible or untested with your new feature? If so is there a error implemented to guard against the usage of the incompatible parts?`
 
 ##### Full system tests {#full_system_tests}
 
@@ -77,6 +77,6 @@ and go from there.
 
 ###### Additional Links {#additional_links}
 
-` * Beginner friendly introduction: `[`https://www.codementor.io/@wbsimms/unit-testing-foundations-programming-beginners-du107q81d`](https://www.codementor.io/@wbsimms/unit-testing-foundations-programming-beginners-du107q81d)\
-` *python unittest (used by hoomd and azplugins): `[`https://docs.python.org/3/library/unittest.html`](https://docs.python.org/3/library/unittest.html)` `[`https://www.journaldev.com/15899/python-unittest-unit-test-example`](https://www.journaldev.com/15899/python-unittest-unit-test-example)\
-` * `[`https://www.guru99.com/unit-test-vs-integration-test.html`](https://www.guru99.com/unit-test-vs-integration-test.html)
+- Beginner friendly introduction: [https://www.codementor.io/@wbsimms/unit-testing-foundations-programming-beginners-du107q81d](https://www.codementor.io/@wbsimms/unit-testing-foundations-programming-beginners-du107q81d)\
+` *python unittest (used by hoomd and azplugins): [https://docs.python.org/3/library/unittest.html](https://docs.python.org/3/library/unittest.html)` [https://www.journaldev.com/15899/python-unittest-unit-test-example](https://www.journaldev.com/15899/python-unittest-unit-test-example)\
+- [https://www.guru99.com/unit-test-vs-integration-test.html](https://www.guru99.com/unit-test-vs-integration-test.html)

@@ -12,8 +12,8 @@ If you are compiling code, make sure to delete all old leftover files in
 
 ===== Terminal Permission denied & Operation not permitted ====
 
-` * Operation not permitted: give Terminal full disk access: `[`https://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/`](https://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/)\
-` * Permission denied: execute command with `*`sudo`*` in front. Be careful. `
+- Operation not permitted: give Terminal full disk access: [https://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/](https://osxdaily.com/2018/10/09/fix-operation-not-permitted-terminal-error-macos/)\
+- Permission denied: execute command with `*`sudo`*` in front. Be careful. `
 
 ##### Get gdb to work {#get_gdb_to_work}
 
@@ -21,8 +21,8 @@ The linux debugger gdb is not working on mac. It will complain about
 \"(please check gdb is codesigned - see taskgated(8))\". Here are the
 steps to fixing it:
 
-` - First, you need to create a certificate under "Keychain accsess ->Keys" (I called it gdb-codesign, copied an existing one, and I made a public and a private one, all applications can accsess)`\
-` - Then you need to save a file called 'gdb.xml' somewhere, I put mine in `**`~./config/`**`. The content is as follows: `\
+` - First, you need to create a certificate under "Keychain accsess ->Keys" (I called it gdb-codesign, copied an existing one, and I made a public and a private one, all applications can accsess) 
+` - Then you need to save a file called 'gdb.xml' somewhere, I put mine in `**`~./config/`**`. The content is as follows:  
 ` ``<code>`{=html}
 
 <?xml version="1.0" encoding="UTF-8"?>
@@ -49,17 +49,17 @@ steps to fixing it:
 `</dict>`{=html} `</plist>`{=html}
 
 ` ``</code>`{=html}\
-` - Then, type the following commands into the terminal:`\
+` - Then, type the following commands into the terminal: 
 ` ``<code>`{=html}\
-` sudo killall taskgated`\
-` codesign -fs gdb-codesign "$(which gdb)"`\
-` echo "set startup-with-shell off" >> ~/.gdbinit`\
-` codesign --entitlements ~/.config/gdb.xml -fs gdb_codesign /usr/local/bin/gdb`\
+` sudo killall taskgated 
+` codesign -fs gdb-codesign "$(which gdb)" 
+` echo "set startup-with-shell off" >> ~/.gdbinit 
+` codesign --entitlements ~/.config/gdb.xml -fs gdb_codesign /usr/local/bin/gdb 
 ` ``</code>`{=html}
 
 This should fix it.
 
 Stack Overflow posts:
 
-` * `[`https://stackoverflow.com/questions/18423124/please-check-gdb-is-codesigned-see-taskgated8-how-to-get-gdb-installed-w/20048346`](https://stackoverflow.com/questions/18423124/please-check-gdb-is-codesigned-see-taskgated8-how-to-get-gdb-installed-w/20048346)\
-` * `[`https://sourceware.org/gdb/wiki/BuildingOnDarwin`](https://sourceware.org/gdb/wiki/BuildingOnDarwin)
+- [https://stackoverflow.com/questions/18423124/please-check-gdb-is-codesigned-see-taskgated8-how-to-get-gdb-installed-w/20048346](https://stackoverflow.com/questions/18423124/please-check-gdb-is-codesigned-see-taskgated8-how-to-get-gdb-installed-w/20048346)\
+- [https://sourceware.org/gdb/wiki/BuildingOnDarwin](https://sourceware.org/gdb/wiki/BuildingOnDarwin)

@@ -45,7 +45,7 @@ args = parser.parse_args()
 output_file=args.output_file input_file=args.input_file if
 input_file==output_file:
 
-`   parser.error("Input and output file cannot be the SAME file! %s"%(output_file))`\
+`   parser.error("Input and output file cannot be the SAME file! %s"%(output_file)) 
 `   `
 
 timestep =args.timestep print(\"Creating restart snapshot from gsd
@@ -56,7 +56,7 @@ gsd.\_\_version\_\_, schema=\'hoomd\', schema_version=\[1,1\]);
 
 all_timesteps = np.linspace(trajectory\[0\].configuration.step,\\
 
-`                           trajectory[-1].configuration.step,\`\
+`                           trajectory[-1].configuration.step,\ 
 `                           len(trajectory),endpoint=True,dtype=int)`
 
 if timestep==None:
@@ -65,9 +65,9 @@ if timestep==None:
 
 if timestep not in all_timesteps:
 
-`   print("ERROR: timestep %d not found in trajectory %s"%(timestep,input_file))`\
-`   np.set_printoptions(threshold=6)`\
-`   print("timesteps in trajectory: ",all_timesteps)`\
+`   print("ERROR: timestep %d not found in trajectory %s"%(timestep,input_file)) 
+`   np.set_printoptions(threshold=6) 
+`   print("timesteps in trajectory: ",all_timesteps) 
 `   exit(1)`
 
 else:
@@ -76,9 +76,9 @@ else:
 
 with gsd.fl.GSDFile(output_file, \'wb\') as f:
 
-`       traj = gsd.hoomd.HOOMDTrajectory(f)`\
-`       traj.append(trajectory[id])`\
-`       sys.stdout.write("Frame extracted from %s to %s, timestep : %3d "%(input_file,output_file,trajectory[id].configuration.step))`\
+`       traj = gsd.hoomd.HOOMDTrajectory(f) 
+`       traj.append(trajectory[id]) 
+`       sys.stdout.write("Frame extracted from %s to %s, timestep : %3d "%(input_file,output_file,trajectory[id].configuration.step)) 
 `       sys.stdout.flush()`
 
 print(\"\\nDONE\")
@@ -103,12 +103,12 @@ argparse import math
 def convert_size(size_bytes):
 
 `   `**`small helper function to convert bytes to human readable format`**\
-`   if size_bytes == 0:`\
-`       return "0 B"`\
-`   size_name = ("B", "KB", "MB", "GB", "TB", "PB", "EB", "ZB", "YB")`\
-`   i = int(math.floor(math.log(size_bytes, 1024)))`\
-`   p = math.pow(1024, i)`\
-`   s = round(size_bytes / p, 2)`\
+`   if size_bytes == 0: 
+`       return "0 B" 
+`   size_name = ("B", "KB", "MB", "GB", "TB", "PB", "EB", "ZB", "YB") 
+`   i = int(math.floor(math.log(size_bytes, 1024))) 
+`   p = math.pow(1024, i) 
+`   s = round(size_bytes / p, 2) 
 `   return "%s %s" % (s, size_name[i])`
 
 1.  1.  PARSE \##################################
@@ -120,12 +120,12 @@ non_opt = parser.add_argument_group(\'mandatory arguments\')
 
 non_opt.add_argument(\'-o\',\'\--out\',\\
 
-`               metavar='``<gsd-file>`{=html}`', dest='output_file',type=str,\`\
+`               metavar='``<gsd-file>`{=html}`', dest='output_file',type=str,\ 
 `               required=False,help='Name for the thinned out gsd file (not needed if --info is used)')`
 
 non_opt.add_argument(\'-i\',\'\--in\',\\
 
-`               metavar='``<gsd-file>`{=html}`', dest='input_file',type=str,\`\
+`               metavar='``<gsd-file>`{=html}`', dest='input_file',type=str,\ 
 `               required=True,help='input trajectory *.gsd file')`
 
 parser.add_argument(\'\--info\', dest=\'info\', action=\'store_true\',\\
@@ -144,7 +144,7 @@ dest=\'skip\',type=int,required=False,default=0,
 
 parser.add_argument(\'-l\',\'\--list\',\\
 
-`               metavar='``<ints>`{=html}`', dest='to_del', nargs='+', type=int,\`\
+`               metavar='``<ints>`{=html}`', dest='to_del', nargs='+', type=int,\ 
 `               required=False,help='frame numbers to delete, DEFAULT=none')`
 
 args = parser.parse_args() input_file = args.input_file to_del =
@@ -152,30 +152,30 @@ args.to_del print(to_del)
 
 if not os.path.isfile(input_file):
 
-`   print("ERROR: file does not exist! %s"%(input_file))`\
+`   print("ERROR: file does not exist! %s"%(input_file)) 
 `   exit(1)`
 
 if args.info==True:
 
-`   # print some info about the file and exit without writing a new file`\
-`   print("Only printing information about gsd file: ", input_file)`\
-`   trajectory = gsd.hoomd.open(name=input_file, mode='rb')`\
-`   print("Total number of frames: ", len(trajectory))`\
-`   if len(trajectory)==0:`\
-`       print("ERROR: trajectory does not seem to contain any snapshots, check file")`\
-`       exit(1)`\
-`   # more info about file content`\
-`   bytes = os.path.getsize(input_file)`\
-`   print("Total file size:",convert_size(bytes))`\
-`   s_per_snap = (bytes/len(trajectory))`\
-`   print("Size per snapshot", convert_size(s_per_snap))`\
-`   print("potential values for p:")`\
-`   print("period  frames   size")`\
-`   print("--------------------------")`\
-`   for p in [2,3,5,10]:`\
-`       slice = trajectory[::p]`\
-`       new_s_per_snap = s_per_snap*len(slice)`\
-`       print(p,"    \t",len(slice),"\t",convert_size(new_s_per_snap))`\
+`   # print some info about the file and exit without writing a new file 
+`   print("Only printing information about gsd file: ", input_file) 
+`   trajectory = gsd.hoomd.open(name=input_file, mode='rb') 
+`   print("Total number of frames: ", len(trajectory)) 
+`   if len(trajectory)==0: 
+`       print("ERROR: trajectory does not seem to contain any snapshots, check file") 
+`       exit(1) 
+`   # more info about file content 
+`   bytes = os.path.getsize(input_file) 
+`   print("Total file size:",convert_size(bytes)) 
+`   s_per_snap = (bytes/len(trajectory)) 
+`   print("Size per snapshot", convert_size(s_per_snap)) 
+`   print("potential values for p:") 
+`   print("period  frames   size") 
+`   print("--------------------------") 
+`   for p in [2,3,5,10]: 
+`       slice = trajectory[::p] 
+`       new_s_per_snap = s_per_snap*len(slice) 
+`       print(p,"    \t",len(slice),"\t",convert_size(new_s_per_snap)) 
 `   exit(0)`
 
 if args.info==False and (args.input_file is None or args.output_file is
@@ -200,7 +200,7 @@ len(trajectory)
 
 if np.abs(skip)\>=N_frames:
 
-`   print("ERROR: trajectory only has %d frames, skip=%d is too large!"%(N_frames,skip))`\
+`   print("ERROR: trajectory only has %d frames, skip=%d is too large!"%(N_frames,skip)) 
 `   exit(1)`
 
 if skip\>=0:
@@ -219,7 +219,7 @@ frames_to_write = np.setdiff1d(frames_to_write,to_del)
 
 if len(frames_to_write)\<=0:
 
-`   print("ERROR: frames to write seems to be <=0! %s "%(frames_to_write))`\
+`   print("ERROR: frames to write seems to be <=0! %s "%(frames_to_write)) 
 `   exit(1)`
 
 print(\"total number of frames \",N_frames) print(\"writing frames
@@ -235,8 +235,8 @@ t = gsd.hoomd.open(name=output_file, mode=\'wb+\')
 
 for i in frames_to_write:
 
-`   sys.stdout.write("\rCurrent frame %3d/%3d"%(i,N_frames))`\
-`   sys.stdout.flush()`\
+`   sys.stdout.write("\rCurrent frame %3d/%3d"%(i,N_frames)) 
+`   sys.stdout.flush() 
 `   t.append(trajectory[int(i)])`
 
 sys.stdout.write(\"\\nDONE\\n\") sys.stdout.flush() `</code>`{=html}
@@ -276,12 +276,12 @@ non_opt = parser.add_argument_group(\'mandatory arguments\')
 
 non_opt.add_argument(\'-o\',\'\--out\',\\
 
-`               metavar='``<gsd-file>`{=html}`', dest='output_file',type=str,\`\
+`               metavar='``<gsd-file>`{=html}`', dest='output_file',type=str,\ 
 `               required=False,help='Name for the  out .gsd file with q_6 and q_4 in the v_x,v_y components')`
 
 non_opt.add_argument(\'-i\',\'\--in\',\\
 
-`               metavar='``<gsd-file>`{=html}`', dest='input_file',type=str,\`\
+`               metavar='``<gsd-file>`{=html}`', dest='input_file',type=str,\ 
 `               required=True,help='input trajectory *.gsd file')`
 
 args = parser.parse_args() input_file = args.input_file output_file =
@@ -300,37 +300,37 @@ t = gsd.hoomd.open(name=output_file, mode=\'wb\')
 
 for i,frame in enumerate(in_trajectory):
 
-`   # print out current frame, calculation takes quite long, so good for checking`\
-`   # you can open files in ovito even while they are being written, and reload`\
-`   # from time to time`\
-`   sys.stdout.write("\rCurrent frame %3d/%3d"%(i,N_frames))`\
+`   # print out current frame, calculation takes quite long, so good for checking 
+`   # you can open files in ovito even while they are being written, and reload 
+`   # from time to time 
+`   sys.stdout.write("\rCurrent frame %3d/%3d"%(i,N_frames)) 
 `   sys.stdout.flush()`
 
-`   # calculate averaged q_6, q_4`\
-`   pos = frame.particles.position`\
-`   box = freud.box.Box.from_box(frame.configuration.box[0:3])`\
+`   # calculate averaged q_6, q_4 
+`   pos = frame.particles.position 
+`   box = freud.box.Box.from_box(frame.configuration.box[0:3]) 
 `   system = (box, pos)`
 
-`   # cutoff of 1.5 - first minimum in the pair correlation function g(r), so`\
-`   # should get all nearest neighbours`\
+`   # cutoff of 1.5 - first minimum in the pair correlation function g(r), so 
+`   # should get all nearest neighbours 
 `   neigh = dict(r_max=1.5)`
 
-`   ql_6 = freud.order.Steinhardt(6,average=True)`\
+`   ql_6 = freud.order.Steinhardt(6,average=True) 
 `   ql_6_sc = ql_6.compute(system=system,neighbors=neigh).particle_order`
 
-`   ql_4 = freud.order.Steinhardt(4,average=True)`\
+`   ql_4 = freud.order.Steinhardt(4,average=True) 
 `   ql_4_sc = ql_4.compute(system=system,neighbors=neigh).particle_order`
 
-`   # make a new snapshot`\
-`   snapsot_new = gsd.hoomd.Snapshot()`\
-`   # copy information from old gsd frame into the new one`\
-`   snapsot_new = frame`\
-`   # put (q6,q4,0) into velocity `\
+`   # make a new snapshot 
+`   snapsot_new = gsd.hoomd.Snapshot() 
+`   # copy information from old gsd frame into the new one 
+`   snapsot_new = frame 
+`   # put (q6,q4,0) into velocity  
 `   vel_new = np.vstack([ql_6_sc,ql_4_sc,np.zeros(len(pos))]).T`
 
 `   snapsot_new.particles.velocity = vel_new`
 
-`   # append the new snapshot to the output gsd file`\
+`   # append the new snapshot to the output gsd file 
 `   t.append(snapsot_new)`
 
 sys.stdout.write(\"\\nDONE\\n\") `</code>`{=html}
@@ -375,28 +375,28 @@ print(\"Input:\",input_file) print(\"Output:\",output_file)
 
 with open(input_file) as f:
 
-`   while True:`\
-`       line=f.readline()`\
-`       if line.strip() == "ITEM: TIMESTEP":`\
-`           nexline=f.readline()`\
-`           timestep = int(nexline.strip())`\
-`           coords=[]`\
-`           read = False`\
-`       if "ITEM: NUMBER OF ATOMS" in line:`\
-`           nexline=f.readline()`\
-`           num =int(nexline.strip())`\
-`       if "ITEM: BOX" in line:`\
-`           lx=float(f.readline().strip().split()[1])*2`\
-`           ly=float(f.readline().strip().split()[1])*2`\
-`           lz=float(f.readline().strip().split()[1])*2`\
-`       if "ITEM: ATOM" in line:`\
-`           for i in range(num):`\
-`               nextline=f.readline()`\
-`               coords.append(nextline.strip().split())`\
-`           read = True`\
-`       if read == True:`\
-`           box=np.array([lx,ly,lz])`\
-`           coords=np.asarray(coords)`\
+`   while True: 
+`       line=f.readline() 
+`       if line.strip() == "ITEM: TIMESTEP": 
+`           nexline=f.readline() 
+`           timestep = int(nexline.strip()) 
+`           coords=[] 
+`           read = False 
+`       if "ITEM: NUMBER OF ATOMS" in line: 
+`           nexline=f.readline() 
+`           num =int(nexline.strip()) 
+`       if "ITEM: BOX" in line: 
+`           lx=float(f.readline().strip().split()[1])*2 
+`           ly=float(f.readline().strip().split()[1])*2 
+`           lz=float(f.readline().strip().split()[1])*2 
+`       if "ITEM: ATOM" in line: 
+`           for i in range(num): 
+`               nextline=f.readline() 
+`               coords.append(nextline.strip().split()) 
+`           read = True 
+`       if read == True: 
+`           box=np.array([lx,ly,lz]) 
+`           coords=np.asarray(coords) 
 `       if not line: break`
 
 type_ids=(coords.T\[-4:-3\].T).astype(np.int)
