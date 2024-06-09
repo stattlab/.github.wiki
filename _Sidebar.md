@@ -1,8 +1,8 @@
 # Coding
-(Bash-Command-Line-Tool)
-git
+[Bash-Command-Line-Tool](Bash-Command-Line-Tool)
+[Git](Git)
 new_feature_azplugins
-python
+[Python](Python)
 signac
 ssh
 testing_code
