@@ -1,4 +1,3 @@
-# SSH 
 
 Remote connection to computers. 
 
