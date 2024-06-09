@@ -10,21 +10,20 @@
 - [Add New Features to AZPlugins](Add-New-Features-to-AZPlugins)
 
 # Concepts and Simulations 
-## Concepts 
-- [Iterative Boltzmann Inversion Method](Iterative-Boltzmann-Inversion-Method)
-- [Boundary Conditions in Simulations](Boundary-Conditions-in-Simulations)
-- [Mean Squared Displacement](Mean-Squared-Displacement)
-- [Radial Distribution Functions](Radial-Distribution-Functions)
+- ## Concepts 
+    - [Iterative Boltzmann Inversion Method](Iterative-Boltzmann-Inversion-Method)
+    - [Boundary Conditions in Simulations](Boundary-Conditions-in-Simulations)
+    - [Mean Squared Displacement](Mean-Squared-Displacement)
+    - [Radial Distribution Functions](Radial-Distribution-Functions)
 
-## Simulations 
-- [Analyzing GSD Trajectories](Analyzing-GSD-Trajectories)
-- [Modifying GSD Trajectories](Modifying-GSD-Trajectories)
-- [Configuration-GSD-Viewers](Configuration-GSD-Viewers)
-- [Restartable-Simulations](Restartable-Simulations)
-- [Martini-Force-Field](Martini-Force-Field)
-- [Perform-Simulations-with-Linear-Shear](Perform-Simulations-with-Linear-Shear)
-- [Run-MC-Simulations](Run-MC-Simulations)
-
+- ## Simulations 
+    - [Analyzing GSD Trajectories](Analyzing-GSD-Trajectories)
+    - [Modifying GSD Trajectories](Modifying-GSD-Trajectories)
+    - [Configuration-GSD-Viewers](Configuration-GSD-Viewers)
+    - [Restartable-Simulations](Restartable-Simulations)
+    - [Martini-Force-Field](Martini-Force-Field)
+    - [Perform-Simulations-with-Linear-Shear](Perform-Simulations-with-Linear-Shear)
+    - [Run-MC-Simulations](Run-MC-Simulations)
 
 # Guidelines
 - Onboarding
@@ -46,16 +45,16 @@
 # Writing, Reading, Literature
 - [List of Journals](List-of-Journals) 
 
-## Writng 
-- [Write-a-Paper](Write-a-Paper)
-- [Make-a-Poster](Make-a-Poster)
-- [Reviewing-Papers](Reviewing-Papers)
-- [Scientific-Writing](Scientific-Writing)
-- [Take Notes](Take-Notes)
+- ## Writng 
+    - [Write-a-Paper](Write-a-Paper)
+    - [Make-a-Poster](Make-a-Poster)
+    - [Reviewing-Papers](Reviewing-Papers)
+    - [Scientific-Writing](Scientific-Writing)
+    - [Take Notes](Take-Notes)
 
-## Reading 
-- [Interesting-Papers-and-Books](Interesting-Papers-and-Books)
-- [Literature Management and Searching](Literature-Management-and-Searching) 
+- ## Reading 
+    - [Interesting-Papers-and-Books](Interesting-Papers-and-Books)
+    - [Literature Management and Searching](Literature-Management-and-Searching) 
 
 # Misc 
 - [Plotting](Plotting)
@@ -67,6 +66,6 @@
 - [Recovering Overwritten Files](Recovering-Overwritten-Files)
 - [TODO and Wishlist](TODO-and-Wishlist)
 
-## Random Admin Tasks
-- [Add-a-New-User](Add-a-New-User)
-- [Update-the-Group-Webpage](Update-the-Group-Webpage)
+- ## Random Admin Tasks
+    - [Add-a-New-User](Add-a-New-User)
+    - [Update-the-Group-Webpage](Update-the-Group-Webpage)
