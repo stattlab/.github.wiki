@@ -26,9 +26,9 @@
     - [Run-MC-Simulations](Run-MC-Simulations)
 
 # Guidelines
-- Onboarding
-- [General-Guidelines](General-Guideline)
-- [Project-Management](Project-Management)
+- [Onboarding](Onboarding)
+- [General Guidelines](General-Guideline)
+- [Project Management](Project-Management)
 - [Time Management](Time-Management)
 
 
