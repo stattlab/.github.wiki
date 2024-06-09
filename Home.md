@@ -26,30 +26,30 @@ Plan
 
 Ask
 
-- which [Books on simulation methods and papers](literature_and_writing:literature_getting_started "wikilink") to read 
-- which desk space and computer setup to use [and other related administrative items]([[:onboarding "wikilink")
+- which [Books on simulation methods and papers](literature_and_writing:literature_getting_started ) to read 
+- which desk space and computer setup to use [and other related administrative items]([[:onboarding )
 - Ask a lot ... 
 
 Learn to
 
-- take [notes](literature_and_writing:take_notes "wikilink")
-- use the [Bash command line tool](coding:bash "wikilink")
-- code in [Python](coding:python "wikilink")
+- take [notes](literature_and_writing:take_notes )
+- use the [Bash command line tool](coding:bash )
+- code in [Python](coding:python )
 - perform simulations 
-    * [ install programs](installation:general_cmake "wikilink")
-    * [run simulations ](simulation:run_mc_simulations "wikilink")
-- [visualize simulation data](simulation:configuration_viewers "wikilink")
-- [ analyze data ](simulation:analyzing_gsd_trajectories "wikilink")
-- write documents with [LaTeX](literature_and_writing:write_paper#Formatting_with_LaTeX "wikilink")
-- track code repositories using [git](coding:git "wikilink")
-- plan your [time efficiently](guidelines:time_management "wikilink")
+    * [ install programs](installation:general_cmake )
+    * [run simulations ](simulation:run_mc_simulations )
+- [visualize simulation data](simulation:configuration_viewers )
+- [ analyze data ](simulation:analyzing_gsd_trajectories )
+- write documents with [LaTeX](literature_and_writing:write_paper#Formatting_with_LaTeX )
+- track code repositories using [git](coding:git )
+- plan your [time efficiently](guidelines:time_management )
 - ...
 
 Learn about
 
-- [simulations](simulation:sidebar "wikilink")
+- [simulations](simulation:sidebar )
 - soft matter, polymers, colloids 
-- [cluster usage](simulation:campus_cluster "wikilink")
+- [cluster usage](simulation:campus_cluster )
 - ...
 
 Group repositories:

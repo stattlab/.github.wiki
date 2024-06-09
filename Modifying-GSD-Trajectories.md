@@ -243,7 +243,7 @@ sys.stdout.write(\"\\nDONE\\n\") sys.stdout.flush() `</code>`{=html}
 
 ##### Modify velocity components to contain some property  
 
-The configuration viewer [vmd](configuration_viewers "wikilink") (as
+The configuration viewer [vmd](configuration_viewers ) (as
 well as others) only reads in limited information from each frame in a
 trajectory, but it does read positions and velocities, It can be quite
 difficult (but possible) to compute properties of particles with the
@@ -255,9 +255,9 @@ this property using color gradients and build in options intended for
 velocities.
 
 This code uses the Python package
-[freud](https://freud.readthedocs.io/en/stable/ "wikilink") to calculate
+[freud](https://freud.readthedocs.io/en/stable/ ) to calculate
 the [Steinhardt order
-parameters](https://aip.scitation.org/doi/full/10.1063/1.2977970?casa_token=b8ur3kwj15EAAAAA%3ARxrjTkLm9k0TddKIRMKvb3iU0hkGFDphRxvAo38Gg43EdYolwZe9uh6bZ_japkq4W98rF8yIM "wikilink")
+parameters](https://aip.scitation.org/doi/full/10.1063/1.2977970?casa_token=b8ur3kwj15EAAAAA%3ARxrjTkLm9k0TddKIRMKvb3iU0hkGFDphRxvAo38Gg43EdYolwZe9uh6bZ_japkq4W98rF8yIM )
 q~6~ and q~6~ and writes them into the velocity components. This script
 can be easily adapted to color according to clusters, number of nearest
 neighbors, or any other single-particle property. `<code Python>`{=html}

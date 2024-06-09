@@ -95,7 +95,7 @@ scp
 cc-xfer.campuscluster.illinois.edu nodes instead. `</WRAP>`{=html}
 
 See also this help page for [storage, transfer, and
-data.](https://campuscluster.illinois.edu/resources/docs/storage-and-data-guide/ "wikilink")
+data.](https://campuscluster.illinois.edu/resources/docs/storage-and-data-guide/ )
 
 ========== Setting up a Python Environment ===============
 

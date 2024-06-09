@@ -7,7 +7,7 @@ lammps have it implemented or some other code? Look at their
 implementation carefully.
 
 Then, think about what existing class in the HOOMD-blue [source
-code](https://github.com/glotzerlab/hoomd-blue "wikilink") resembles the
+code](https://github.com/glotzerlab/hoomd-blue ) resembles the
 algorithm/feature you\'d like to implement the closest. Common ones are:
 
 ` - potentials (pair, bond, angle, dihedral,..) Check `*`PairPotentials.h`*` or `*`BondPotentials.h`*`, ... for instructions on how to implement a new potential 
@@ -16,7 +16,7 @@ algorithm/feature you\'d like to implement the closest. Common ones are:
 
 Once you have identified the closest existing thing, you need to start
 implementing. First, either fork the azplugins and/or create a new
-branch (see also [Git](coding:git "wikilink")). This will make sure that
+branch (see also [Git](coding:git )). This will make sure that
 while you are implementing, you are not meddling with other people, that
 you are protected against mistakes, and have proper version control. In
 any case, git gives you a way of safely implementing a new feature. Name

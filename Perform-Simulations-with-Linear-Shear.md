@@ -11,7 +11,7 @@ expands its functionality for tackling a variety of problems in soft
 matter physics. It is hosted on GitHub. In azplugins, shear couette flow
 is implemented, and the SLLOD boundary conditions that must be used with
 box deformation are also implemented. Sllod boundary conditions are
-explained [here](concepts:sllod "wikilink").
+explained [here](concepts:sllod ).
 
 ##### LAMMPS
 

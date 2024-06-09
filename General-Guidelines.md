@@ -1,13 +1,13 @@
 ###### Do\'s
 
-- [Ten rules for healthier research labs](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006914 "wikilink")\
-- [ Developing shared expectations](https://rackham.umich.edu/sites/default/files/developing-shared-expectations.pdf "wikilink")
+- [Ten rules for healthier research labs](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006914 )\
+- [ Developing shared expectations](https://rackham.umich.edu/sites/default/files/developing-shared-expectations.pdf )
 
 #### Working
 
 =
 
-- Take (plenty of) [notes](literature_and_writing:take_notes "wikilink")`. 
+- Take (plenty of) [notes](literature_and_writing:take_notes )`. 
 - Organize data. Cleanup your data on a regular basis, roughly once a week. 
 - Read (at least) a paper per week. Much more at the beginning of a project. 
 - Solicit feedback (often and early). 
@@ -34,7 +34,7 @@
 
 #### Writing
 
-- For scientific paper writing see [here](literature_and_writing:write_paper "wikilink")`, and for posters [here](literature_and_writing:make_poster "wikilink")`. 
+- For scientific paper writing see [here](literature_and_writing:write_paper )`, and for posters [here](literature_and_writing:make_poster )`. 
 - Write in LaTeX (overleaf). (If a text is shorter than a page, e.g., abstracts, use Google Drive or Word.) 
 - Track versions within (private!) GitHub repositories (only source files) or overleaf. Use line breaks between sentences to simplify editing.`
 
@@ -113,9 +113,9 @@ When presenting:
 
 ==== Professional conduct ==
 
-- Statement on Ethics (APS) [(draft)](https://www.aps.org/policy/statements/ethics.cfm#:~:text=Physicists%20are%20citizens%20of%20the,share%20responsibility%20for%20its%20welfare.&text=Physicists%20must%20strive%20for%20continual,with%20enthusiasm%20to%20future%20generations "wikilink")\
-- Anti-harassment policy [(NCAFM 2018 conference)](https://ncafm2018.aalto.fi/home/anti-harassment-policy/ "wikilink")\
-- [Grainger engineering student policies](https://grainger.illinois.edu/academics/online/current-students/policies "wikilink")\
+- Statement on Ethics (APS) [(draft)](https://www.aps.org/policy/statements/ethics.cfm#:~:text=Physicists%20are%20citizens%20of%20the,share%20responsibility%20for%20its%20welfare.&text=Physicists%20must%20strive%20for%20continual,with%20enthusiasm%20to%20future%20generations )\
+- Anti-harassment policy [(NCAFM 2018 conference)](https://ncafm2018.aalto.fi/home/anti-harassment-policy/ )\
+- [Grainger engineering student policies](https://grainger.illinois.edu/academics/online/current-students/policies )\
 - the official lab language is English, so all written and in-person communications should be in English 
 
 ###### Dont\'s
@@ -131,8 +131,8 @@ When presenting:
 
 ====== Links to other groups\' policies and resources ====
 
-- [ Ramsey's guide for research students](https://grad.msu.edu/sites/default/files/content/mentoring/Ramsey-Guide-for-Research-Students.pdf "wikilink")\
-- [heilshorn group policies](https://web.stanford.edu/group/heilshorn/files/policies.pdf "wikilink")\
-- [ Mims lab](https://www.mimslab.org/expectations-of-graduate-students "wikilink")\
-- [ Developing shared expectations](https://rackham.umich.edu/sites/default/files/developing-shared-expectations.pdf "wikilink")\
-- [ Ten rules for developing expectations](https://grad.msu.edu/sites/default/files/content/mentoring/Guidelines_for_developing_expectations_documents.pdf "wikilink")
+- [ Ramsey's guide for research students](https://grad.msu.edu/sites/default/files/content/mentoring/Ramsey-Guide-for-Research-Students.pdf )\
+- [heilshorn group policies](https://web.stanford.edu/group/heilshorn/files/policies.pdf )\
+- [ Mims lab](https://www.mimslab.org/expectations-of-graduate-students )\
+- [ Developing shared expectations](https://rackham.umich.edu/sites/default/files/developing-shared-expectations.pdf )\
+- [ Ten rules for developing expectations](https://grad.msu.edu/sites/default/files/content/mentoring/Guidelines_for_developing_expectations_documents.pdf )

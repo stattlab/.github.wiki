@@ -39,8 +39,8 @@ commit:\". Once you are happy with your edits, do
 `git commit`
 
 This will bring up a terminal text editor, usually
-[\'vim\'](https://vim.rtorr.com/ "wikilink") (you can change the
-[default](https://www.oreilly.com/library/view/gitlab-cookbook/9781783986842/apas07.html "wikilink")).
+[\'vim\'](https://vim.rtorr.com/ ) (you can change the
+[default](https://www.oreilly.com/library/view/gitlab-cookbook/9781783986842/apas07.html )).
 It will ask you to describe your changes in 80 characters or less, so be
 concise and descriptive. Hit *i* to get into \"insert\"-mode, then type
 your description, then hit *esc* to leave \"insert\"-mode, then enter
@@ -68,7 +68,7 @@ To summarize, a simple, typical workflow looks like this:
 Generally, don\'t change too many things at once in a single commit,
 don\'t wait too long between commits, don\'t wait too long between *git
 push/pull*. You can change many of the default [git
-behaviors](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration "wikilink")
+behaviors](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration )
 to adjust them to your workflow. You might also need to tell git your
 name with
 

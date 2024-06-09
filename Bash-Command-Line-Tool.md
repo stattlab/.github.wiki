@@ -87,7 +87,7 @@ there are some bash command-line searches one can use:
 - `*`watch -n 0.5 nvidia-smi`*` gpu output refreshed every 0.5 second 
 - `*`top -b -n 1000 -d 5 -p "65250" | grep "65250" > log.txt`*` prints the line of process with PID 65250 from top to a log file every 5 seconds 1000 times - useful for checking how much resources (RAM) a particular process uses 
 - `*`xdg-open filename.pdf`*` open the pdf file with pdf viewer 
-- `*`gpustat ----watch -i 1 &> gpu_usage.log`*`  + `*`bg`*` + `*`disown -h`*` to log the gpu usage of every second. (Need to install it before with `*`pip install gpustat`*`). To stop the log `*`kill $(ps aux | grep '[g]pustat' | awk '{print $2}')`*`  (for details : [https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex](https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex "wikilink")` ) useful to monitor "out of memory" hoomd simulations`
+- `*`gpustat ----watch -i 1 &> gpu_usage.log`*`  + `*`bg`*` + `*`disown -h`*` to log the gpu usage of every second. (Need to install it before with `*`pip install gpustat`*`). To stop the log `*`kill $(ps aux | grep '[g]pustat' | awk '{print $2}')`*`  (for details : [https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex](https://stackoverflow.com/questions/3510673/find-and-kill-a-process-in-one-line-using-bash-and-regex )` ) useful to monitor "out of memory" hoomd simulations`
 
 ###### terminal file editors  
 
@@ -99,7 +99,7 @@ there are some bash command-line searches one can use:
 
 ###### Useful links  
 
-- [ wikipedia Bash](http://en.wikipedia.org/wiki/Bash_(Unix_shell) "wikilink")\
-- [Unix tutorials: Software Carpentry](https://swcarpentry.github.io/shell-novice/ "wikilink")`  
-- [Unix tutorial](http://evomics.org/learning/unix-tutorial/ "wikilink")\
-- [Unix/Linux Command Reference](https://files.fosswire.com/2007/08/fwunixref.pdf "wikilink")
+- [ wikipedia Bash](http://en.wikipedia.org/wiki/Bash_(Unix_shell) )\
+- [Unix tutorials: Software Carpentry](https://swcarpentry.github.io/shell-novice/ )`  
+- [Unix tutorial](http://evomics.org/learning/unix-tutorial/ )\
+- [Unix/Linux Command Reference](https://files.fosswire.com/2007/08/fwunixref.pdf )

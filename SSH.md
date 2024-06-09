@@ -5,7 +5,7 @@ Remote connection to computers.
 
 For connections to desktops inside of the University of Illinois
 network, VPN needs to be enabled and working. Follow the instructions
-[here](https://techservices.illinois.edu/services/virtual-private-networking-vpn/download-and-set-up-the-vpn-client "wikilink").
+[here](https://techservices.illinois.edu/services/virtual-private-networking-vpn/download-and-set-up-the-vpn-client ).
 
 Once that is working, a connection to the desktop can be established in
 the terminal via ssh:
@@ -15,7 +15,7 @@ the terminal via ssh:
 There will be a prompt to add this computer to the \'list of known
 hosts\', hit enter or type \'yes\'. Then you need to provide your
 username\'s password. You can follow these
-[instructions](https://superuser.com/questions/8077/how-do-i-set-up-ssh-so-i-dont-have-to-type-my-password "wikilink")
+[instructions](https://superuser.com/questions/8077/how-do-i-set-up-ssh-so-i-dont-have-to-type-my-password )
 to set up ssh-keys such that you don\'t have to type the password every
 time when you connect.
 
@@ -23,15 +23,15 @@ If you look closely, the terminal prompt should change to the new
 computer: *`<username>`{=html}@`<computer-name>`{=html}:\~\$*. Now you
 can use this terminal like any other terminal, except for no GUI. You
 can try \'x-forwarding\', see
-[here](https://unix.stackexchange.com/questions/12755/how-to-forward-x-over-ssh-to-run-graphics-applications-remotely "wikilink")
+[here](https://unix.stackexchange.com/questions/12755/how-to-forward-x-over-ssh-to-run-graphics-applications-remotely )
 but it might be unstable/glitchy.
 
 ## Copy data from/to the remote computer  
 
 Use either
-[scp](http://manpages.ubuntu.com/manpages/trusty/man1/scp.1.html "wikilink")
+[scp](http://manpages.ubuntu.com/manpages/trusty/man1/scp.1.html )
 or
-[rsync](http://manpages.ubuntu.com/manpages/trusty/man1/rsync.1.html "wikilink").
+[rsync](http://manpages.ubuntu.com/manpages/trusty/man1/rsync.1.html ).
 
 For example, if you are logged in or sitting in front of a computer with
 hostname cat and your username is nova, and you want to transfer files
@@ -73,7 +73,7 @@ process so that the terminal can be safely closed or disconnected.
 
 `nohup long-running-command &` Output which would normally go to the
 terminal, e.g. stdout goes into a file called *nohup.log*. Read more
-about nohup [here](https://ss64.com/bash/nohup.html "wikilink").
+about nohup [here](https://ss64.com/bash/nohup.html ).
 
 ### Option 2: bg + disown  
 
@@ -88,7 +88,7 @@ to continue running. *Disown* will keep the process running after you
 log out. The -h flag prevents hangup. It is useful to re-direct the
 stdout and/or stderr to a file for this: *./long-running-command &\>
 output.log*, otherwise output is lost. Read more
-[here](https://www.linuxnix.com/11-fc-bg-jobs-commands-know/ "wikilink").
+[here](https://www.linuxnix.com/11-fc-bg-jobs-commands-know/ ).
 
 WARNING : If you are disowning a bash script starting with *mpirun*,
 CTRL-Z will stop it. Put *sleep 30* at the beginning and do the steps
@@ -105,6 +105,6 @@ session but leave your processes running. You can now log out of the
 remote computer. If you want to come back later, log on again and type
 *screen -r* This will \"resume\" your screen session, and you can see
 the output of your process. Read more
-[here](http://manpages.ubuntu.com/manpages/xenial/en/man1/screen.1.html "wikilink")
+[here](http://manpages.ubuntu.com/manpages/xenial/en/man1/screen.1.html )
 and
-[here](https://www.howtogeek.com/howto/ubuntu/keep-your-ssh-session-running-when-you-disconnect/ "wikilink").
+[here](https://www.howtogeek.com/howto/ubuntu/keep-your-ssh-session-running-when-you-disconnect/ ).

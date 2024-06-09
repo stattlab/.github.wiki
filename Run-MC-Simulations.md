@@ -1,12 +1,12 @@
 ###### Run Monte Carlo simulations  
 
 First, download, test and install *mc_sim*. Follow the instructions on
-its [GitHub](https://github.com/astatt/mc_sim "wikilink"). Now Monte
+its [GitHub](https://github.com/astatt/mc_sim ). Now Monte
 Carlo simulations can be run multiple ways:
 
 ` - On a single CPU on a local computer: `*`./mc_sim -p ParameterFile -o OutputName`*\
 ` - On multiple CPUs on a local computer: `*`mpirun -n 4 mc_sim -p ParameterFile -o OutputName`*\
-` - On a cluster, see [General Cluster Usage](campus_cluster "wikilink")
+` - On a cluster, see [General Cluster Usage](campus_cluster )
 
 For using a cluster, usually a job management system will be used. On a
 local computer, simulations can be started manually in the terminal, but
@@ -84,6 +84,6 @@ at a time, *subprocess.Popen()* can be used in a simple for-loop with
 *cmd* which is called by the subprocess package.
 
 Useful packages are
-[subprocess](https://docs.python.org/3/library/subprocess.html "wikilink")
+[subprocess](https://docs.python.org/3/library/subprocess.html )
 and
-[multiprocessing](https://docs.python.org/3/library/multiprocessing.html "wikilink").
+[multiprocessing](https://docs.python.org/3/library/multiprocessing.html ).

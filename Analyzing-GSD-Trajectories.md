@@ -1,6 +1,6 @@
 # Helpful tools 
-[Freud](https://freud.readthedocs.io/en/latest/index.html "wikilink")
-and [ MDAnalysis](https://www.mdanalysis.org/ "wikilink") are extremely
+[Freud](https://freud.readthedocs.io/en/latest/index.html )
+and [ MDAnalysis](https://www.mdanalysis.org/ ) are extremely
 useful python packages which can compute a wide range of properties from
 simulation data. Always check if they have a function implemented you
 can use.
@@ -12,10 +12,10 @@ what you want to do already exists.
 ###### How to read and analyze a gsd trajectory  
 
 The binary file format
-[gsd](https://gsd.readthedocs.io/en/stable/index.html "wikilink") is
+[gsd](https://gsd.readthedocs.io/en/stable/index.html ) is
 used by hoomd-blue to write trajectories to the disk. You can\'t simply
 open them like text files, but there is a [python
-package](https://gsd.readthedocs.io/en/stable/python-api.html "wikilink")
+package](https://gsd.readthedocs.io/en/stable/python-api.html )
 to read and write them. By using it, analysis scripts can be written
 easily:
 
@@ -41,8 +41,8 @@ for i,frame in enumerate(trajectory):
 `</code>`{=html}
 
 The [hoomd-blue
-and](https://hoomd-blue.readthedocs.io/en/stable/module-hoomd-data.html "wikilink")
-[gsd](https://gsd.readthedocs.io/en/stable/hoomd-examples.html "wikilink")
+and](https://hoomd-blue.readthedocs.io/en/stable/module-hoomd-data.html )
+[gsd](https://gsd.readthedocs.io/en/stable/hoomd-examples.html )
 documentation can be used to look up how to access certain data. In
 general, data is stored as numpy arrays and all numpy/scipy functions
 are straightforward to use on the data.
@@ -55,7 +55,7 @@ out. Note that the velocities are only written if *dynamic
 
 When writing analysis scripts with multiple input/output parameters, the
 package
-[argparse](https://docs.python.org/3/library/argparse.html "wikilink")
+[argparse](https://docs.python.org/3/library/argparse.html )
 can be extremely helpful for processing parameters, defaults, as well as
 providing terminal help text output.
 
@@ -69,7 +69,7 @@ small volume one would otherwise get.
 
 When analyzing trajectories, distances have to be calculated by using
 the [minimum periodic image
-convention](https://en.wikipedia.org/wiki/Periodic_boundary_conditions "wikilink").
+convention](https://en.wikipedia.org/wiki/Periodic_boundary_conditions ).
 In practice, it is useful to use numpy for this task:
 
 `<code Python>`{=html} def dist_pbc(x0, x1, box):
@@ -90,16 +90,16 @@ between the points in *x0* and *x1*.
 For calculating many distances it is worthwhile to look into scipy
 functions and other existing code:
 
-- [ scipy.spatial.distance](https://docs.scipy.org/doc/scipy/reference/spatial.distance.html "wikilink")\
-- [ sklearn.neighbors](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.neighbors "wikilink")\
-- [ freud](https://freud.readthedocs.io/en/stable/modules/density.html "wikilink")
+- [ scipy.spatial.distance](https://docs.scipy.org/doc/scipy/reference/spatial.distance.html )\
+- [ sklearn.neighbors](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.neighbors )\
+- [ freud](https://freud.readthedocs.io/en/stable/modules/density.html )
 
 ##### Calculate the center of mass in a box with periodic boundary conditions  
 
 Similar to calculating distances, the center of mass in a box with PBCs
 has to be calculated with care. The easiest is to apply a wrapping onto
 a
-[circle/torus](https://en.wikipedia.org/wiki/Center_of_mass#Systems_with_periodic_boundary_conditions "wikilink"):
+[circle/torus](https://en.wikipedia.org/wiki/Center_of_mass#Systems_with_periodic_boundary_conditions ):
 
 `<code Python>`{=html} def calc_CM(points,box):
 

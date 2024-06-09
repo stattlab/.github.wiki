@@ -36,7 +36,7 @@ moment and make this lab manual/wiki more comprehensive by contributing
 a \"how-to\"-page or adding links or resources.
 
 Here is a publication on a [computational lab
-book](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004385 "wikilink").
+book](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004385 ).
 
 ##### Wiki articles  
 
@@ -49,15 +49,15 @@ outdated info, please edit and correct it! Writing is a skill which
 needs extensive practice and will improve over time. Consider writing
 wiki articles to be practice towards improving your skills, so that
 writing your first
-[paper](literature_and_writing:write_paper "wikilink") will be easier.
+[paper](literature_and_writing:write_paper ) will be easier.
 
 In general, the syntax is pretty simple, see
-[here](https://www.dokuwiki.org/wiki:syntax "wikilink"). If you are not
+[here](https://www.dokuwiki.org/wiki:syntax ). If you are not
 sure how to format a certain thing, put it in as plain text first, we
 can always improve.
 
 LaTeX style equations work, using the [MatJax
-plugin](https://www.dokuwiki.org/plugin:mathjax "wikilink"). Inline math
+plugin](https://www.dokuwiki.org/plugin:mathjax ). Inline math
 between dollar-signs,*\$a+b=c\$* will turn into: \$a+b=c\$ or write
 separate blocks:
 

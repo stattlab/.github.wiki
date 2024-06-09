@@ -2,7 +2,7 @@
 
 General tips for writing reports and other documents. There is a page
 specifically for writing
-[publications](literature_and_writing:write_paper "wikilink") as well.
+[publications](literature_and_writing:write_paper ) as well.
 
 ##### Default formatting choices  
 

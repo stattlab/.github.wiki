@@ -1,7 +1,7 @@
 ###### Delta Cluster  
 
 User manual can be found here: [Delta User
-Guide](https://wiki.ncsa.illinois.edu/display/DSC/Delta+User+Guide "wikilink").
+Guide](https://wiki.ncsa.illinois.edu/display/DSC/Delta+User+Guide ).
 
 Login: `ssh username@login.delta.ncsa.illinois.edu` Note that the
 password is DIFFERENT from your usual Illinois account, and that you

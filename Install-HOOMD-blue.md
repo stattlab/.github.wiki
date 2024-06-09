@@ -11,8 +11,8 @@ with plugins, compiling from source is preferred by far.
 All installations follow the same basic steps:
 
 - install prerequisites (depends on operating system) 
-- download source code (using [git](https://git-scm.com/ "wikilink")` from [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)`) 
-- compile source code ([ cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html "wikilink")` and [make](https://www.gnu.org/software/make/manual/make.html "wikilink")`) 
+- download source code (using [git](https://git-scm.com/ )` from [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)`) 
+- compile source code ([ cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html )` and [make](https://www.gnu.org/software/make/manual/make.html )`) 
 - install source code (using make, into a directory in the users home, commonly `*`~/programs`*` or similar)`
 
 ###### Installation on different systems  
@@ -215,7 +215,7 @@ GPU nodes on the campuscluster. If no errors occur: `make install`
 
 This process assumes your personal anaconda environment has been created
 and activated. If it hasn\'t, refer to the [wiki campus cluster
-page](simulation:campus_cluster "wikilink").
+page](simulation:campus_cluster ).
 
 First, load the required modules and install required files. Check for
 and use the most recent versions using *module avail*

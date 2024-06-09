@@ -1,15 +1,15 @@
 azplugins is a component (plugin) for
-[HOOMD-blue](https://hoomd-blue.readthedocs.io/en/stable/ "wikilink"),
+[HOOMD-blue](https://hoomd-blue.readthedocs.io/en/stable/ ),
 which expands its functionality for tackling a variety of problems in
 soft matter physics. It is hosted on
-[GitHub](https://github.com/mphowardlab/azplugins "wikilink").
+[GitHub](https://github.com/mphowardlab/azplugins ).
 
 ##### How to compile and install azplugins  
 
 First, you will need a working installation of HOOMD-blue, see [how to
-install hoomd](install_hoomd_blue "wikilink"). Then, follow essentially
+install hoomd](install_hoomd_blue ). Then, follow essentially
 the same steps as for installing HOOMD-blue, as outlined [
-here](https://github.com/mphowardlab/azplugins#compiling-azplugins "wikilink").
+here](https://github.com/mphowardlab/azplugins#compiling-azplugins ).
 
 ##### Install azplugins on a Mac  
 

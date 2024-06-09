@@ -5,7 +5,7 @@ source software package like lammps or hoomd, you should always do
 thorough testing whenever you are using or implementing a new feature.
 Hoomd-blue has a whole suite of tests it can perform for you when you
 install it. These tests are called [unit
-tests](https://en.wikipedia.org/wiki/Unit_testing "wikilink"), because
+tests](https://en.wikipedia.org/wiki/Unit_testing ), because
 they perform per-defined tests on the level of units (e.g.
 functions/classes/modules). Every developer or maintainer adds a unit
 test for the feature or function they implemented. They are usually
@@ -31,7 +31,7 @@ requesting the needed resources (e.g. a GPU) to successfully complete
 the unit tests.
 
 The unit tests are also automatically performed on github with
-[CircleCI](https://circleci.com/integrations/github/ "wikilink") and you
+[CircleCI](https://circleci.com/integrations/github/ ) and you
 can see the overall status of the performed tests on branches and merge
 requests.
 

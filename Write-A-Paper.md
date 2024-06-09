@@ -34,27 +34,27 @@ General tips:
 - Use official journal abbreviations for citations (as given on journal websites or on Wikipedia).`
 
 Also check out the additional [resources
-below](literature_and_writing:write_paper#Resources "wikilink")
+below](literature_and_writing:write_paper#Resources )
 \*\*before\*\* starting to write.
 
 # LaTeX
 
-The online editor [Overleaf](https://www.overleaf.com/ "wikilink") is
+The online editor [Overleaf](https://www.overleaf.com/ ) is
 great to get started with LaTeX, alternatively, there are a bunch of
 editors one can use as well, for example
-[texstudio](https://www.texstudio.org/ "wikilink"). The math department
+[texstudio](https://www.texstudio.org/ ). The math department
 has a [collection of
-resources](https://faculty.math.illinois.edu/~hildebr/tex/latex-start.html "wikilink")
+resources](https://faculty.math.illinois.edu/~hildebr/tex/latex-start.html )
 for LaTeX, just ignore the Presentations/Beamer section.
 
 A really great starting point is
-[revtex](https://journals.aps.org/revtex "wikilink") as style guide or
+[revtex](https://journals.aps.org/revtex ) as style guide or
 template, in overleaf this is as simple as changing the *documentclass*
 to *revtex4-1*.
 
 Here is a pretty good document from Amherst College with advanced
 formatting tips and tricks: [ LaTeX for a Math
-thesis.](https://www.amherst.edu/system/files/latextips.pdf "wikilink")
+thesis.](https://www.amherst.edu/system/files/latextips.pdf )
 
 Overleaf has a really good help overall as well, for example:
 
@@ -234,12 +234,12 @@ biblatex references. Generally, the convention is to use
 
 ## Resources
 
-- [Quick guide](https://spie.org/news/photonics-focus/janfeb-2020/how-to-write-a-scientific-paper "wikilink")` on how to structure/start writing and what order is useful. 
-- Dukes guide for [scientific writing](https://sites.duke.edu/scientificwriting/ "wikilink")` (comprehensive guide, focussed on bio) 
-- [Common mistakes](https://www.annaclemens.com/blog/introduction-section-scientific-paper-article "wikilink")` to avoid in introductions 
-- [ Whitesides' Group: Writing a Paper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767 "wikilink")\
-- [General tips](https://www.americanscientist.org/blog/the-long-view/the-science-of-scientific-writing "wikilink")\
-- [Novelist guide to writing a scientific paper](https://www.nature.com/articles/d41586-019-02918-5 "wikilink")\
+- [Quick guide](https://spie.org/news/photonics-focus/janfeb-2020/how-to-write-a-scientific-paper )` on how to structure/start writing and what order is useful. 
+- Dukes guide for [scientific writing](https://sites.duke.edu/scientificwriting/ )` (comprehensive guide, focussed on bio) 
+- [Common mistakes](https://www.annaclemens.com/blog/introduction-section-scientific-paper-article )` to avoid in introductions 
+- [ Whitesides' Group: Writing a Paper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767 )\
+- [General tips](https://www.americanscientist.org/blog/the-long-view/the-science-of-scientific-writing )\
+- [Novelist guide to writing a scientific paper](https://www.nature.com/articles/d41586-019-02918-5 )\
 - [https://mcneilgroup.chem.lsa.umich.edu/wp-content/uploads/2020/04/How-to-Write-a-Paper-April-2020.pdf](https://mcneilgroup.chem.lsa.umich.edu/wp-content/uploads/2020/04/How-to-Write-a-Paper-April-2020.pdf)\
 - [https://www.sciencedirect.com/science/article/pii/S1878764915001606](https://www.sciencedirect.com/science/article/pii/S1878764915001606)`  
 - `
@@ -248,16 +248,16 @@ biblatex references. Generally, the convention is to use
 
 Papers in our group often are published in those \"standard\" journals:
 
-- [Soft Matter](https://pubs.rsc.org/en/journals/journalissues/sm#!recentarticles&adv "wikilink")`, Impact Factor ~4  
-- [Jounral of Chemical Physics](https://aip.scitation.org/journal/jcp "wikilink")`, Impact Factor ~3.5 
-- [ ACS Polymers Au ](https://pubs.acs.org/journal/apaccd "wikilink")
+- [Soft Matter](https://pubs.rsc.org/en/journals/journalissues/sm#!recentarticles&adv )`, Impact Factor ~4  
+- [Jounral of Chemical Physics](https://aip.scitation.org/journal/jcp )`, Impact Factor ~3.5 
+- [ ACS Polymers Au ](https://pubs.acs.org/journal/apaccd )
 
 If it\'s an experimental collaboration or very \"shiny\", the following
 can be considered:
 
-- [ Macromolecules](https://pubs.acs.org/journal/mamobx "wikilink")`, Impact factor ~ 6  
-- [ ACS Macro Letters](https://pubs.acs.org/journal/amlccd "wikilink")`, Impact factor ~ 7 
-- [ Physical review letters ](https://journals.aps.org/prl/about "wikilink")`, Impact factor ~ 10 
+- [ Macromolecules](https://pubs.acs.org/journal/mamobx )`, Impact factor ~ 6  
+- [ ACS Macro Letters](https://pubs.acs.org/journal/amlccd )`, Impact factor ~ 7 
+- [ Physical review letters ](https://journals.aps.org/prl/about )`, Impact factor ~ 10 
 - Nature, Science etc.`
 
 If it is intended for a specific audience/research field, there are
@@ -265,11 +265,11 @@ journals that reach the intended audience:
 
 - Fluids: Physical Review Fluids   
 - Computational methods: Computational Materials Science, Computer Physics Communications 
-- Tutorials, Best Practices, etc: [Living Journal of Computational Molecular Science](https://livecomsjournal.org/index.php/livecoms/index "wikilink")\
+- Tutorials, Best Practices, etc: [Living Journal of Computational Molecular Science](https://livecomsjournal.org/index.php/livecoms/index )\
 - etc 
 
 Other journals to consider if something needs to be published:
 
-- [Phys Rev E ](https://journals.aps.org/pre/about "wikilink")`, Impact factor ~ 3 
-- [Journal of Physics: Condensed Matter](https://iopscience.iop.org/journal/0953-8984 "wikilink")`, Impact factor ~ 3 
-- [ Molecular Physics](https://www.tandfonline.com/journals/tmph20 "wikilink")`, Impact factor ~2`
+- [Phys Rev E ](https://journals.aps.org/pre/about )`, Impact factor ~ 3 
+- [Journal of Physics: Condensed Matter](https://iopscience.iop.org/journal/0953-8984 )`, Impact factor ~ 3 
+- [ Molecular Physics](https://www.tandfonline.com/journals/tmph20 )`, Impact factor ~2`

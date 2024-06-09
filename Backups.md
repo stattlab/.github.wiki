@@ -25,7 +25,7 @@ is needed to restore data.
 What to backup:
 
 - input scripts to run simulations  
-- trajectories, log files, other output from simulations ([trim](simulation:modifying_gsd_trajectories "wikilink")` down if too large, make zip/tar archives) 
+- trajectories, log files, other output from simulations ([trim](simulation:modifying_gsd_trajectories )` down if too large, make zip/tar archives) 
 - analyzing scripts  
 - plotting scripts  
 - README files  
@@ -107,10 +107,10 @@ You might find yourself in the situation that you want or need to
 transfer a larger number of files from or to the box and the webpage
 keeps timing out or it\'s simply annoying to do it over the graphical
 web interface. Box has [official
-instructions](https://support.box.com/hc/en-us/articles/360043697414-Using-Box-with-FTP-or-FTPS "wikilink")
+instructions](https://support.box.com/hc/en-us/articles/360043697414-Using-Box-with-FTP-or-FTPS )
 on how to use (S)FTP, i.e.,(secure) file transfer protocol, for this
 purpose. It is going to work from the terminal. There is also this
-[post](https://support.box.com/hc/en-us/articles/360044194853-I-m-Having-Trouble-Using-FTP-with-Box "wikilink")
+[post](https://support.box.com/hc/en-us/articles/360044194853-I-m-Having-Trouble-Using-FTP-with-Box )
 which might be helpful.
 
 In practice, you first have to set-up a password for your box. Sign into
@@ -149,7 +149,7 @@ gigantic mess. *mput* copies many files. It will ask you to confirm
 every file by entering \'y\'. To deactivate this, do:
 
 Downloading files is done with *get* or *mget*. See
-[here](https://kb.iu.edu/d/aceu "wikilink"). One really important thing
+[here](https://kb.iu.edu/d/aceu ). One really important thing
 to realize is that commands like *ls*, *cd*, *pwd* and so on are now
 referring to the REMOTE locations, i.e., your box.com folders. For LOCAL
 commands it\'s now: *!ls*,*lcd* and *!pwd*.
@@ -238,17 +238,17 @@ the same *lcd*, *cd*, *put*, *get* commands like described above.
 ## Rclone for Box.com syncing 
 
 If ftp or ncftp etc don\'t quite suit your needs, try
-[Rclone](https://rclone.org/box/ "wikilink"). Most common limitation is
+[Rclone](https://rclone.org/box/ ). Most common limitation is
 that you might want to \'synchronize\' a remote and a local folder but
 NOT up/down-load ALL files again, but skip the already existing ones.
 
 First, install Rclone:
 
 - Mac `*`brew install rclone`*`  
-- Linux `*`curl [https://rclone.org/install.sh](https://rclone.org/install.sh)` | sudo bash`*` (note: if you don't have admin/sudo rights, try installing from [source](https://rclone.org/install/#install-from-source "wikilink")`))`
+- Linux `*`curl [https://rclone.org/install.sh](https://rclone.org/install.sh)` | sudo bash`*` (note: if you don't have admin/sudo rights, try installing from [source](https://rclone.org/install/#install-from-source )`))`
 
 Then, configure it, following these
-[instructions](https://rclone.org/box/ "wikilink") (usually default
+[instructions](https://rclone.org/box/ ) (usually default
 \'enter\' is fine). Now you can use it.
 
 Most useful commands:

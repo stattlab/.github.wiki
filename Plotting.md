@@ -8,7 +8,7 @@ should be kept in mind:
 - Precision - truthful results and distortion free presentation, be careful about unconventional scaling and x/y axis choices, 3D representations, non-zero y-axis  
 - Efficiency - no unnecessary “junk” in your graphs, appropriate for the intended medium (talk, paper, poster) 
 - Resources: 
-`   * [Ten Simple Rules for Better Figures, Rougier, Droettboom, Bourne, 2014](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833 "wikilink")\
+`   * [Ten Simple Rules for Better Figures, Rougier, Droettboom, Bourne, 2014](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833 )\
 `   * [http://www.roymfrancis.com/elegant-scientific-graphs-learning-from-examples/](http://www.roymfrancis.com/elegant-scientific-graphs-learning-from-examples/)`   
 `   * [https://betterfigures.org/](https://betterfigures.org/)`  
 `   * [http://betterposters.blogspot.com/](http://betterposters.blogspot.com/)`    
@@ -24,7 +24,7 @@ Histograms:
 
 ===== Matplotlib ====
 
-Using the [matplotlib package](https://matplotlib.org/ "wikilink") is
+Using the [matplotlib package](https://matplotlib.org/ ) is
 often the easiest way of plotting data, especially if the analyzing
 scripts are already in python.
 
@@ -51,10 +51,10 @@ k\_\\mathrm{B}\]\$\')
 
 plt.savefig(\"example.pdf\") plt.show() `</code>`{=html} This produces a
 pretty nice plot right away. There are many ways of
-[customizing](https://matplotlib.org/3.3.2/gallery/index.html "wikilink")
+[customizing](https://matplotlib.org/3.3.2/gallery/index.html )
 the plots, if the same settings are used over and over again they can be
 put in a style class, like described
-[here](https://matplotlib.org/3.3.2/tutorials/introductory/customizing.html "wikilink").
+[here](https://matplotlib.org/3.3.2/tutorials/introductory/customizing.html ).
 Alternatively, each setting can be changed manually, or also changed in
 place, often with arguments for each function within matplotlib:
 
@@ -324,7 +324,7 @@ plt.savefig(\"example.pdf\") plt.show()
 ========= Extracting data from plot images ======== Often, you want to
 have the data from a plot/graph in a publication or book. It can be
 pretty difficult to read them off by eye, especially if the axes are
-logarithmic. [g3data](https://github.com/pn2200/g3data "wikilink") is a
+logarithmic. [g3data](https://github.com/pn2200/g3data ) is a
 nice, but old, tool to do this.
 
 ` - install g3data 

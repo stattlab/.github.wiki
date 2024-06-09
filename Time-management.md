@@ -9,8 +9,8 @@ Below are some specific things you can try. Please keep in mind that
 everyone is different and not everything works for everyone. There is
 also plenty of advice out there, for example
 
-- [Matt Mights' blog](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/ "wikilink")`  
-- [ grad school productivity](https://finishyourthesis.com/graduate-school-productivity/ "wikilink")
+- [Matt Mights' blog](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/ )`  
+- [ grad school productivity](https://finishyourthesis.com/graduate-school-productivity/ )
 
 You will also find conflicting advice, in this case, see what makes most
 sense for you.
@@ -21,13 +21,13 @@ sense for you.
 - Create a calendar system and learn how to prioritize: 
 `   *Utilize a monthly schedule that captures major research milestones, assignments, exams, literature to read, and important meetings. 
 `   *Use a weekly schedule to plan which tasks you will complete on what days and during which hours. Learn to prioritize the most important tasks instrumental to your progress! 
-`   *Use a daily to-do list that captures the tasks you plan to complete that day. Take [notes](literature_and_writing:take_notes "wikilink")`. 
+`   *Use a daily to-do list that captures the tasks you plan to complete that day. Take [notes](literature_and_writing:take_notes )`. 
 `   *Protect the time you are most alert, use those time-slots for tasks that require your full attention, e.g., coding of algorithms, reading difficult papers,.. 
 `   *In general try to keep time slots as large as possible, try to avoid fragmentation of your day. You can also divide your week into general tasks and block the time slots out, e.g. mornings are for reading. Monday and Thursday afternoons are for meetings. Wednesday afternoon is for class work, Fridays are for writing (papers, grants, reports). 
 - Whether you’re waiting for class, sitting on a bus or train, waiting for a meeting to start, use this time to review notes and to-do lists  
 - Be flexible. Allow time for interruptions and distractions. Aim to plan around 60 percent or less of your time so that you'll have the flexibility to handle unexpected interruptions. When you're distracted by a new task or something that you need to remember, write it down and get back to work. Don't let a flight of ideas keep you from completing the task at hand. When you're interrupted by others or seemingly urgent tasks, ask yourself, "What is the most important thing I can do right now? What's most urgent?" Use your answer to plan your time and get back on track. 
 - Break down large tasks in smaller ones and add self-imposed deadlines for completing the smaller tasks towards long-term projects like papers. Treat those self-imposed deadlines seriously. 
-- Try out the [Pomodoro method](https://todoist.com/productivity-methods/pomodoro-technique "wikilink")`: You take 20-25 minutes to do hard work, followed by a 5 minute break, and repeat this cycle. After you've taken your fourth 20-25 minute work period, you then take a 20-30 minute break, and then start the process all over again. Some people extend the time frames to up to 1 hour.`
+- Try out the [Pomodoro method](https://todoist.com/productivity-methods/pomodoro-technique )`: You take 20-25 minutes to do hard work, followed by a 5 minute break, and repeat this cycle. After you've taken your fourth 20-25 minute work period, you then take a 20-30 minute break, and then start the process all over again. Some people extend the time frames to up to 1 hour.`
 
 ##### To-do lists  
 
@@ -44,7 +44,7 @@ sense for you.
 - Take notes on main points, general methodology, write down controversial/open concepts or questions. 
 - When taking notes write down the source, it is equally frustrating when you remember a certain method or piece of information and you know you read it somewhere but you don't remember where exactly -- it can take a surprisingly long time to find it again. Google reverse image search can help sometimes for graphs/plots. 
 - When reading a paper, write down the references in it you want to read as well. Once you are done reading the current batch, this list is the starting point for the next literature search. Don't stop for each reference you want to follow up on, note them all and then look them all up at once to minimize interruptions.   
-- Use a [citation/literature-management](literature_and_writing:literature_management_search "wikilink")` system!`
+- Use a [citation/literature-management](literature_and_writing:literature_management_search )` system!`
 
 ===== Goal setting ====
 
@@ -86,6 +86,6 @@ sense for you.
 ===== Writing ====
 
 - Write outline, loose sentences, rough notes first. Nothing is worse than a blank page.  
-- Try answering the first couple of questions in [heilmeier-catechism](https://www.darpa.mil/work-with-us/heilmeier-catechism "wikilink")` to make sure you know what you want to communicate. 
+- Try answering the first couple of questions in [heilmeier-catechism](https://www.darpa.mil/work-with-us/heilmeier-catechism )` to make sure you know what you want to communicate. 
 - Have a rough draft finished before starting to optimizing the formatting/figures etc. Use placeholder figures or rough versions first.  
 - Clear, simple communication is often preferable`

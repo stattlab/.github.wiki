@@ -10,4 +10,4 @@
 
 - Emacs  
 - Nano - not recommended  
-- Vim - takes some getting used to, but vim/vi should be installed everywhere. Tutorial: [https://vim.fandom.com/wiki/Tutorial](https://vim.fandom.com/wiki/Tutorial)`, also see [Vim](coding:vim "wikilink")`, Cheatsheet: [https://vim.rtorr.com/](https://vim.rtorr.com/)` and [https://devhints.io/vim](https://devhints.io/vim)
+- Vim - takes some getting used to, but vim/vi should be installed everywhere. Tutorial: [https://vim.fandom.com/wiki/Tutorial](https://vim.fandom.com/wiki/Tutorial)`, also see [Vim](coding:vim )`, Cheatsheet: [https://vim.rtorr.com/](https://vim.rtorr.com/)` and [https://devhints.io/vim](https://devhints.io/vim)

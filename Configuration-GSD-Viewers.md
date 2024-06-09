@@ -1,11 +1,11 @@
 ======= Visual Molecular Dynamics ========
 
 Visual Molecular Dynamics, or
-[VMD](https://www.ks.uiuc.edu/Research/vmd/ "wikilink"), is a very
+[VMD](https://www.ks.uiuc.edu/Research/vmd/ ), is a very
 popular choice. The documentation is good and it can read may different
 file formats. The user interface is a bit clunky and takes some time
 getting used to. There is also a
-[plugin](https://github.com/mphoward/gsd-vmd "wikilink") to read
+[plugin](https://github.com/mphoward/gsd-vmd ) to read
 hoomd-blue gsd files.
 
 ##### How to install VMD on Mac  
@@ -14,7 +14,7 @@ Prerequisites
 
 - tcl: [https://www.activestate.com/products/tcl/downloads/](https://www.activestate.com/products/tcl/downloads/)\
 - fltk `*`brew install fltk`*\
-- [tachyon](http://formalverification.cs.utah.edu/MPI_Tests/tachyon/docs/tachyon/node4.html "wikilink")` download and untar it, move it to a folder in your home (`*`~/Programs`*` or similar). ``cd ~/Programs/tachyon/unix make macosx`` `
+- [tachyon](http://formalverification.cs.utah.edu/MPI_Tests/tachyon/docs/tachyon/node4.html )` download and untar it, move it to a folder in your home (`*`~/Programs`*` or similar). ``cd ~/Programs/tachyon/unix make macosx`` `
 
 Download the pre-compiled source code:
 <https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD>.
@@ -26,7 +26,7 @@ The gsd-vmd plugin can be installed after vmd:
 
 ======= Ovito ========
 
-[Ovito](https://www.ovito.org/ "wikilink") is another choice, it has a
+[Ovito](https://www.ovito.org/ ) is another choice, it has a
 more streamlined user interface and meshes well with python. As of now,
 it is completely open source, but there is a paid version with more
 features.
@@ -58,7 +58,7 @@ well: `pip install -U ovito`
 
 Everything Ovito can do, can be also done from the python interface, see
 here for
-[documentation](https://www.ovito.org/docs/current/python/introduction/installation.html "wikilink").
+[documentation](https://www.ovito.org/docs/current/python/introduction/installation.html ).
 It can be a bit of work to find your way around, but for many tasks
 (i.e. analyzing lots of trajectories in the same way, etc.) it is
 worthwhile.
@@ -69,7 +69,7 @@ Install with:
 It is important to note that simply *conda install ovito* will NOT work.
 
 See also here [stattlab
-github](https://github.com/stattlab/ovito_python_scripts "wikilink") for
+github](https://github.com/stattlab/ovito_python_scripts ) for
 examples and info on how to write python ovito scripts.
 
 ##### Loading Remote Trajectories  
@@ -86,9 +86,9 @@ remote file works).
 
 ##### Others
 
-There is [pymol](https://pymol.org/2/ "wikilink"), which is not free.
-Also, [MDanalysis](https://www.mdanalysis.org/docs/ "wikilink") and
-[MDTraj](http://mdtraj.org/latest/index.html "wikilink").
+There is [pymol](https://pymol.org/2/ ), which is not free.
+Also, [MDanalysis](https://www.mdanalysis.org/docs/ ) and
+[MDTraj](http://mdtraj.org/latest/index.html ).
 
 ### For .pdb files  
 

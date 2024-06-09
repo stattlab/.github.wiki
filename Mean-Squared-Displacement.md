@@ -186,7 +186,7 @@ def msd_fft(r):
 `</code>`{=html}
 
 Read in the gsd file similarly to how it is described [in \'analyzing
-gsd trajectories\'](simulation:analyzing_gsd_trajectories "wikilink"),
+gsd trajectories\'](simulation:analyzing_gsd_trajectories ),
 then calculate msd. The difference is that the entire trajectory (all
 positions at all times) is needed for msd calculations. The following
 code calculates the mean-squared displacement for each monomer, each
@@ -335,4 +335,4 @@ chain can be found here.
 
 ##### References
 
-- Kremer, Kurt, and Gary S. Grest. "Dynamics of entangled linear polymer melts: A molecular‐dynamics simulation." The Journal of Chemical Physics 92.8 (1990): 5057-5086. [doi/10.1063/1.458541](https://doi.org/10.1063/1.458541 "wikilink")
+- Kremer, Kurt, and Gary S. Grest. "Dynamics of entangled linear polymer melts: A molecular‐dynamics simulation." The Journal of Chemical Physics 92.8 (1990): 5057-5086. [doi/10.1063/1.458541](https://doi.org/10.1063/1.458541 )
