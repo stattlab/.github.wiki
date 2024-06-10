@@ -1,4 +1,4 @@
-<details><summary><h1>Coding and Coding Tools</h1></summary>
+<details><summary><big><b>Coding and Coding Tools</b></big></summary>
   
  - [Bash Command Line Tool](Bash-Command-Line-Tool) 
  - [Git](Git)
