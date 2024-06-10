@@ -64,7 +64,7 @@
 
 - [List of Journals](List-of-Journals) 
 
-- ## Writng 
+- ## Writing 
     - [Write-a-Paper](Write-a-Paper)
     - [Make-a-Poster](Make-a-Poster)
     - [Reviewing-Papers](Reviewing-Papers)
