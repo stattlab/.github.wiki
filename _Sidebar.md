@@ -1,4 +1,4 @@
-<details><summary><font size=+3><b>Coding and Coding Tools</b></font></summary>
+<details><summary><b>Coding and Coding Tools</b></summary>
   
  - [Bash Command Line Tool](Bash-Command-Line-Tool) 
  - [Git](Git)
@@ -13,17 +13,8 @@
 </details>
 
 
-- [Bash Command Line Tool](Bash-Command-Line-Tool) 
-- [Git](Git)
-- [Python](Python)
-- [Signac](Signac)
-- [SSH](SHH)
-- [Testing Code](Testing-Code)
-- [Timing Python Code](Timing-Python-Code)
-- [Vim](Vim)
-- [Add New Features to AZPlugins](Add-New-Features-to-AZPlugins)
-
-# Concepts and Simulations 
+<details><summary><b> Concepts and Simulations </b></summary>
+  
 - ## Concepts 
     - [Iterative Boltzmann Inversion Method](Iterative-Boltzmann-Inversion-Method)
     - [Boundary Conditions in Simulations](Boundary-Conditions-in-Simulations)
@@ -38,6 +29,8 @@
     - [Martini-Force-Field](Martini-Force-Field)
     - [Perform-Simulations-with-Linear-Shear](Perform-Simulations-with-Linear-Shear)
     - [Run-MC-Simulations](Run-MC-Simulations)
+
+</details>
 
 # Guidelines
 - [Onboarding](Onboarding)
