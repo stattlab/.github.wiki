@@ -1,5 +1,5 @@
 <details>
-  <summary><b>Wow, so fancy</b></summary>
+  <summary><b># Coding and Coding Tools</b></summary>
 
  - [Bash Command Line Tool](Bash-Command-Line-Tool) 
  - [Git](Git)
@@ -13,7 +13,7 @@
 
 </details>
 
-# Coding and Coding Tools
+
 - [Bash Command Line Tool](Bash-Command-Line-Tool) 
 - [Git](Git)
 - [Python](Python)
