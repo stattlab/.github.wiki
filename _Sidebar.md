@@ -1,3 +1,16 @@
+<details>
+  <summary><b>Wow, so fancy</b></summary>
+- [Bash Command Line Tool](Bash-Command-Line-Tool) 
+- [Git](Git)
+- [Python](Python)
+- [Signac](Signac)
+- [SSH](SHH)
+- [Testing Code](Testing-Code)
+- [Timing Python Code](Timing-Python-Code)
+- [Vim](Vim)
+- [Add New Features to AZPlugins](Add-New-Features-to-AZPlugins) 
+</details>
+
 # Coding and Coding Tools
 - [Bash Command Line Tool](Bash-Command-Line-Tool) 
 - [Git](Git)
