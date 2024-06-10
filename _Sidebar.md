@@ -32,24 +32,36 @@
 
 </details>
 
-# Guidelines
+</details>
+
+
+<details><summary><b>General Guidelines </b></summary>
+
 - [Onboarding](Onboarding)
 - [General Guidelines](General-Guideline)
 - [Project Management](Project-Management)
 - [Time Management](Time-Management)
 
+</details>
 
-# Installation Guidelines 
+<details><summary><b>Installation Guidelines</b></summary>
+
 - [CMake](CMake)
 - [Install-HOOMD-blue](Install-HOOMD-blue)
 - [Install-LAMMPS](Install-LAMMPS)
 
+</details>
 
-# Clusters 
+
+
+<details><summary><b>Clusters</b></summary>
+
 - [Campus-Cluster](Campus-Cluster)
 - [Delta-Cluster](Delta-Cluster)
+</details>
 
-# Writing, Reading, Literature
+<details><summary><b>Writing, Reading, Literature</b></summary>
+
 - [List of Journals](List-of-Journals) 
 
 - ## Writng 
@@ -63,7 +75,10 @@
     - [Interesting-Papers-and-Books](Interesting-Papers-and-Books)
     - [Literature Management and Searching](Literature-Management-and-Searching) 
 
-# Misc 
+</details>
+
+<details><summary><b>Misc</b></summary>
+ 
 - [Plotting](Plotting)
 - [Backups](Backups)
 - [Handbooks-and-List-of-Classes](Handbooks-and-List-of-Classes)
@@ -76,3 +91,5 @@
 - ## Random Admin Tasks
     - [Add-a-New-User](Add-a-New-User)
     - [Update-the-Group-Webpage](Update-the-Group-Webpage)
+
+</details>
