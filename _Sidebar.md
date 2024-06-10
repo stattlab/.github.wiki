@@ -1,7 +1,7 @@
 <details>
-  <summary>
-  <h1>Coding and Coding Tools</h1>
-  </summary>
+  
+  <h1><summary>Coding and Coding Tools</summary></h1>
+  
 
  - [Bash Command Line Tool](Bash-Command-Line-Tool) 
  - [Git](Git)
