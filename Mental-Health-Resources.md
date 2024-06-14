@@ -12,6 +12,7 @@ https://counselingcenter.illinois.edu/counseling/counseling-center-services/your
 To schedule your first appointment, you have the option of scheduling online or via phone. I've found that the appointments available to schedule online fill up extremely quickly, so the first appointment is best made over the phone at 217-333-3704.
 
 **Scheduling Online** - Can schedule up to 72 hours in advance and is fairly convenient. (See link above)
+
 **Scheduling via phone** - _Only same-day appointments are available_, with hour long timeslots at 1,2, or 3 pm. (call phone number above)
 If you choose to call, you'll be asked to provide your UIN and what you're calling for. Just say that you'd like to schedule a first counseling appointment.
 
