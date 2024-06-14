@@ -4,6 +4,7 @@ Not sure why I was asked to write this page, nor what brings you here, but for n
 * Knowing and understanding your own memory
 * Mindfulness
 * Planning
+* Purpose as an organizational criterion
 
 # Easy Tips and Tricks
 * Naming things for organization Dates
