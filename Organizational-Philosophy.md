@@ -10,3 +10,4 @@ Not sure why I was asked to write this page, nor what brings you here, but for n
 * Notion
 * Powerpoint slides
 * OneNote
+* Desktops and windows on computers
