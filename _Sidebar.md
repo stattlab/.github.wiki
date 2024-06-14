@@ -86,6 +86,7 @@
 - [Texteditors](Texteditors)
 - [NBinteract](NBinteract)
 - [Recovering Overwritten Files](Recovering-Overwritten-Files)
+- [Mental Health Resources](Mental-Health-Resources)
 - [TODO and Wishlist](TODO-and-Wishlist)
 
 - ## Random Admin Tasks
