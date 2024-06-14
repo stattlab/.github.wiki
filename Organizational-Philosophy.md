@@ -2,6 +2,8 @@ Not sure why I was asked to write this page, nor what brings you here, but for n
 
 * Viewing the world through a lens of categories and subdefinitions
 * Knowing and understanding your own memory
+* Mindfulness
+* Planning
 
 # Easy Tips and Tricks
 * Naming things for organization Dates
