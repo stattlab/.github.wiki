@@ -27,4 +27,4 @@
 - Hoomd installation page needs reworking, need 2 and 4 -Brandon
 - Signac !! - Ashley, Tzortzis
 - Snips?
-- Add Social life/ resources, mental health, to "General Guidelines" SSN, DMV (international students?)
+- Add Social life/ resources, ~~mental health~~, to "General Guidelines" SSN, DMV (international students?)
