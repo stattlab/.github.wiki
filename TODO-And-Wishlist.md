@@ -10,7 +10,7 @@
 - Intro-Tutorial "How to get started doing simulations with hoomd"  
 - Tutorial "How to calculate single chain radius of gyration with hoomd". I.e. how a first tiny project looks like  
 - File/folder/project management/organization
-- SHH Keys - Brandon
+~~- SHH Keys - Brandon~~
 - Brandon's philosophy on organizing things
 - How to use VScode with the cluster - Brandon
 - vpn connections, remote working (terminal)
