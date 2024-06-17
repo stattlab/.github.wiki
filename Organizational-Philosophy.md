@@ -11,7 +11,7 @@ Not sure why I was asked to write this page, nor what brings you here, but for n
 * Naming things for organization Dates
 
 # Tools
-* Note: Reference Managers as databases, not organizational tools
+* Note: Reference Managers as databases, not organizational tools. Zotero note Formatting and Markup
 * Notion
 * Powerpoint slides
 * OneNote
