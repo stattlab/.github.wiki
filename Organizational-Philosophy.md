@@ -5,6 +5,7 @@ Not sure why I was asked to write this page, nor what brings you here, but for n
 * Mindfulness
 * Planning
 * Purpose as an organizational criterion
+* Being detailed
 
 # Easy Tips and Tricks
 * Naming things for organization Dates
