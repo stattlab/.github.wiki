@@ -7,7 +7,8 @@ https://campuscluster.illinois.edu/resources/docs/user-guide/
 # How to log in
 
 ```bash 
-ssh <username>@cc-login.campuscluster.illinois.edu```
+ssh <username>@cc-login.campuscluster.illinois.edu
+```
 
 Where *`<username>`{=html}* is your University NetID, so whatever is in
 front of your official university email address, e.g.
