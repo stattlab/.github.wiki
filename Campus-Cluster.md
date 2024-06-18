@@ -1,11 +1,12 @@
-========== General ==============
+# General 
 
-<https://campuscluster.illinois.edu/resources/docs/start/>
-<https://campuscluster.illinois.edu/resources/docs/user-guide/>
+If there is still information missing, refer to the university starting and user guides:
+https://campuscluster.illinois.edu/resources/docs/start/
+https://campuscluster.illinois.edu/resources/docs/user-guide/
 
-========== How to log in ===============
+# How to log in
 
-`ssh ``<username>`{=html}`@cc-login.campuscluster.illinois.edu`
+`ssh <username>@cc-login.campuscluster.illinois.edu`
 
 Where *`<username>`{=html}* is your University NetID, so whatever is in
 front of your official university email address, e.g.
