@@ -12,6 +12,7 @@ Continuous and Discontinuous Transitions: In a continuous (second-order) phase t
 The concept of order parameters is crucial in understanding and describing the behavior of materials and systems undergoing phase changes.
 
 In studying crystallization, which is a phase change from a liquid to a solid, Steinhardt bond order parameters are commonly used.
+Other cases where order parameters are used are usually found in sampling techniques where the transition happens gradually accross a reaction coordinate, which is typically one order parameter.
 
 Freud python library has implemented some of these order parameters for calculations in simulations. 
 One such example for the calculation of q4 and q6 follows : 
@@ -85,4 +86,5 @@ One such example for the calculation of q4 and q6 follows :
 
 References : 
 https://doi.org/10.1103/PhysRevB.28.784
+
 https://doi.org/10.1063/1.2977970
