@@ -13,7 +13,7 @@
 </details>
 
 
-<details><summary><b> Concepts and Simulations </b></summary>
+<details><summary><b>Concepts and Simulations</b></summary>
   
 - ## Concepts 
     - [Iterative Boltzmann Inversion Method](Iterative-Boltzmann-Inversion-Method)
