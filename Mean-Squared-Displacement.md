@@ -8,6 +8,8 @@ The calculation of mean squared displacement is also essential in defining the r
 
 <img width="234" alt="Screenshot 2024-06-18 at 14 29 38" src="https://github.com/stattlab/.github/assets/130336272/b9635ce7-2e1b-4710-86cb-4fd042949056">
 
+The brackets denote averaging over the trajectory of the simulation.
+
 Usually, there are 3 quantities related with MSD that are useful to calculate : 
 1) The mean squared displacement of individual particles
 2) The mean squared displacement of the center of mass individual chains
