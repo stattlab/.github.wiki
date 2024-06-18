@@ -22,7 +22,8 @@ trajectories:
 
 #######
 
-`    import freud
+`    
+     import freud
      import matplotlib.pyplot as plt
      import numpy as np
      import gsd, gsd.hoomd
@@ -68,69 +69,68 @@ trajectories:
                com = np.mean(p,axis=0)
                unwrapped_coms.append(com)
 
-    unwrapped_coms_tiled = np.repeat(unwrapped_coms,len(p),axis=0)
-    all_unwrapped_coms_particles.append(unwrapped_positions-unwrapped_coms_tiled)
+          unwrapped_coms_tiled = np.repeat(unwrapped_coms,len(p),axis=0)
+          all_unwrapped_coms_particles.append(unwrapped_positions-unwrapped_coms_tiled)
 
-    all_unwrapped_coms.append(unwrapped_coms)
-    times.append(frame.configuration.step-time0)
+          all_unwrapped_coms.append(unwrapped_coms)
+          times.append(frame.configuration.step-time0)
 
-all_unwrapped_positions = np.array(all_unwrapped_positions)  # shape = (nframes,nparticles,3)
-all_unwrapped_coms = np.array(all_unwrapped_coms)            # shape = (nframes,npolymers,3)
-all_unwrapped_coms_particles = np.array(all_unwrapped_coms_particles)  # shape = (nframes,nparticles,3)
-
-
-nframes= len(trajectory)
-msd_calculator = freud.msd.MSD(mode='window')
-msd_calculator.compute(all_unwrapped_positions)
-result = msd_calculator.particle_msd
-msd1 = np.nanmean(result,axis=1)
-
-comment: average over innermost monomer 
-polymer_middles = np.array(polymer_delimiters-polymer_delimiters[0]/2.).astype(int)
-msd1_middle = np.nanmean(result[:,polymer_middles],axis=1)
-msd1_ends = np.nanmean(result[:,polymer_delimiters],axis=1)
+     all_unwrapped_positions = np.array(all_unwrapped_positions)  
+     all_unwrapped_coms = np.array(all_unwrapped_coms)            
+     all_unwrapped_coms_particles = np.array(all_unwrapped_coms_particles)  
 
 
-msd_calculator.compute(all_unwrapped_coms_particles)
-result = msd_calculator.particle_msd
-msd2 = np.nanmean(result,axis=1)
+     nframes= len(trajectory)
+     msd_calculator = freud.msd.MSD(mode='window')
+     msd_calculator.compute(all_unwrapped_positions)
+     result = msd_calculator.particle_msd
+     msd1 = np.nanmean(result,axis=1)
 
-msd_calculator.compute(all_unwrapped_coms)
-result = msd_calculator.particle_msd
-msd3 = np.nanmean(result,axis=1)
-
-timestep = 0.02 # this needs to be the actual time between frames
-period =10000
-lagtimes = np.arange(len(msd1))*period*timestep 
+     polymer_middles = np.array(polymer_delimiters-polymer_delimiters[0]/2.).astype(int)
+     msd1_middle = np.nanmean(result[:,polymer_middles],axis=1)
+     msd1_ends = np.nanmean(result[:,polymer_delimiters],axis=1)
 
 
-msd1[0]=0
-msd2[0]=0
-msd3[0]=0
-msd1_middle[0]=0
-msd1_ends[0]=0
+     msd_calculator.compute(all_unwrapped_coms_particles)
+     result = msd_calculator.particle_msd
+     msd2 = np.nanmean(result,axis=1)
 
-msd1 = msd1[1:]
-msd2 = msd2[1:]
-msd3 = msd3[1:]
-msd1_ends = msd1_ends[1:]
-msd1_middle = msd1_middle[1:]
-lagtimes = lagtimes[1:]
+     msd_calculator.compute(all_unwrapped_coms)
+     result = msd_calculator.particle_msd
+     msd3 = np.nanmean(result,axis=1)
 
-np.savetxt(output_file, np.c_[lagtimes ,msd1 ,msd2 ,msd3 , msd1_middle, msd1_ends])
-ax.plot(lagtimes, msd1, label ='msd1')
-ax.plot(lagtimes, msd2, label ='msd2')
-ax.plot(lagtimes, msd3, label='msd3')
-
-ax.plot(lagtimes, msd1_middle, label='middle')
-ax.plot(lagtimes, msd1_ends, label='ends')
-ax.legend()
+     timestep = 0.02 # this needs to be the actual time between frames
+     period =10000
+     lagtimes = np.arange(len(msd1))*period*timestep 
 
 
-ax.set_yscale('log')
-ax.set_xscale('log')
+     msd1[0]=0
+     msd2[0]=0
+     msd3[0]=0
+     msd1_middle[0]=0
+     msd1_ends[0]=0
 
-plt.show()"
+     msd1 = msd1[1:]
+     msd2 = msd2[1:]
+     msd3 = msd3[1:]
+     msd1_ends = msd1_ends[1:]
+     msd1_middle = msd1_middle[1:]
+     lagtimes = lagtimes[1:]
+
+     np.savetxt(output_file, np.c_[lagtimes ,msd1 ,msd2 ,msd3 , msd1_middle, msd1_ends])
+     ax.plot(lagtimes, msd1, label ='msd1')
+     ax.plot(lagtimes, msd2, label ='msd2')
+     ax.plot(lagtimes, msd3, label='msd3')
+
+     ax.plot(lagtimes, msd1_middle, label='middle')
+     ax.plot(lagtimes, msd1_ends, label='ends')
+     ax.legend()
+
+
+     ax.set_yscale('log')
+     ax.set_xscale('log')
+
+     plt.show()"
 
 The code that identifies the linear bonded sub-sections that make up a
 chain can be found here.
