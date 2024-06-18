@@ -1,8 +1,8 @@
 # General 
 
 If there is still information missing, refer to the university starting and user guides:
-https://campuscluster.illinois.edu/resources/docs/start/
-https://campuscluster.illinois.edu/resources/docs/user-guide/
+- https://campuscluster.illinois.edu/resources/docs/start/
+- https://campuscluster.illinois.edu/resources/docs/user-guide/
 
 # How to log in
 
@@ -10,40 +10,40 @@ https://campuscluster.illinois.edu/resources/docs/user-guide/
 ssh <username>@cc-login.campuscluster.illinois.edu
 ```
 
-Where *`<username>`{=html}* is your University NetID, so whatever is in
+Where `<username>` is your University NetID, so whatever is in
 front of your official university email address, e.g.
-*`<username>`{=html}\@illinois.edu*. Your password is also the official
+<username>@illinois.edu. Your password is also the official
 university password.
 
-========== Scratch folder ========== You have 5GB in your home, this is
-enough for code etc. but not enough to run anything. Run simulations on
-/scratch instead:
+# Scratch folder
+You have 5GB in your home folder, and this is enough for small amounts of code etc. but not enough to run and save anything. Run simulations on
+/home/scratch instead:
 
-`<code Bash>`{=html} cd /scratch/users/`<username>`{=html}/
+```bash
+cd /scratch/users/<username>
+```
+or
+```bash
+cd scratch 
+```
+from your home directory. **The scratch space is not backed up and things older than 30 days get deleted on a regular basis (every day). Copy and make backups!**
 
-1.  or
-
-cd scratch \# from home `</code>`{=html} The scratch space is not backed
-up and things older than 30 days get deleted on a regular basis (every
-day). Copy and make backups!
-
-Until you are certain of what you want to keep and discard from
-/scratch/, running the following script once per week should prevent any
-files in /scratch/ from being deleted.
+Until you are certain of what you want to keep and discard from /scratch/, running the following script once per week should prevent any files in /scratch/ from being deleted.
 
 Copy the following into a new file in the home directory and name it
-\"touch_old_files.sh\" `<code Bash>`{=html}
+`\touch_old_files.sh`
 
-1.  !/bin/bash
+```bash
+# touch_old_files.sh
+!/bin/bash
 
-for f in \`find /scratch/users/`<USERNAME_HERE>`{=html} -type f -mtime
-+14\` \# (two weeks or older) do
-
+for f in `find /scratch/users/**<USERNAME_HERE>** -type f -mtime +14` # (two weeks or older)
+do
 `   echo $f 
 `   stat -c %y "$f" 
-`   touch $f`
-
-done `</code>`{=html}
+`   touch $f
+done
+```
 
 Make it executable with *chmod +x touch_old_files.sh* and run it with
 *bash touch_old_files.sh*
