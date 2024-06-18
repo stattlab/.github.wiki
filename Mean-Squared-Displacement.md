@@ -19,7 +19,10 @@ Calculation and plotting of mean squared displacement with the freud
 package - faster and more reliable code incuding unwrapping of
 trajectories:
 
-`.   import freud
+
+#######
+
+"import freud
 import matplotlib.pyplot as plt
 import numpy as np
 import gsd, gsd.hoomd
@@ -127,8 +130,7 @@ ax.legend()
 ax.set_yscale('log')
 ax.set_xscale('log')
 
-plt.show()   
-`
+plt.show()"
 
 The code that identifies the linear bonded sub-sections that make up a
 chain can be found here.
