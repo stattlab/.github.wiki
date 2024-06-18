@@ -84,7 +84,7 @@ msd_calculator.compute(all_unwrapped_positions)
 result = msd_calculator.particle_msd
 msd1 = np.nanmean(result,axis=1)
 
-# average over innermost monomer
+comment: average over innermost monomer 
 polymer_middles = np.array(polymer_delimiters-polymer_delimiters[0]/2.).astype(int)
 msd1_middle = np.nanmean(result[:,polymer_middles],axis=1)
 msd1_ends = np.nanmean(result[:,polymer_delimiters],axis=1)
