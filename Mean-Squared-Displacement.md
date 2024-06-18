@@ -1,3 +1,5 @@
+
+***
 ###### Mean Squared displacement  
 
 Mean Squared Displacement (MSD) is a measure to describe the extent of the random motion of particles in a system.
@@ -18,6 +20,7 @@ package - faster and more reliable code incuding unwrapping of
 trajectories:
 
 `
+    
 import freud
 import matplotlib.pyplot as plt
 import numpy as np
@@ -126,7 +129,7 @@ ax.legend()
 ax.set_yscale('log')
 ax.set_xscale('log')
 
-plt.show()
+plt.show()   
 `
 
 The code that identifies the linear bonded sub-sections that make up a
