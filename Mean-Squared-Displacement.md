@@ -22,51 +22,51 @@ trajectories:
 
 #######
 
-"import freud
-import matplotlib.pyplot as plt
-import numpy as np
-import gsd, gsd.hoomd
-import argparse
+`    import freud
+     import matplotlib.pyplot as plt
+     import numpy as np
+     import gsd, gsd.hoomd
+     import argparse
 
 
-fig = plt.figure()
-ax = plt.axes()
+     fig = plt.figure()
+     ax = plt.axes()
 
-parser = argparse.ArgumentParser(description='Msd calculation for a gsd file.')
-parser.add_argument('-i', '--input', type=str, default='per.gsd', help='Input GSD file')
-parser.add_argument('-m', '--msd_output', type=str, default='freud_msd.txt', help='Output file for msd vs. timestep')
-args = parser.parse_args()
+     parser = argparse.ArgumentParser(description='Msd calculation for a gsd file.')
+     parser.add_argument('-i', '--input', type=str, default='per.gsd', help='Input GSD file')
+     parser.add_argument('-m', '--msd_output', type=str, default='freud_msd.txt', help='Output file for msd vs. timestep')
+     args = parser.parse_args()
 
-input_file = args.input
-output_file = args.msd_output
+     input_file = args.input
+     output_file = args.msd_output
 
-trajectory = gsd.hoomd.open(input_file,'r')
-nparticles = len(trajectory[0].particles.position)
-nframes = len(trajectory)
-positions = np.zeros(shape=(nframes,nparticles,3))
-images =  np.zeros(shape=(nframes,nparticles,3))
+     trajectory = gsd.hoomd.open(input_file,'r')
+     nparticles = len(trajectory[0].particles.position)
+     nframes = len(trajectory)
+     positions = np.zeros(shape=(nframes,nparticles,3))
+     images =  np.zeros(shape=(nframes,nparticles,3))
 
-all_unwrapped_positions = []
-all_unwrapped_coms = []
-all_unwrapped_coms_particles = []
-times = []
+     all_unwrapped_positions = []
+     all_unwrapped_coms = []
+     all_unwrapped_coms_particles = []
+     times = []
 
-box  = trajectory[0].configuration.box[0:3]
-bonds =trajectory[0].bonds.group
-polymer_delimiters = bonds[np.where((bonds[:-1,1]-bonds[1:,0])!=0)[0]+1][:,0]
-time0 = trajectory[0].configuration.step
+     box  = trajectory[0].configuration.box[0:3]
+     bonds =trajectory[0].bonds.group
+     polymer_delimiters = bonds[np.where((bonds[:-1,1]-bonds[1:,0])!=0)[0]+1][:,0]
+     time0 = trajectory[0].configuration.step
 
-for frame in trajectory[10:]:
+     for frame in trajectory[10:]:
 
-    unwrapped_positions = frame.particles.position + frame.particles.image*box
-    unwrapped_positions = unwrapped_positions - np.mean(unwrapped_positions,axis=0)
-    all_unwrapped_positions.append(unwrapped_positions)
-    polymers = np.split(unwrapped_positions,polymer_delimiters)
-    unwrapped_coms = []
+          unwrapped_positions = frame.particles.position + frame.particles.image*box
+          unwrapped_positions = unwrapped_positions - np.mean(unwrapped_positions,axis=0)
+          all_unwrapped_positions.append(unwrapped_positions)
+          polymers = np.split(unwrapped_positions,polymer_delimiters)
+          unwrapped_coms = []
 
-    for p in polymers:
-        com = np.mean(p,axis=0)
-        unwrapped_coms.append(com)
+          for p in polymers:
+               com = np.mean(p,axis=0)
+               unwrapped_coms.append(com)
 
     unwrapped_coms_tiled = np.repeat(unwrapped_coms,len(p),axis=0)
     all_unwrapped_coms_particles.append(unwrapped_positions-unwrapped_coms_tiled)
