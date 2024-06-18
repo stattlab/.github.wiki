@@ -3,7 +3,7 @@
 Mean Squared Displacement (MSD) is a measure to describe the extent of the random motion of particles in a system.
 It quantifies how far, on average, a particle moves from its original position over a given period of time Δt. MSD is particularly useful in the study of diffusion, Brownian motion, and other stochastic processes.
 
-MSD = {\displaystyle {\text{MSD}}\equiv \langle |\mathbf {x} (t)-\mathbf {x_{0}} |^{2}\rangle ={\frac {1}{N}}\sum _{i=1}^{N}|\mathbf {x^{(i)}} (t)-\mathbf {x^{(i)}} (0)|^{2}}
+
 
 
 Calculation and plotting of mean squared displacement with the freud
