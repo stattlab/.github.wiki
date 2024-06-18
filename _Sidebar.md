@@ -58,6 +58,7 @@
 
 - ## Campus-Cluster
     - [Fundamentals](Campus-Cluster)
+    - [Cluster-Conda-Environments](Cluster-Conda-Environments)
     - [Tips-and-Tricks](Tips-and-Tricks)
 - ## Delta-Cluster
     - [Fundamentals](Delta-Cluster)
