@@ -21,8 +21,7 @@ trajectories:
 
 
 #######
-
-`    
+ 
      import freud
      import matplotlib.pyplot as plt
      import numpy as np
@@ -130,7 +129,7 @@ trajectories:
      ax.set_yscale('log')
      ax.set_xscale('log')
 
-     plt.show()"
+     plt.show()
 
 The code that identifies the linear bonded sub-sections that make up a
 chain can be found here.
