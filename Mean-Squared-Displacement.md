@@ -131,8 +131,8 @@ trajectories:
 
      plt.show()
 
-The code that identifies the linear bonded sub-sections that make up a
-chain can be found here.
+The MSD plots are always drawn on logarithmic axes. For reference MSD behavior of a polymer melt, take a look at the reference publication below by Kremer & Grest.
+The scaling behavior are also presented for entangled and unentangled melts.
 
 ##### References
 
