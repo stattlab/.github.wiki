@@ -22,7 +22,6 @@ package - faster and more reliable code incuding unwrapping of
 trajectories:
 
 
-#######
  
      import freud
      import matplotlib.pyplot as plt
