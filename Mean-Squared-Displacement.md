@@ -19,9 +19,7 @@ Calculation and plotting of mean squared displacement with the freud
 package - faster and more reliable code incuding unwrapping of
 trajectories:
 
-`
-    
-import freud
+`.   import freud
 import matplotlib.pyplot as plt
 import numpy as np
 import gsd, gsd.hoomd
