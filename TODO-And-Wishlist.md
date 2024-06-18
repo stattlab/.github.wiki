@@ -15,7 +15,7 @@
 - How to use VScode with the cluster - Brandon
 - vpn connections, remote working (terminal)
 - Update page on Choosing timesteps in MD simulations - Antonia, Ashley
-- Mean Squared displacement -Tzortzis
+- ~~Mean Squared displacement -Tzortzis~~
 - github passphrases/ssh/duo? - James (and github general knowledge)
 - Structure Factor, Scattering -Tzortzis
 - Clustering - fractal dimension of clusters - Rusen
