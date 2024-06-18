@@ -16,7 +16,7 @@ In studying crystallization, which is a phase change from a liquid to a solid, S
 Freud python library has implemented some of these order parameters for calculations in simulations. 
 One such example for the calculation of q4 and q6 follows : 
 
-`
+
      import numpy as np
      import sys, re, os, gsd
      import gsd.hoomd
@@ -80,7 +80,7 @@ One such example for the calculation of q4 and q6 follows :
 
 
 
-`
+
 
 
 References : 
