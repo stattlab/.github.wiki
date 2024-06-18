@@ -15,10 +15,24 @@ front of your official university email address, e.g.
 <username>@illinois.edu. Your password is also the official
 university password.
 
-# Scratch folder
-You have 5GB in your home folder, and this is enough for small amounts of code etc. but not enough to run and save anything. Run simulations on
-/home/scratch instead:
+# Navigating the cluster
 
+You have 5GB in your home folder, and this is enough for small amounts of code etc. but not enough to run and save anything. Run simulations in either the scratch folder or the projects folder instead:
+
+## Projects folder
+
+There is now a `/projects/statt` folder made in the same level as scratch where files will not be deleted automatically. This is a 12TB folder that is shared among all group members. Please be courteous and manage your storage!
+
+**To access:**
+```bash
+cd /projects/statt/<username>
+```
+**Don't forget the leading slash!**
+for convenience, you may also opt to make a symlink in your home directory
+
+## Scratch folder
+
+**To access:**
 ```bash
 cd /scratch/users/<username>
 ```
@@ -37,83 +51,61 @@ Copy the following into a new file in the home directory and name it
 # touch_old_files.sh
 !/bin/bash
 
-for f in `find /scratch/users/**<USERNAME_HERE>** -type f -mtime +14` # (two weeks or older)
+for f in `find /scratch/users/<USERNAME_HERE> -type f -mtime +14` # (two weeks or older)
 do
-`   echo $f 
-`   stat -c %y "$f" 
-`   touch $f
+    echo $f 
+    stat -c %y "$f" 
+    touch $f
 done
 ```
 
-Make it executable with *chmod +x touch_old_files.sh* and run it with
-*bash touch_old_files.sh*
+Then, make it executable with `chmod +x touch_old_files.sh` and run it with
+`bash touch_old_files.sh`
 
-There is now a \"projects/statt\" folder made in the same level as
-scratch where files will not be deleted automatically. This is a 12TB
-folder that is shared among all group members.
+# Transferring files
 
-========== Transfer files =============== Use *rsync* or *scp*. Both
-commands can transfer to and from the cluster, and are usually called
-from the laptop that is connected to the cluster, not the cluster
-itself. The reason is that you need a static ip address or hostname,
-which laptops usually do not have. All PCs in the lab do have a static
-ip and hostname.
+Your two options are `rsync` or `scp`. (Brandon recommends rsync)
+Both commands can transfer to and from the cluster, and are usually called from the device that is connected to the cluster, not the cluster itself. The reason is that you need a static ip address or hostname, which laptops usually do not have. All PCs in the lab do have a static ip and hostname.
 
-`<code Bash>`{=html}
+See also this help page for [storage, transfer, and
+data.](https://campuscluster.illinois.edu/resources/docs/storage-and-data-guide/)
 
-1.  rsync \[options\] \[source path\] \[destination path\]
+### rsync
 
-rsync -avr ./\*
-`<username>`{=html}\@cc-login.campuscluster.illinois.edu:/scratch/users/`<username>`{=html}/\...
-`</code>`{=html} Notable options:
+```bash
+rsync \[options\] \[source path\] \[destination path\]
 
-`   * -r: recursive (calls rsync recursively on sub-directories and files. Required if you are syncing directory) 
-`   * -a: archive (syncs the files' last modified time in the destination to that of the source file) 
-`   * -v: verbose (prints out information about the sync as it is running) 
-`   * -h: human-readable (makes the size information a human-readable format) 
-`   * -i: information: Provides more detailed information about what it is changing 
-`   * -n: dry-run: does NOT do the transfer, but gives you information about what it would have done 
-`   * -u: update: excludes files that exist at both source and destination, but are newer at the destination.`
+rsync -avr ./* <username>@cc-login.campuscluster.illinois.edu:/scratch/users/<username>/...
+```
 
-For -i option, refer to
-<http://www.staroceans.org/e-book/understanding-the-output-of-rsync-itemize-changes.html>
-to understand the output
+Notable options:
+
+- -r: recursive (calls rsync recursively on sub-directories and files. Required if you are syncing directory) 
+- -a: archive (syncs the files' last modified time in the destination to that of the source file) 
+- -v: verbose (prints out information about the sync as it is running) 
+- -h: human-readable (makes the size information a human-readable format) 
+- -i: information: Provides more detailed information about what it is changing 
+- -n: dry-run: does NOT do the transfer, but gives you information about what it would have done 
+- -u: update: excludes files that exist at both source and destination, but are newer at the destination.`
+
+For -i option, refer to http://www.staroceans.org/e-book/understanding-the-output-of-rsync-itemize-changes.html to understand the output.
+
+### scp
 
 Alternatively, to transfer a file from the cluster to your local
 computer, you can type the following command in your zsh terminal:
 
-`<code Bash>`{=html}
+```bash
+scp \[options\] \[source path\] \[destination path\]
 
-1.  scp \[options\] \[source path\] \[destination path\]
+scp <username>@cc-xfer.campuscluster.illinois.edu:/home/<username>/scratch/<filename>/<directory at your local computer to store the file>
+```
 
-scp
-`<username>`{=html}\@cc-xfer.campuscluster.illinois.edu:/home/`<username>`{=html}/scratch/`<filename>`{=html}
-/`<directory at your local computer to store the file>`{=html}
-`</code>`{=html} Notable options:
+Notable options:
+- -r: recursive (calls scp recursively on sub-directories and files. Required if you are syncing directory) 
+- ... and probably more`
 
-`   * -r: recursive (calls scp recursively on sub-directories and files. Required if you are syncing directory) 
-`   * ... and probably more`
-
-`<WRAP important>`{=html} When transferring a lot of files use the
-cc-xfer.campuscluster.illinois.edu nodes instead. `</WRAP>`{=html}
-
-See also this help page for [storage, transfer, and
-data.](https://campuscluster.illinois.edu/resources/docs/storage-and-data-guide/ )
-
-========== Setting up a Python Environment ===============
-
-As a first time user of the campus cluster, a personal virtual
-environment is required to access the majority of python and conda
-functionality. The following code snippet creates and activates the
-environment, allowing one to make use of a lot of the campus cluster\'s
-functionality.
-
-`module load anaconda/2022-May/3 init bash conda create --name ``<environment_name_here>`{=html}` conda activate ``<environment_name_here>`{=html}
-
-There is also a premade conda environment with many of the required
-packages. Activate via:
-
-`conda activate /projects/statt/software/conda/hoomd`
+**When transferring a lot of files use the cc-xfer.campuscluster.illinois.edu nodes instead!**
 
 ========== Software requirements ==========
 
