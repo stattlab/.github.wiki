@@ -30,7 +30,7 @@ conda create --prefix /projects/statt/bj21/myHoomd4Conda
 ```
 Since this new directory will be outside of the default environment directory, you will have to pass the whole path name to activate the new environment (similar to Antonia's premade environment)
 
-There are some things you can do to make this more convenient, but they are not strictly necessary, so I've put them on a separate page [here]()
+There are some things you can do to make this more convenient, but they are not strictly necessary, so I've put them on a separate page [here](https://github.com/stattlab/.github/wiki/Conda-Default-Environment-and-Package-Directories)
 
 # Common Problems with Using Conda Environments and Modules
 If your calls to python use a different python version than the one called, you may face a similar issue to the one I (Brandon) faced.
