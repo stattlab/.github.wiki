@@ -21,6 +21,16 @@ There is also a premade Statt lab conda environment with many of the packages ho
 
 # Creating Environments in the Projects Folder
 
+Since the 5GB of space on the home folder only really has enough space for one conda environment (two if they're small), you may find yourself out of space for a second conda environment. You'll know this happens to you if you get a 'Disk quota exceeded' error when either creating a new conda environment or adding another package to an existing conda environment.
+
+To this end, you can put conda environments you don't have the space for in the projects folder!
+Simply add either the `--prefix` or `--name` option to the `conda create` command:
+```bash
+conda create --prefix /projects/statt/bj21/myHoomd4Conda
+```
+Since this new directory will be outside of the default environment directory, you will have to pass the whole path name to activate the new environment (similar to Antonia's premade environment)
+
+There are some things you can do to make this more convenient, but they are not strictly necessary, so I've put them on a separate page [here]()
 
 # Common Problems with Using Conda Environments and Modules
 If your calls to python use a different python version than the one called, you may face a similar issue to the one I (Brandon) faced.
