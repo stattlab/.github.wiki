@@ -20,7 +20,7 @@
 - Structure Factor, Scattering -Tzortzis
 - Clustering - fractal dimension of clusters - Rusen
 - Order parameters (?) -Tzortzis
-- Conda on CampusCluster -Brandon
+- ~~Conda on CampusCluster -Brandon~~
 - Writing proposal/Fellowship NSF - James
 - neural nets for learning pair interactions (?) - how to use the code - Rusen
 - Linking templates and other useful documents -Antonia, Brandon
