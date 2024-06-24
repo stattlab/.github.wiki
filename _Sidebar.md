@@ -60,6 +60,7 @@
     - [Fundamentals](Campus-Cluster)
     - [Cluster-Conda-Environments](Cluster-Conda-Environments)
     - [Tips-and-Tricks](Tips-and-Tricks)
+    - [Common-Cluster-Problems](Common-Cluster-Problems)
 - ## Delta-Cluster
     - [Fundamentals](Delta-Cluster)
 </details>
