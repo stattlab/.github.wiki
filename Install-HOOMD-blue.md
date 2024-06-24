@@ -54,19 +54,21 @@ git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.
 ```
 
 We are then going to enter the folder created from downloading
-hoomd-blue, it is called \"hoomd-blue\", then create and enter a
+hoomd-blue, it is called "hoomd-blue", then create and enter a
 directory called \"build\".
 ```bash
 cd hoomd-blue
 mkdir build
-cd build```
+cd build
+```
 
 Next we actually compile and build the system. Replace the \"4.0.0\"
 with whatever the latest and stable version of hoomd is.
 ```bash
 cmake ../ -DCMAKE_INSTALL_PREFIX="../../hoomd-4.0.0"
 cmake --build hoomd
-cmake --install hoomd```
+cmake --install hoomd
+```
 
 If you run into weird errors with the first cmake step, sometimes old
 installations can get in the way of building the new version. The
