@@ -1,23 +1,26 @@
 If you only want to run it and not modify it in any way:
-`conda install -c conda-forge hoomd # latest cpu/gpu version - should autodetect conda install -c conda-forge/label/cf201901 hoomd # install 2.9`
+```bash
+conda install -c conda-forge hoomd # latest cpu/gpu version - should autodetect 
+conda install -c conda-forge/label/cf201901 hoomd # install 2.9
+```
 
 The official instructions are here:
 <https://hoomd-blue.readthedocs.io/en/stable/installation.html#compiling-from-source>
 and you should always check them first, read everything before you start
 executing commands. Then, go through the instructions from top to
 bottom. Because it works on all systems including clusters, and works
-with plugins, compiling from source is preferred by far.
+with plugins, compiling from source is preferred by far. However, Antonia has pre-built hoomd modules on the campus cluster, which may be appropriate for your cases. See the campus cluster page to find how to use this.
 
 All installations follow the same basic steps:
 
 - install prerequisites (depends on operating system) 
 - download source code (using [git](https://git-scm.com/ )` from [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)`) 
-- compile source code ([ cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html )` and [make](https://www.gnu.org/software/make/manual/make.html )`) 
+- compile source code ([cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html )` and [make](https://www.gnu.org/software/make/manual/make.html )`) 
 - install source code (using make, into a directory in the users home, commonly `*`~/programs`*` or similar)`
 
-###### Installation on different systems  
+# Installing from Binaries 
 
-##### Install hoomd-blue 4 on Mac  
+### Install hoomd-blue 4 on Mac  
 
 These installation instructions are for installing a cpu only version of
 hoomd-blue 4 on a Mac with Anaconda installed. We first create and enter
@@ -25,100 +28,146 @@ a virtual environment in Anaconda then install the prerequisites using
 pip and homebrew. This is only done the first time hoomd-blue is
 installed. Replace \"myenv\" with the name of your virtual environment
 that you would like to place hoomd-blue inside of.
-`conda create --name myenv conda activate myenv pip install numpy brew install git brew install cmake brew install gcc # if clang doesn't work.`
+```bash
+conda create --name myenv conda activate myenv pip install numpy brew install git brew install cmake brew install gcc # if clang doesn't work.
+```
 
 The next step is to locate the path to the virtual environment. This can
 be done using the following command. `conda info --envs`
 
 This should display a list of the virtual environments on the computer
 with the paths to each. Copy the path to the hoomd-blue environment, and
-replace \"`<path-to-environment>`{=html}\" in the following command with
+replace <path-to-environment> in the following command with
 the environment path from the previous step. Leave the quotation marks
 in the command.
-`export CMAKE_PREFIX_PATH="``<path-to-environment>`{=html}`"`
+```export CMAKE_PREFIX_PATH=<path-to-environment>```
 
 Now we use git to download hoomd-blue. We are going to install hoomd
 into a programs folder. In this example, the programs folder is inside
 of home folder on a Mac. To get to the home folder, create and enter a
 folder called \"programs\", and download hoomd, use these commands:
-`cd mkdir programs cd programs git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)
+```bash
+cd 
+mkdir programs
+cd programs
+git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)
+```
 
 We are then going to enter the folder created from downloading
 hoomd-blue, it is called \"hoomd-blue\", then create and enter a
-directory called \"build\". `cd hoomd-blue mkdir build cd build`
+directory called \"build\".
+```bash
+cd hoomd-blue
+mkdir build
+cd build```
 
 Next we actually compile and build the system. Replace the \"4.0.0\"
 with whatever the latest and stable version of hoomd is.
-`cmake ../ -DCMAKE_INSTALL_PREFIX="../../hoomd-4.0.0" cmake --build hoomd cmake --install hoomd`
+```bash
+cmake ../ -DCMAKE_INSTALL_PREFIX="../../hoomd-4.0.0"
+cmake --build hoomd
+cmake --install hoomd```
 
 If you run into weird errors with the first cmake step, sometimes old
 installations can get in the way of building the new version. The
 following command will remove the contents of the build folder if ran
 while inside of the build folder. `rm -rf *`
 
-##### Install hoomd-blue 2 on Mac  
+### Install hoomd-blue 2 on Mac
 
-On mac, we typically want to install a cpu only version without MPI. You
+On mac, we typically want to install a cpu-only version without MPI. You
 usually don\'t run any simulations on your local workstation/laptop
 other than testing and developing. We use pip and homebrew to install
 prerequisites, only for first time:
-`pip install numpy brew install git brew install cmake brew install gcc # if clang doesn't work`
+```bash
+pip install numpy
+brew install git
+brew install cmake
+brew install gcc # if clang doesn't work
+```
 
-Now we download hoomd-blue: `<code Bash>`{=html} cd \~/programs git
-clone \--recursive <https://github.com/glotzerlab/hoomd-blue> cd
-hoomd-blue
+Now we download hoomd-blue: 
+```bash
+cd \~/programs
+git clone \--recursive <https://github.com/glotzerlab/hoomd-blue>
+cd hoomd-blue
+# get the source code for a specific tagged version of hoomd 
+git checkout v2.6.0
+mkdir build
+cd build
+```
 
-1.  get the source code for a specific tagged version of hoomd
+```bash
+# make the install
+cmake ../ -DCMAKE_INSTALL_PREFIX="../../hoomd-2.6.0/" -DENABLE_CUDA=OFF -DSINGLE_PRECISION=OFF -DBUILD_TESTING=ON -DENABLE_MPI=OFF -DBUILD_CGCMM=OFF -DBUILD_DEPRECATED=OFF -DENABLE_HPMC_MIXED_PRECISION=OFF -DBUILD_METAL=OFF -DBUILD_HPMC=OFF -DENABLE_MPI_CUDA=OFF
+```
 
-git checkout v2.6.0 mkdir build cd build `</code>`{=html}
-
-`cmake ../ -DCMAKE_INSTALL_PREFIX="../../hoomd-2.6.0/" -DENABLE_CUDA=OFF -DSINGLE_PRECISION=OFF -DBUILD_TESTING=ON -DENABLE_MPI=OFF -DBUILD_CGCMM=OFF -DBUILD_DEPRECATED=OFF -DENABLE_HPMC_MIXED_PRECISION=OFF -DBUILD_METAL=OFF -DBUILD_HPMC=OFF -DENABLE_MPI_CUDA=OFF`
-
-If odd errors appear, use: `rm -rf*` in build folder.Sometimes, old
+If odd errors appear, use: `rm -rf*` in build folder. Sometimes, old
 files from previous attempts to install hoomd might block our
 installation. This command allows to remove all these files of build
 folder without losing them.
 
-Make sure hoomd version and Python version are compatible.
+Make sure your hoomd version and Python version are compatible.
+
+
+
+
+
+
+
+
 
 The flags are mostly disabling some components of hoomd (*BUILD\_\...*).
 If no cuda/mpi is found, it should automatically set those flags
 (*DENABLE_CUDA* and *DENABLE_MPI*) to off. For more flags see
 <https://hoomd-blue.readthedocs.io/en/stable/installation.html#compiling-from-source>.
-`make -j4 make test make install`
+
+```bash
+make -j4
+make test
+make install
+```
 
 If you updated your macOS recently, you might need/want to reinstall
 your DeveloperTools: (compilers, libraries etc)
 
-`` sudo rm -rf `xcode-select -p` && xcode-select --install ``
+```bash
+sudo rm -rf `xcode-select -p` && xcode-select --install
+```
 
-##### Install hoomd-blue on Ubuntu  
+## Install hoomd-blue on Ubuntu  
 
 Prerequisites:
 
 - git 
 - cmake  
 - python3 + packages 
-- (optional) nvidia graphics card drivers + cuda  `
+- (optional) nvidia graphics card drivers + cuda
 
-`sudo apt-get install git cmake python3-numpy python3-scipy python3-distutils python3-dev`
+```bash
+sudo apt-get install git cmake python3-numpy python3-scipy python3-distutils python3-dev
+```
 
 Now git can be used to download hoomd-blue:
-`cd ~/programs git clone --recursive [https://github.com/glotzerlab/hoomd-blue.git](https://github.com/glotzerlab/hoomd-blue.git)` cd hoomd-blue git checkout v2.6.0 mkdir build cd build`
+```bash
+cd ~/programs
+git clone --recursive [https://github.com/glotzerlab/hoomd-blue.git](https://github.com/glotzerlab/hoomd-blue.git)
+cd hoomd-blue
+git checkout v2.6.0
+mkdir build
+cd build
+```
 
 Configure the compilation with cmake. Carefully check that it does find
 the right python, if not use the flag
-*PYTHON_EXECUTABLE=`<path-to-pytho3-executable>`{=html}* and
-*PYTHON_LIBRARY=`<path-to-pytho3-lib>`{=html}* to set the path, Then
-compile with make: `<code Bash>`{=html} cmake ../
--DCMAKE_INSTALL_PREFIX=\"../../hoomd-2.6.0\" -DENABLE_CUDA=OFF
--DSINGLE_PRECISION=OFF\\
+`PYTHON_EXECUTABLE=<path-to-pytho3-executable>` and
+`PYTHON_LIBRARY=`<path-to-pytho3-lib>` to set the path, Then
+compile with make:
+```bash
+cmake ../ -DCMAKE_INSTALL_PREFIX="../../hoomd-2.6.0" -DENABLE_CUDA=OFF -DSINGLE_PRECISION=OFF -DBUILD_TESTING=ON -DENABLE_MPI=OFF -DBUILD_CGCMM=OFF -DBUILD_DEPRECATED=OFF -DENABLE_HPMC_MIXED_PRECISION=OFF -DBUILD_METAL=OFF -DBUILD_HPMC=OFF -DENABLE_MPI_CUDA=OFF
+```
 
-`-DBUILD_TESTING=ON -DENABLE_MPI=OFF\ 
-`-DBUILD_CGCMM=OFF -DBUILD_DEPRECATED=OFF -DENABLE_HPMC_MIXED_PRECISION=OFF \ 
-`-DBUILD_METAL=OFF -DBUILD_HPMC=OFF -DENABLE_MPI_CUDA=OFF`
-
-`</code>`{=html} if there is a cuda/mpi installation, it should
+If there is a cuda/mpi installation, it should
 automatically detect it. For more flags see
 <https://hoomd-blue.readthedocs.io/en/stable/installation.html#compiling-from-source>.
 
@@ -128,43 +177,57 @@ these flags to the cmake command:
 `-DCMAKE_C_COMPILER=gcc-8 -DCMAKE_CXX_COMPILER=g++-8`
 
 Now, compile, test and install with make:
-`make -j4 make test make install`
+```bash
+make -j4
+make test
+make install
+```
 
-If \"make install\" fails at the end, use \"sudo make install\" to give
+If `make install` fails at the end, use `sudo make install` to give
 the command permission to create new files
 
-##### Install hoomd-blue on Campus Cluster  
+## Install hoomd-blue on Campus Cluster
 
 First, load some useful modules (check periodically for newest versions
 with *module avail*):
 
-`module load git module load vim module load cmake`
+```bash
+module load git
+module load vim
+module load cmake
+```
 
 If you end up using the same modules over and over again, you can put
-those into your *\~/.bashrc*
+those into your `~/.bashrc`
 
 Now, we are using pip to install some of the prerequisites because then
 we can also install all sorts of python packages later on and use them
 and hoomd-blue in the same script executed by the python3 executable.
 
-`pip install numpy scipy gsd`
+```bash
+pip install numpy scipy gsd
+```
 
 Now we download and install hoomd-blue:
-`cd programs/ git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)` cd hoomd-blue git checkout v2.9.7 # adjust version number as needed mkdir build && cd build`
+```bash
+cd programs/
+git clone --recursive [https://github.com/glotzerlab/hoomd-blue](https://github.com/glotzerlab/hoomd-blue)
+cd hoomd-blue git checkout v2.9.7 # adjust version number as needed
+mkdir build && cd build
+```
 
 Now we load modules we need for compiling hoomd-blue, again, check
 periodically for the newest versions (But ask about compatibility if
 using an older hoomd version):
-`module load cuda/10.0 module load intel/18.0`
+```bash
+module load cuda/10.0
+module load intel/18.0
+```
 
-We use cmake to generate the make files we\'ll need:
-`<code Bash>`{=html} cmake ..
--DCMAKE_INSTALL_PREFIX=\'../../hoomd-2.9.7\' -DENABLE_CUDA=ON
--DENABLE_MPI=ON \\
-
-`-DBUILD_TESTING=OFF -DBUILD_METAL=OFF -DBUILD_HPMC=OFF -DBUILD_DEPRECATED=OFF  \`
-
--DBUILD_CGCMM=OFF -DSINGLE_PRECISION=OFF `</code>`{=html}
+We use cmake to generate the make files we'll need:
+```bash
+cmake .. -DCMAKE_INSTALL_PREFIX=../../hoomd-2.9.7 -DENABLE_CUDA=ON -DENABLE_MPI=ON -DBUILD_TESTING=OFF -DBUILD_METAL=OFF -DBUILD_HPMC=OFF -DBUILD_DEPRECATED=OFF -DBUILD_CGCMM=OFF -DSINGLE_PRECISION=OFF
+```
 
 Check that everything looks alright. This includes:
 
