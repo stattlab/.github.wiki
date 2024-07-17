@@ -20,6 +20,72 @@ All installations follow the same basic steps:
 
 # Installing from Binaries 
 
+### Updated installation with azplugins 
+
+* make sure you have cmake 3.15 or higher, pybind11 (2.12.0), eigen, git, python 3, numpy
+* Delete all prior attempts, including conda hoomd-4 installations or other things, all hoomd4 source code and installed things in your programs folder, all azplugins etc. Having leftovers can cause all kinds of illogical/odd errors, so make sure to check carefully, especially in your conda folders and environment, etc. maybe also in your entire system (i.e global install folders) 
+* in your programs folder: 
+```bash 
+git clone --recursive https://github.com/glotzerlab/hoomd-blue
+```
+This should get you version 4.8.0.
+Then do
+```bash 
+cmake -B build/hoomd -S hoomd-blue -DCMAKE_INSTALL_PREFIX="./hoomd-4.8.0" -DENABLE_GPU=ON 
+```
+no need to generate any of these folders, cmake will create them for you. It should tell you: 
+```
+-- The C compiler identification is GNU 11.2.0
+-- The CXX compiler identification is GNU 11.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/local/gcc/11.2.0/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/local/gcc/11.2.0/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring HOOMD v4.8.0-9-g1d850c8
+-- Setting build type to 'Release' as none was specified.
+-- The CUDA compiler identification is NVIDIA 11.8.89
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/11.8/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found cudart: /usr/local/cuda/11.8/lib64/libcudart.so
+-- Found cufft: /usr/local/cuda/11.8/lib64/libcufft.so
+-- Found cusolver: /usr/local/cuda/11.8/lib64/libcusolver.so
+-- Found cusparse: /usr/local/cuda/11.8/lib64/libcusparse.so
+-- Found compute-sanitizer: /usr/local/cuda/11.8/bin/compute-sanitizer
+-- Found CUDALibs: /usr/local/cuda/11.8/lib64/libcudart.so  
+-- Found Python: /projects/statt/software/conda/hoomd/bin/python3 (found version "3.10.0") found components: Interpreter Development Development.Module Development.Embed 
+-- Performing Test HAS_FLTO
+-- Performing Test HAS_FLTO - Success
+-- Found pybind11: /projects/statt/software/conda/hoomd/include (found version "2.12.0")
+-- Found pybind11: /projects/statt/software/conda/hoomd/share/cmake/pybind11 /projects/statt/software/conda/hoomd/include (version 2.12.0)
+-- Installing hoomd python module to: /projects/statt/statt/installation_test/programs/hoomd-4.8.0/hoomd
+-- Found eigen: /projects/statt/software/conda/hoomd/share/eigen3/cmake /projects/statt/software/conda/hoomd/include/eigen3 (version 3.3.7)
+-- Found plugin: example_plugins/pair_plugin
+-- Found plugin: example_plugins/updater_plugin
+-- Found plugin: example_plugins/shape_plugin
+-- Configuring done (11.6s)
+-- Generating done (1.8s)
+-- Build files have been written to: /projects/statt/statt/installation_test/programs/build/hoomd
+```
+
+No execute: 
+```bash
+cmake --build build/hoomd -j4 
+``` 
+Make sure you see some GPU files being compiled if you build with GPU etc. 
+and 
+```
+cmake --install build/hoomd 
+```
+
 ### Install hoomd-blue 4 on Mac  
 
 These installation instructions are for installing a cpu only version of
