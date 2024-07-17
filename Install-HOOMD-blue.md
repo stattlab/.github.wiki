@@ -34,8 +34,8 @@ Then do
 cmake -B build/hoomd -S hoomd-blue -DCMAKE_INSTALL_PREFIX="./hoomd-4.8.0" -DENABLE_GPU=ON 
 ```
 no need to generate any of these folders, cmake will create them for you. It should tell you: 
-```
--- The C compiler identification is GNU 11.2.0
+> ```
+> -- The C compiler identification is GNU 11.2.0
 -- The CXX compiler identification is GNU 11.2.0
 -- Detecting C compiler ABI info
 -- Detecting C compiler ABI info - done
