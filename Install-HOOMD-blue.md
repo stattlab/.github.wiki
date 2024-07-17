@@ -35,7 +35,8 @@ Then do (in your programs folder, do not go anywhere else!):
 cmake -B build/hoomd -S hoomd-blue -DCMAKE_INSTALL_PREFIX=/projects/statt/statt/installation_test/programs/hoomd-4.8.0 -DENABLE_GPU=ON 
 ```
 no need to generate any of these folders, cmake will create them for you. It should tell you: 
-> ```
+
+```
 > -- The C compiler identification is GNU 11.2.0
 > -- The CXX compiler identification is GNU 11.2.0
 > -- Detecting C compiler ABI info
@@ -76,7 +77,8 @@ no need to generate any of these folders, cmake will create them for you. It sho
 > -- Generating done (1.8s)
 > -- Build files have been written to: /projects/statt/statt/installation_test/programs/build/hoomd
 ```
-As you can see this is on the cluster (with modules `  1) anaconda/2023-Mar/3   2) gcc/11.2.0            3) cuda/11.8             4) cmake/3.26.3` and conda environment `/projects/statt/software/conda/hoomd`. 
+
+As you can see this is on the cluster (with modules "1) anaconda/2023-Mar/3   2) gcc/11.2.0            3) cuda/11.8             4) cmake/3.26.3" and conda environment `/projects/statt/software/conda/hoomd`. 
 Your programs folder now should have a "hoomd" folder and a "build" folder. 
 Now execute (still IN your programs folder): 
 ```bash
@@ -105,7 +107,8 @@ Then do (in the programs folder):
 cmake -B build/azplugins -S azplugins -DHOOMD_DIR=/projects/statt/statt/installation_test/programs/hoomd-4.8.0/lib64/cmake/hoomd/
 ```
 Note how the flag `HOOMD_DIR` is slightly different to compiling hoomd, a "lib64/cmake/hoomd/" was added. It might also be called "lib/cmake/hoomd/" instead. It should then say
-> ```
+
+```
 > -- The C compiler identification is GNU 11.2.0
 > -- The CXX compiler identification is GNU 11.2.0
 > -- Detecting C compiler ABI info
@@ -137,9 +140,9 @@ Note how the flag `HOOMD_DIR` is slightly different to compiling hoomd, a "lib64
 > -- Found compute-sanitizer: /usr/local/cuda/11.8/bin/compute-sanitizer
 > -- Found CUDALibs: /usr/local/cuda/11.8/lib64/libcudart.so  
 > -- Found HOOMD 4.8.0: /projects/statt/statt/installation_test/programs/hoomd-4.8.0/hoomd
--- Configuring done (13.9s)
--- Generating done (0.5s)
--- Build files have been written to: /projects/statt/statt/installation_test/programs/build/azplugins
+> -- Configuring done (13.9s)
+> -- Generating done (0.5s)
+> -- Build files have been written to: /projects/statt/statt/installation_test/programs/build/azplugins
 ```
 Note that it finds the CORRECT hoomd. 
 Then execute: 
