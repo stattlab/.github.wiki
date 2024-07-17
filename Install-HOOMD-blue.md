@@ -36,52 +36,52 @@ cmake -B build/hoomd -S hoomd-blue -DCMAKE_INSTALL_PREFIX="./hoomd-4.8.0" -DENAB
 no need to generate any of these folders, cmake will create them for you. It should tell you: 
 > ```
 > -- The C compiler identification is GNU 11.2.0
--- The CXX compiler identification is GNU 11.2.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/local/gcc/11.2.0/bin/gcc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /usr/local/gcc/11.2.0/bin/c++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
--- Configuring HOOMD v4.8.0-9-g1d850c8
--- Setting build type to 'Release' as none was specified.
--- The CUDA compiler identification is NVIDIA 11.8.89
--- Detecting CUDA compiler ABI info
--- Detecting CUDA compiler ABI info - done
--- Check for working CUDA compiler: /usr/local/cuda/11.8/bin/nvcc - skipped
--- Detecting CUDA compile features
--- Detecting CUDA compile features - done
--- Found cudart: /usr/local/cuda/11.8/lib64/libcudart.so
--- Found cufft: /usr/local/cuda/11.8/lib64/libcufft.so
--- Found cusolver: /usr/local/cuda/11.8/lib64/libcusolver.so
--- Found cusparse: /usr/local/cuda/11.8/lib64/libcusparse.so
--- Found compute-sanitizer: /usr/local/cuda/11.8/bin/compute-sanitizer
--- Found CUDALibs: /usr/local/cuda/11.8/lib64/libcudart.so  
--- Found Python: /projects/statt/software/conda/hoomd/bin/python3 (found version "3.10.0") found components: Interpreter Development Development.Module Development.Embed 
--- Performing Test HAS_FLTO
--- Performing Test HAS_FLTO - Success
--- Found pybind11: /projects/statt/software/conda/hoomd/include (found version "2.12.0")
--- Found pybind11: /projects/statt/software/conda/hoomd/share/cmake/pybind11 /projects/statt/software/conda/hoomd/include (version 2.12.0)
--- Installing hoomd python module to: /projects/statt/statt/installation_test/programs/hoomd-4.8.0/hoomd
--- Found eigen: /projects/statt/software/conda/hoomd/share/eigen3/cmake /projects/statt/software/conda/hoomd/include/eigen3 (version 3.3.7)
--- Found plugin: example_plugins/pair_plugin
--- Found plugin: example_plugins/updater_plugin
--- Found plugin: example_plugins/shape_plugin
--- Configuring done (11.6s)
--- Generating done (1.8s)
--- Build files have been written to: /projects/statt/statt/installation_test/programs/build/hoomd
+> -- The CXX compiler identification is GNU 11.2.0
+> -- Detecting C compiler ABI info
+> -- Detecting C compiler ABI info - done
+> -- Check for working C compiler: /usr/local/gcc/11.2.0/bin/gcc - skipped
+> -- Detecting C compile features
+> -- Detecting C compile features - done
+> -- Detecting CXX compiler ABI info
+> -- Detecting CXX compiler ABI info - done
+> -- Check for working CXX compiler: /usr/local/gcc/11.2.0/bin/c++ - skipped
+> -- Detecting CXX compile features
+> -- Detecting CXX compile features - done
+> -- Configuring HOOMD v4.8.0-9-g1d850c8
+> -- Setting build type to 'Release' as none was specified.
+> -- The CUDA compiler identification is NVIDIA 11.8.89
+> -- Detecting CUDA compiler ABI info
+> -- Detecting CUDA compiler ABI info - done
+> -- Check for working CUDA compiler: /usr/local/cuda/11.8/bin/nvcc - skipped
+> -- Detecting CUDA compile features
+> -- Detecting CUDA compile features - done
+> -- Found cudart: /usr/local/cuda/11.8/lib64/libcudart.so
+> -- Found cufft: /usr/local/cuda/11.8/lib64/libcufft.so
+> -- Found cusolver: /usr/local/cuda/11.8/lib64/libcusolver.so
+> -- Found cusparse: /usr/local/cuda/11.8/lib64/libcusparse.so
+> -- Found compute-sanitizer: /usr/local/cuda/11.8/bin/compute-sanitizer
+> -- Found CUDALibs: /usr/local/cuda/11.8/lib64/libcudart.so  
+> -- Found Python: /projects/statt/software/conda/hoomd/bin/python3 (found version "3.10.0") found components: Interpreter Development Development.Module Development.Embed 
+> -- Performing Test HAS_FLTO
+> -- Performing Test HAS_FLTO - Success
+> -- Found pybind11: /projects/statt/software/conda/hoomd/include (found version "2.12.0")
+> -- Found pybind11: /projects/statt/software/conda/hoomd/share/cmake/pybind11 /projects/statt/software/conda/hoomd/include (version 2.12.0)
+> -- Installing hoomd python module to: /projects/statt/statt/installation_test/programs/hoomd-4.8.0/hoomd
+> -- Found eigen: /projects/statt/software/conda/hoomd/share/eigen3/cmake /projects/statt/software/conda/hoomd/include/eigen3 (version 3.3.7)
+> -- Found plugin: example_plugins/pair_plugin
+> -- Found plugin: example_plugins/updater_plugin
+> -- Found plugin: example_plugins/shape_plugin
+>-- Configuring done (11.6s)
+> -- Generating done (1.8s)
+> -- Build files have been written to: /projects/statt/statt/installation_test/programs/build/hoomd
 ```
-
-No execute: 
+your programs folder now should have a "hoomd" folder and a "build" folder. 
+Now execute (still IN your programs folder): 
 ```bash
 cmake --build build/hoomd -j4 
 ``` 
-Make sure you see some GPU files being compiled if you build with GPU etc. 
-and 
+Make sure you see some GPU files (e.g. files with *GPU.cu.o endings) being compiled if you build with GPU etc. 
+and then execute (still IN your programs folder): 
 ```
 cmake --install build/hoomd 
 ```
