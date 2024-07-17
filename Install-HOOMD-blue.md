@@ -32,7 +32,7 @@ git clone --recursive https://github.com/glotzerlab/hoomd-blue
 This should get you version 4.8.0.
 Then do (in your programs folder, do not go anywhere else!):
 ```bash 
-cmake -B build/hoomd -S hoomd-blue -DCMAKE_INSTALL_PREFIX="./hoomd-4.8.0" -DENABLE_GPU=ON 
+cmake -B build/hoomd -S hoomd-blue -DCMAKE_INSTALL_PREFIX=/projects/statt/statt/installation_test/programs/hoomd-4.8.0 -DENABLE_GPU=ON 
 ```
 no need to generate any of these folders, cmake will create them for you. It should tell you: 
 > ```
