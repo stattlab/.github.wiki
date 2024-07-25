@@ -21,7 +21,7 @@
     - [Boundary Conditions in Simulations](Boundary-Conditions-in-Simulations)
     - [Mean Squared Displacement](Mean-Squared-Displacement)
     - [Radial Distribution Functions](Radial-Distribution-Functions)
-    - [Order Parameters](Order-Parameters
+    - [Order Parameters](Order-Parameters)
 
 
 - ## Simulations 
