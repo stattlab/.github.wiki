@@ -14,10 +14,10 @@ SLLOD equations of motion are very accurate in recreating the shear flow field a
 SLLOD Equations of Motion
 
 The SLLOD equations combine the standard Newtonian equations of motion with additional terms to account for the imposed shear. They are defined as follows:
-
+```
  \dot{\mathbf{r}}_i = \frac{\mathbf{p}_i}{m_i} + \mathbf{\kappa} \cdot \mathbf{r}_i 
  \dot{\mathbf{p}}_i = \mathbf{F}_i - \mathbf{\kappa} \cdot \mathbf{p}_i 
-
+```
 where:
 
 	•	\mathbf{r}_i is the position of particle i,
@@ -35,7 +35,6 @@ In simple shear flow, the velocity gradient tensor \mathbf{\kappa} is often repr
 0 & 0 & 0
 \end{pmatrix} 
 where \dot{\gamma} is the shear rate.
-
 
 Conclusion
 
