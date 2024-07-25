@@ -106,6 +106,9 @@ Then do (in the programs folder):
 ```
 cmake -B build/azplugins -S azplugins -DHOOMD_DIR=/projects/statt/statt/installation_test/programs/hoomd-4.8.0/lib64/cmake/hoomd/
 ```
+
+If the installation is unsuccesful, check and make sure the same versions of C compilers, python, pybind and CUDA are identical for the 2 installations. Sometimes older versions might cause problems (i.e. using a different python module for the 2 installations).
+
 Note how the flag `HOOMD_DIR` is slightly different to compiling hoomd, a "lib64/cmake/hoomd/" was added. It might also be called "lib/cmake/hoomd/" instead. It should then say
 
 ```
