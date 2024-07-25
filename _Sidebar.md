@@ -22,6 +22,7 @@
     - [Mean Squared Displacement](Mean-Squared-Displacement)
     - [Radial Distribution Functions](Radial-Distribution-Functions)
     - [Order Parameters](Order-Parameters)
+    - [SLLOD equations of motion] (SLLOD-equations-of-motion)
 
 
 - ## Simulations 
