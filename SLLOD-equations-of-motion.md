@@ -33,9 +33,6 @@ In simple shear flow, the velocity gradient tensor is often represented as:
 
 
 
-Conclusion
 
 The SLLOD equations of motion are a powerful tool in the study of nonequilibrium systems under shear. By accurately modeling the effects of shear flow, they enable researchers to gain deeper insights into the behavior of materials and fluids in practical applications.
 Another way to impose shear flow in simulation is by using the Lee-Edwards boundary conditions.
-
-Feel free to adjust this content as needed to fit your specific audience and the overall style of your GitHub wiki.
