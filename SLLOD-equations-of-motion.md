@@ -15,25 +15,29 @@ SLLOD Equations of Motion
 
 The SLLOD equations combine the standard Newtonian equations of motion with additional terms to account for the imposed shear. They are defined as follows:
 
+\[ \dot{\mathbf{r}}_i = \frac{\mathbf{p}_i}{m_i} + \mathbf{\kappa} \cdot \mathbf{r}_i \]
 
+\[ \dot{\mathbf{p}}_i = \mathbf{F}_i - \mathbf{\kappa} \cdot \mathbf{p}_i \]
 
 where:
 
-	•	\mathbf{r}_i is the position of particle i,
-	•	\mathbf{p}_i is the momentum of particle i,
-	•	m_i is the mass of particle i,
-	•	\mathbf{F}_i is the force acting on particle i,
-	•	\mathbf{\kappa} is the velocity gradient tensor, representing the imposed shear.
+- \( \mathbf{r}_i \) is the position of particle \(i\),
+- \( \mathbf{p}_i \) is the momentum of particle \(i\),
+- \( m_i \) is the mass of particle \(i\),
+- \( \mathbf{F}_i \) is the force acting on particle \(i\),
+- \( \mathbf{\kappa} \) is the velocity gradient tensor, representing the imposed shear.
 
-Velocity Gradient Tensor
+### Velocity Gradient Tensor
 
-In simple shear flow, the velocity gradient tensor \mathbf{\kappa} is often represented as:
- \mathbf{\kappa} = \begin{pmatrix}
+In simple shear flow, the velocity gradient tensor \( \mathbf{\kappa} \) is often represented as:
+
+\[ \mathbf{\kappa} = \begin{pmatrix}
 0 & \dot{\gamma} & 0 \\
 0 & 0 & 0 \\
 0 & 0 & 0
-\end{pmatrix} 
-where \dot{\gamma} is the shear rate.
+\end{pmatrix} \]
+
+where \( \dot{\gamma} \) is the shear rate.
 
 Conclusion
 
