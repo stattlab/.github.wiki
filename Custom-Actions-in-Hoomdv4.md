@@ -4,8 +4,8 @@ The hoomd documentation already provides a fantastic and succinct explanation of
 
 This page is intended to document any notes, pitfalls, or details **not** in the original tutorial, and summarize a little bit.
 
-For an example/basic script, almost identical to that from the tutorial follow this link: 
-For an example/basic script of custom action modifying bond topology, follow this link:
+For example/basic scripts, follow this link: [https://github.com/stattlab/hoomd_simulation_scripts](https://github.com/stattlab/hoomd_simulation_scripts)
+One nearly copies the tutorial in Hoomd's documentation, while the other shows an example of modifying the simulation state during runtime.
 
 # Steps to add a custom Action:
 ## 1) Define the Custom Actions
