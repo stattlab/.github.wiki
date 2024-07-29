@@ -9,7 +9,7 @@
  - [Timing Python Code](Timing-Python-Code)
  - [Vim](Vim)
  - [Add New Features to AZPlugins](Add-New-Features-to-AZPlugins)
- - [Custom Actions in Hoomdv4](Custom-Actions-in-Hoomd4)
+ - [Custom Actions in Hoomdv4](Custom-Actions-in-Hoomdv4)
 
 </details>
 
