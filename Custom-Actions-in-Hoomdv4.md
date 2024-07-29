@@ -1,4 +1,4 @@
-In Hoomd 4.0, **custom actions** were introduced as a means of providing much more versatility, in a standardized, and intentional manner via Python. These code snippets go in your normal python scripts executed to run simulations.
+In Hoomd 4.0, **custom actions** were introduced as a means of providing much more versatility, in a standardized, and intentional manner via Python. These code snippets go in your normal python scripts executed to run simulations. There are also custom filters and custom box variants!
 
 The hoomd documentation already provides a fantastic and succinct explanation of what custom actions are and how to implement them here: [https://hoomd-blue.readthedocs.io/en/latest/tutorial/04-Custom-Actions-In-Python/00-index.html](https://hoomd-blue.readthedocs.io/en/latest/tutorial/04-Custom-Actions-In-Python/00-index.html)
 
