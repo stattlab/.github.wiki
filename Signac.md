@@ -24,8 +24,10 @@ https://github.com/glotzerlab/signac
 You will need hoomd and numpy to be already installed.
 
 ```python
-conda install signac signac-flow
+conda install signac signac-flow -c conda-forge
 ```
+
+The versions on Antonia's campus cluster are signacv2.2.0 and signac-flowv0.28.0
 
 # Simple tutorial  
 
