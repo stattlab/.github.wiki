@@ -4,6 +4,8 @@ The hoomd documentation already provides a fantastic and succinct explanation of
 
 This page is intended to document any notes, pitfalls, or details **not** in the original tutorial, and summarize a little bit.
 
+For an example/basic script, follow this link: 
+
 # Steps to add a custom Action:
 ## 1) Define the Custom Actions
 There are 3 categories of custom actions:
