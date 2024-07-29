@@ -34,11 +34,17 @@ Depending on which of the 3 categories of action you are defining the operator f
 
 The custom operator interfaces the custom action to the simulation, deciding the parameters with which the action is run and the frequency
 
-For a writer action:
 ```python
+# For a custom writer action
 custom_op = hoomd.write.CustomWriter(action=custom_action_object, trigger=...<whatever trigger you'd like>...)
 ```
 
 ## 3) Add the custom operator
 Much like how hoomd 4 has operators added to the simulation, the custom operator for the custom action must be added. 
+
+
+```python
+# For a custom writer action
+simulation.operations.writers.append(custom_op)
+```
 
