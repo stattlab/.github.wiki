@@ -2,43 +2,46 @@ azplugins is a component (plugin) for
 [HOOMD-blue](https://hoomd-blue.readthedocs.io/en/stable/ ),
 which expands its functionality for tackling a variety of problems in
 soft matter physics. It is hosted on
-[GitHub](https://github.com/mphowardlab/azplugins ).
+[GitHub](https://github.com/mphowardlab/azplugins).
 
-##### How to compile and install azplugins  
+# How to compile and install azplugins  
 
 First, you will need a working installation of HOOMD-blue, see [how to
-install hoomd](install_hoomd_blue ). Then, follow essentially
-the same steps as for installing HOOMD-blue, as outlined [
-here](https://github.com/mphowardlab/azplugins#compiling-azplugins ).
+install hoomd](install_hoomd_blue). Then, follow essentially
+the same steps as for installing HOOMD-blue, as outlined [here](https://github.com/mphowardlab/azplugins#compiling-azplugins).
 
-##### Install azplugins on a Mac  
+## Install azplugins on a Mac  
 
 =
 
 First, clone the code into your programs folder (i.e., execute this in a
 terminal in your home/programs folder):
 
-`git clone [https://github.com/mphowardlab/azplugins.git](https://github.com/mphowardlab/azplugins.git)
+``git clone [https://github.com/mphowardlab/azplugins.git](https://github.com/mphowardlab/azplugins.git)``
 
 This should create a folder named \"azplugins\". Go into that folder and
-create a \"build\" folder: `cd azplugins mkdir build cd build` Now, we
-need to compile and install azplugins. Execute: `cmake ..`
+create a \"build\" folder: 
+```bash
+cd azplugins
+mkdir build
+cd build
+```
+Now, we need to compile and install azplugins. Execute: `cmake ..`
 
-Two options might be needed at this point. *-DHOOMD_ROOT=path to your
-hoomd installation* and *-DCMAKE_INSTALL_PREFIX=where you want azplugins
-to be installed* (usually a folder in your home/programs folder). If
+Two options might be needed at this point. `-DHOOMD_ROOT=path to your
+hoomd installation` and `-DCMAKE_INSTALL_PREFIX=where you want azplugins
+to be installed` (usually a folder in your home/programs folder). If
 this executes without any errors, you can compile and install:
-`make install`
+``make install``
 
 If you encounter an error indicating issues with generating cuda files
 (assuming you need GPU compatibility) it is likely a version
 incompatibility, with gcc or cuda. For azplugins 0.12.0 and earlier, try
 gcc7 and CUDA10 by passing the following options to the earlier cmake
-command: *-DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7
--DCUDA_VERSION=10.0*
+command: `-DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7 -DCUDA_VERSION=10.0`
 
-depending on your installation type, you should now be able to use
-azplugins (with *import azplugins* or *from hoomd import azplugins*).
+Depending on your installation type, you should now be able to use
+azplugins (with `import azplugins` or `from hoomd import azplugins`).
 See also here:
 <https://azplugins.readthedocs.io/en/latest/installation.html>
 
@@ -107,6 +110,8 @@ to install azplugins to your designated folder/path.
 If no errors occur, do: `make install -j4`
 
 # Making Pull Requests
+3 steps below. Ask Brandon for clarification
+
 ### 1) Run all pytests
 
 Run the following command in the hoomd installation directory with azplugins built internally
