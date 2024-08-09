@@ -114,7 +114,7 @@ If no errors occur, do: `make install -j4`
 
 ### 1) Run all pytests
 
-Run the following command in the hoomd installation directory with azplugins built internally
+Run the following command in the hoomd installation directory with azplugins built internally. You'll know it's the correct directory if it has only the `lib` and `hoomd` directories inside, and the `/hoomd/aplugins` exists
 
 ```bash
 python -m pytest --pyargs hoomd.azplugins -vv
