@@ -86,3 +86,5 @@ by calling `open _build/html/index.html`
 Installation instructions here: https://pre-commit.com/
 The configuration file should already exist, so the creation step can be skipped
 *Note: installation must be done with pip **NOT CONDA**
+
+Pre-commit will then either tell you what parts of your code need to be changed to be aligned with the standard azplugins uses, or automatically make simple changes according to that standard (removing trailing whitespace for example)
