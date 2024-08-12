@@ -109,30 +109,5 @@ to install azplugins to your designated folder/path.
 
 If no errors occur, do: `make install -j4`
 
-# Making Pull Requests
-3 steps below. Ask Brandon for clarification
-
-### 1) Run all pytests
-
-Run the following command in the hoomd installation directory with azplugins built internally. You'll know it's the correct directory if it has only the `lib` and `hoomd` directories inside, and the `/hoomd/aplugins` exists
-
-```bash
-python -m pytest --pyargs hoomd.azplugins -vv
-```
-
-### 2) Build the docs locally to make sure it looks good
-```bash
-#install prerequisites (there may be more)
-pip install sphinx-copybutton
-pip install furo
-```
-While in the azplugins/docs/ folder, call `make html`
-if you have errors regarding module not found, you'll have to add the path to the hoomd installation with the azplugins you built to the PYTHONPATH using export.
-
-This will generate a lot of files, but the one we are interested in is `_build/html/index.html`.
-by calling `open _build/html/index.html`
-
-### 3) Run pre-commit on all files
-Installation instructions here: https://pre-commit.com/
-The configuration file should already exist, so the creation step can be skipped
-*Note: installation must be done with pip **NOT CONDA**
+# Adding to/Editing Azplugins
+See [this page](https://github.com/stattlab/.github/wiki/AZPlugins)
