@@ -110,4 +110,4 @@ to install azplugins to your designated folder/path.
 If no errors occur, do: `make install -j4`
 
 # Adding to/Editing Azplugins
-See [this page](https://github.com/stattlab/.github/wiki/AZPlugins)
+See [this page](https://github.com/stattlab/.github/wiki/Adding-or-Editing-New-Features-to-AZPlugins)
