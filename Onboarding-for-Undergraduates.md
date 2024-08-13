@@ -86,5 +86,5 @@ For viewing any papers, follow these instructions which allow you to pass the pa
      Allen and Tildesley: Computer Simulation of Liquids
      Rubenstein and Colby: Polymer Physics.
 
-###Papers
+### Papers
 When reading papers, it can be intimidating at first. Antonia has recommended the following workflow order. Read the abstract. scan at all the figures. If relevant, read the introduction. Read the results/discussion. Read the methods if relevant. Do not strive for 100% understanding, I typically aim for 80%.
