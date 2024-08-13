@@ -4,8 +4,9 @@
  - [Git](Git)
  - [Python](Python)
  - [Signac](Signac)
- - [SSH - Accessing the Cluster](SHH - Accessing the Cluster)
- - [Testing Code](Testing-Code)
+ - [SSH](SSH)
+ - [SSH ‐ Accessing Clusters](SSH ‐ Accessing Clusters)
+ - [Testing Code](Testing-Code)] 
  - [Timing Python Code](Timing-Python-Code)
  - [Vim](Vim)
  - [Add New Features to AZPlugins](Add-New-Features-to-AZPlugins)
