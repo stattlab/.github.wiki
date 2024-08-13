@@ -21,7 +21,7 @@
 - Clustering - fractal dimension of clusters - Rusen
 - Order parameters (?) -Tzortzis
 - ~~Conda on CampusCluster -Brandon~~
-- Writing proposal/Fellowship NSF - James
+- ~~Writing proposal/Fellowship NSF - James~~
 - neural nets for learning pair interactions (?) - how to use the code - Rusen
 - Linking templates and other useful documents -Antonia, Brandon
 - Hoomd installation page needs reworking, need 2 and 4 -Brandon
