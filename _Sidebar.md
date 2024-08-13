@@ -4,7 +4,7 @@
  - [Git](Git)
  - [Python](Python)
  - [Signac](Signac)
- - [SSH](SHH)
+ - [SSH - Accessing the Cluster](SHH - Accessing the Cluster)
  - [Testing Code](Testing-Code)
  - [Timing Python Code](Timing-Python-Code)
  - [Vim](Vim)
