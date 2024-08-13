@@ -5,7 +5,7 @@
  - [Python](Python)
  - [Signac](Signac)
  - [SSH](SSH)
- - [SSH ‐ Accessing Clusters](SSH ‐ Accessing Clusters)
+ - [Accessing Clusters with SSH](Accessing Clusters with SSH)
  - [Testing Code](Testing-Code)] 
  - [Timing Python Code](Timing-Python-Code)
  - [Vim](Vim)
