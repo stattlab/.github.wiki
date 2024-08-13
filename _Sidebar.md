@@ -75,6 +75,7 @@
 
 - ## Writing 
     - [Write-a-Paper](Write-a-Paper)
+    - [Write-a-Fellowship-Proposal](Write-a-Fellowship-Proposal)
     - [Make-a-Poster](Make-a-Poster)
     - [Reviewing-Papers](Reviewing-Papers)
     - [Scientific-Writing](Scientific-Writing)
