@@ -13,7 +13,7 @@
 - ~~SHH Keys - Brandon~~
 - Brandon's philosophy on organizing things
 - How to use VScode with the cluster - Brandon
-- vpn connections, remote working (terminal)
+- ~~vpn connections, remote working (terminal) ~~
 - Update page on Choosing timesteps in MD simulations - Antonia, Ashley
 - ~~Mean Squared displacement -Tzortzis~~
 - github passphrases/ssh/duo? - James (and github general knowledge)
