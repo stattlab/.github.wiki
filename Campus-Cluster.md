@@ -1,5 +1,7 @@
 # To do:
+'''bash
 seff <jobID>
+``'
 
 
 # General 
