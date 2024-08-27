@@ -86,15 +86,15 @@ rsync -avr ./* <username>@cc-login.campuscluster.illinois.edu:/scratch/users/<us
 
 Notable options:
 
-- -r: recursive (calls rsync recursively on sub-directories and files. Required if you are syncing directory) 
-- -a: archive (syncs the files' last modified time in the destination to that of the source file) 
-- -v: verbose (prints out information about the sync as it is running) 
-- -h: human-readable (makes the size information a human-readable format) 
-- -i: information: Provides more detailed information about what it is changing 
-- -n: dry-run: does NOT do the transfer, but gives you information about what it would have done 
-- -u: update: excludes files that exist at both source and destination, but are newer at the destination.`
+* -r: recursive (calls rsync recursively on sub-directories and files. Required if you are syncing directory)
+* -a: archive (syncs the files' last modified time in the destination to that of the source file) 
+* -v: verbose (prints out information about the sync as it is running) 
+* -h: human-readable (makes the size information a human-readable format) 
+* -i: information: Provides more detailed information about what it is changing 
+* -n: dry-run: does NOT do the transfer, but gives you information about what it would have done 
+* -u: update: excludes files that exist at both source and destination, but are newer at the destination.`
 
-For -i option, refer to http://www.staroceans.org/e-book/understanding-the-output-of-rsync-itemize-changes.html to understand the output.
+For -i option, refer to [this website](http://www.staroceans.org/e-book/understanding-the-output-of-rsync-itemize-changes.html) to understand the output.
 
 ### scp
 
@@ -108,8 +108,8 @@ scp <username>@cc-xfer.campuscluster.illinois.edu:/home/<username>/scratch/<file
 ```
 
 Notable options:
-- -r: recursive (calls scp recursively on sub-directories and files. Required if you are syncing directory) 
-- ... and probably more`
+* -r: recursive (calls scp recursively on sub-directories and files. Required if you are syncing directory) 
+* ... and probably more`
 
 **When transferring a lot of files use the cc-xfer.campuscluster.illinois.edu nodes instead!**
 
