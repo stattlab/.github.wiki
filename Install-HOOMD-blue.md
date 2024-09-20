@@ -1,3 +1,5 @@
+# Installing from Binaries 
+
 If you only want to run it and not modify it in any way:
 ```bash
 conda install -c conda-forge hoomd # latest cpu/gpu version - should autodetect 
@@ -18,11 +20,10 @@ All installations follow the same basic steps:
 - compile source code ([cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html )` 
 - install source code (using cmake, into a directory in the users home, commonly `*`~/programs`*` or similar)`
 
-# Installing from Binaries 
 
-### Updated installation hoomd-4.8.0 with azplugins-v1 
 
-===================================================================== 
+# Updated installation hoomd-4.8.0 with azplugins-v1 from source
+
 * make sure you have cmake 3.15 or higher, pybind11 (2.12.0), eigen, git, python 3, numpy
 * Delete all prior attempts, including conda hoomd-4 installations or other things, all hoomd4 source code and installed things in your programs folder, all azplugins etc. Having leftovers can cause all kinds of illogical/odd errors, so make sure to check carefully, especially in your conda folders and environment, etc. maybe also in your entire system (i.e global install folders), check that there are no odd paths in your PYTHONPATH variable etc. 
 * in your (clean) programs folder: 
@@ -174,4 +175,3 @@ print(hoomd.version.build_dir)
 print(hoomd.version.source_dir)                                   
 ```
 
-=====================================================================
