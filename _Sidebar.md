@@ -24,6 +24,7 @@
     - [Radial Distribution Functions](Radial-Distribution-Functions)
     - [Order Parameters](Order-Parameters)
     - [SLLOD equations of motion](SLLOD-equations-of-motion)
+    - [Preventing Explosions](Preventing-explosions)
 
 
 - ## Simulations 
