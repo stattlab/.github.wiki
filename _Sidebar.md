@@ -86,7 +86,8 @@
 
 - ## Reading 
     - [Interesting-Papers-and-Books](Interesting-Papers-and-Books)
-    - [Literature Management and Searching](Literature-Management-and-Searching) 
+    - [Literature Management and Searching](Literature-Management-and-Searching)
+    - [Managing Literature and Research]()
 
 </details>
 
