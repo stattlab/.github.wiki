@@ -15,6 +15,8 @@ https://dvanoni.notion.site/5ba9956716ac4218be77d2b4655911f5
 - Advanced example:
 https://dvanoni.notion.site/79b17005bc374209b0f373b1a3cde0ae?v=cbaca2dbd8044d468414609838c91da7
 
+Notion - Add your integration to the Workspace Page's connections
+
 Zotero - Installation
 https://www.zotero.org/support/installation
 
@@ -22,6 +24,7 @@ Plugin Notero - Installation
 https://github.com/dvanoni/notero#readme
 
 Zotero - Add Plugin Notero
+
 Zotero - Configure Plugin Notero
 
 
