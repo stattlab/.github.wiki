@@ -87,7 +87,7 @@
 - ## Reading 
     - [Interesting-Papers-and-Books](Interesting-Papers-and-Books)
     - [Literature Management and Searching](Literature-Management-and-Searching)
-    - [Managing Literature and Research](Managing Literature ‐ Notero)
+    - [Managing Literature and Research](Managing-Literature-‐-Notero)
 
 </details>
 
