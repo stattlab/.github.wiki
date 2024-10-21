@@ -1,3 +1,6 @@
+Nature article on why to use Notion:
+https://www.nature.com/articles/d41586-023-03323-9
+
 Alternative instructions to follow
 https://sciquest.netlify.app/posts/notion_literature/
 
