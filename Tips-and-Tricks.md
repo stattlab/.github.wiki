@@ -7,7 +7,7 @@ Consider connecting your VScode app to the cluster!
 Follow the instructions here (except the SSH Host Setup steps):
 https://code.visualstudio.com/docs/remote/ssh
 
-Using configuration keys can also eliminate the need to enter your ssh password every time you connect via this method (more on that on [this page](https://code.visualstudio.com/docs/remote/ssh))
+Using configuration keys can also eliminate the need to enter your ssh password every time you connect via this method (more on that on [this page](https://github.com/stattlab/.github/wiki/Accessing-Clusters-with-SSH))
 
 ### Resolver error: failed to install the vs code server
 
