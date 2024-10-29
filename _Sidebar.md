@@ -92,15 +92,16 @@
 <details>
 <summary><b>Misc</b></summary>
  
-- [Plotting](Plotting)
-- [Backups](Backups)
-- [Handbooks-and-List-of-Classes](Handbooks-and-List-of-Classes)
-- [Mac-OS-Notes](Mac-OS-Notes)
-- [Texteditors](Texteditors)
-- [NBinteract](NBinteract)
-- [Recovering Overwritten Files](Recovering-Overwritten-Files)
-- [Mental Health Resources](Mental-Health-Resources)
-- [TODO and Wishlist](TODO-and-Wishlist)
+- ## Misc Topics 
+    - [Plotting](Plotting)
+    - [Backups](Backups)
+    - [Handbooks-and-List-of-Classes](Handbooks-and-List-of-Classes)
+    - [Mac-OS-Notes](Mac-OS-Notes)
+    - [Texteditors](Texteditors)
+    - [NBinteract](NBinteract)
+    - [Recovering Overwritten Files](Recovering-Overwritten-Files)
+    - [Mental Health Resources](Mental-Health-Resources)
+    - [TODO and Wishlist](TODO-and-Wishlist)
 
 - ## Random Admin Tasks
     - [Add-a-New-User](Add-a-New-User)
