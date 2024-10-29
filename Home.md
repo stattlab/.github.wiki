@@ -1,7 +1,7 @@
 
 # Welcome to the Statt Lab Manual!
 
-Getting started - read the [shared expectations]() and [general guidelines](General-Guidlines)
+Getting started - read the  [SharedExpectations](https://github.com/stattlab/.github/blob/main/StattLabExpectations.pdf) and [general guidelines](General-Guidlines)
 first. Also see [Onboarding](Onboarding) or [Onboarding](Onboarding-for-Undergraduates).
 
 ------------------------------------------------------------------------
