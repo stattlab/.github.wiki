@@ -1,12 +1,8 @@
 
-# TODO
-
-[TODO list](TODO-And-Wishlist)
-
 # Welcome to the Statt Lab Manual!
 
-Getting started - read the [shared expectations](TODO-add-Link) and [general guidelines](General-Guidlines)
-first.
+Getting started - read the [shared expectations]() and [general guidelines](General-Guidlines)
+first. Also see [Onboarding](Onboarding) or [Onboarding](Onboarding-for-Undergraduates).
 
 ------------------------------------------------------------------------
 
@@ -58,3 +54,6 @@ Group repositories:
 - MC code for colloidal mixtures: [https://github.com/astatt/mc_sim/](https://github.com/astatt/mc_sim/)
 - AZPlugins for HOOMD-blue: [https://github.com/mphowardlab/azplugins/](https://github.com/mphowardlab/azplugins/)
 
+# TODO
+
+[TODO list](TODO-And-Wishlist)
