@@ -1,8 +1,8 @@
 If you have any questions, do not hesitate to ask anyone at any time:
 
-## Group expectations:
+## Group expectations: [SharedExpectations](https://github.com/stattlab/.github/blob/main/StattLabExpectations.pdf)
 Note: this is written for graduate students. Not everything applies. I want to write a version for undergraduate students.
-https://statt.web.illinois.edu/wiki/lib/exe/fetch.php?media=stattlabexpectations.pdf
+
 
 ## Other things to note:
 
