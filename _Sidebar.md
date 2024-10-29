@@ -1,4 +1,5 @@
-<details><summary><b>Coding and Coding Tools</b></summary>
+<details>
+<summary><b>Coding and Coding Tools</b></summary>
   
  - [Bash Command Line Tool](Bash-Command-Line-Tool) 
  - [Git](Git)
@@ -6,16 +7,16 @@
  - [Signac](Signac)
  - [SSH](SSH)
  - [Accessing Clusters with SSH](Accessing-Clusters-with-SSH)
- - [Testing Code](Testing-Code)] 
+ - [Testing Code](Testing-Code) 
  - [Timing Python Code](Timing-Python-Code)
  - [Vim](Vim)
  - [Add New Features to AZPlugins](Add-New-Features-to-AZPlugins)
  - [Custom Actions in Hoomdv4](Custom-Actions-in-Hoomdv4)
-
 </details>
 
 
-<details><summary><b>Concepts and Simulations</b></summary>
+<details>
+<summary><b>Concepts and Simulations</b></summary>
   
 - ## Concepts 
     - [Iterative Boltzmann Inversion Method](Iterative-Boltzmann-Inversion-Method)
@@ -35,33 +36,30 @@
     - [Martini-Force-Field](Martini-Force-Field)
     - [Perform-Simulations-with-Linear-Shear](Perform-Simulations-with-Linear-Shear)
     - [Run-MC-Simulations](Run-MC-Simulations)
-
 </details>
 
-</details>
-
-
-<details><summary><b>General Guidelines </b></summary>
+<details>
+<summary><b>General Guidelines </b></summary>
 
 - [Onboarding](Onboarding)
 - [Onboarding for Undergraduates](Onboarding-for-Undergraduates)
 - [General Guidelines](General-Guideline)
 - [Project Management](Project-Management)
 - [Time Management](Time-Management)
-
 </details>
 
-<details><summary><b>Installation Guidelines</b></summary>
+<details>
+<summary><b>Installation Guidelines</b></summary>
 
 - [CMake](CMake)
 - [Install-HOOMD-blue](Install-HOOMD-blue)
 - [Install-LAMMPS](Install-LAMMPS)
-
 </details>
 
 
 
-<details><summary><b>Clusters</b></summary>
+<details>
+<summary><b>Clusters</b></summary>
 
 - ## Campus-Cluster
     - [Fundamentals](Campus-Cluster)
@@ -72,7 +70,8 @@
     - [Fundamentals](Delta-Cluster)
 </details>
 
-<details><summary><b>Writing, Reading, Literature</b></summary>
+<details>
+<summary><b>Writing, Reading, Literature</b></summary>
 
 - [List of Journals](List-of-Journals) 
 
@@ -88,10 +87,10 @@
     - [Interesting-Papers-and-Books](Interesting-Papers-and-Books)
     - [Literature Management and Searching](Literature-Management-and-Searching)
     - [Managing Literature and Research - Notero](Managing-Literature-‐-Notero)
-
 </details>
 
-<details><summary><b>Misc</b></summary>
+<details>
+<summary><b>Misc</b></summary>
  
 - [Plotting](Plotting)
 - [Backups](Backups)
@@ -106,5 +105,4 @@
 - ## Random Admin Tasks
     - [Add-a-New-User](Add-a-New-User)
     - [Update-the-Group-Webpage](Update-the-Group-Webpage)
-
 </details>
