@@ -1,6 +1,8 @@
 New Member of the lab joins
 Great! Welcome!
 
+Read the [SharedExpectations](https://github.com/stattlab/.github/blob/main/StattLabExpectations.pdf)
+
 What to do:
 
 - Get keys for the building (Nicole Robards for MSEB, nrobards@illinois.edu)
