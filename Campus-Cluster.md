@@ -129,8 +129,8 @@ commands:
 `sinfo #shows information about all available queues squeue #shows all running/submitted jobs (of everyone) squeue -u username #shows the jobs of username,ie yourself sbatch #to submit a job for later execution`
 
 ========== Useful SLURM snippets ==========
-This shows detailed
-information about one particular job (running or not):
+
+This shows detailed information about one particular job (running or not):
 `scontrol show jobid -dd PID` Replace \'PID\' with the job number.
 
 Using the one of the following 2 commands, you can see the available
