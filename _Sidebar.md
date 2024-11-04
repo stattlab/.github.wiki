@@ -57,8 +57,6 @@
 - [Install-LAMMPS](Install-LAMMPS)
 </details>
 
-
-
 <details>
 <summary><b>Clusters</b></summary>
 
@@ -69,6 +67,16 @@
     - [Common-Cluster-Problems](Common-Cluster-Problems)
 - ## Delta-Cluster
     - [Fundamentals](Delta-Cluster)
+</details>
+
+<details>
+<summary><b>Checklists</b></summary>
+
+    - Beginning Project
+    - During Project 
+    - End of Project/Archiving 
+    - Backups 
+    - Paper Writing 
 </details>
 
 <details>
