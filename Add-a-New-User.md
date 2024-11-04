@@ -1,3 +1,8 @@
-###### New user in Ubuntu  
+###### New sudo user in Ubuntu  
 
-`sudo useradd -m tk16 sudo usermod -aG sudo tk16 sudo passwd tk16 sudo -u tk16 -s`
+```bash
+sudo useradd -m <username> 
+sudo usermod -a -G sudo <username>
+sudo passwd <username> 
+sudo -u <username> -s
+```
