@@ -1,9 +1,3 @@
-# To do:
-```bash
-seff <jobID>
-```
-
-
 # General 
 
 If there is still information missing, refer to the university starting and user guides:
@@ -134,7 +128,8 @@ commands:
 
 `sinfo #shows information about all available queues squeue #shows all running/submitted jobs (of everyone) squeue -u username #shows the jobs of username,ie yourself sbatch #to submit a job for later execution`
 
-========== Useful SLURM snippets ========== This shows detailed
+========== Useful SLURM snippets ==========
+This shows detailed
 information about one particular job (running or not):
 `scontrol show jobid -dd PID` Replace \'PID\' with the job number.
 
@@ -143,9 +138,15 @@ partitions in the campuscluster and the available GPUs to run your
 simulations, as well as time limits and nodes available.
 `sinfo -o "%20N %10c %10m %25f %10G %R" | grep gpu sinfo -s -o "%.14R %.12l %.12L %.5D"`
 
-You can cancel \*\*ALL\*\* your jobs with *scancel -u
-`<username>`{=html}* ========== Many jobs with one SLURM script
-===============
+You can cancel **ALL** your jobs with 
+`scancel -u <username>`
+
+To get information about the resource usage of a certain job:
+```bash
+seff <jobID>
+```
+
+========== Many jobs with one SLURM script ===============
 
 If you have many \"small\" or identical jobs with similar runtime, one
 can submit ONE slurm job that runs them in batches. The jobs are assumed
