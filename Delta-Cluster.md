@@ -11,7 +11,8 @@ need DUO authentication every time you log in.
 In order to run simulation on the Delta Cluster, there must be a time allocation for a project available.
 The allocations can be managed through the ACCESS account that has been created for the user, and one can check the available time to the user.
 
-** Basic Access and Usage
+
+##Basic Access and Usage
 SSH Access:
 
 Connect to Delta using SSH: ssh your_username@delta.ncsa.illinois.edu
