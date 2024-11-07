@@ -17,20 +17,23 @@ The allocations can be managed through the ACCESS account that has been created 
 
 SSH Access:
 
-Connect to Delta using SSH: ssh your_username@delta.ncsa.illinois.edu
-Two-factor authentication (2FA) is often required for login.
+* Connect to Delta using SSH: ssh your_username@delta.ncsa.illinois.edu
+* Two-factor authentication (2FA) is often required for login.
+
 SLURM Job Scheduler:
 
-Jobs are submitted using SLURM with commands like sbatch, squeue, and scancel.
-You can create batch scripts to specify resource requirements and job details.
+* Jobs are submitted using SLURM with commands like sbatch, squeue, and scancel.
+* You can create batch scripts to specify resource requirements and job details.
+
 Modules:
 
-Delta uses the module command to manage software environments.
-Load a module with module load <module_name> (e.g., module load python).
+* Delta uses the module command to manage software environments.
+* Load a module with module load <module_name> (e.g., module load python).
+
 Data Transfer:
 
-Use scp or rsync for command-line data transfers.
-For larger datasets, use Globus, which provides a robust, reliable way to transfer files.
+* Use scp or rsync for command-line data transfers ( check the ssh and data management page for more details).
+* For larger datasets, use Globus, which provides a robust, reliable way to transfer files.
 Documentation and Support
 Delta has extensive documentation available through NCSA, covering setup, job management, software, and more.
 Reach out to NCSA support if you need help with specific issues or configurations on Delta.
