@@ -37,3 +37,6 @@ Data Transfer:
 Documentation and Support
 Delta has extensive documentation available through NCSA, covering setup, job management, software, and more.
 Reach out to NCSA support if you need help with specific issues or configurations on Delta.
+
+
+**Note:** The user created for XSEDE accounts or ACCESS accounts are not the same one can use to connect to the Delta Cluster. You must contact NCSA to have your user created for Delta.
