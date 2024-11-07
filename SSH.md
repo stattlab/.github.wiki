@@ -112,10 +112,49 @@ the output of your process. Read more
 and
 [here](https://www.howtogeek.com/howto/ubuntu/keep-your-ssh-session-running-when-you-disconnect/ ).
 
-## Connect to ssh campuscluster through Visual Studio
+## Connect to SSH Campuscluster through Visual Studio
 
 Connecting Visual Studio Code (VS Code) to a remote server via SSH (using the "Remote - SSH" extension) offers some advantages, particularly if you're working with code and data on remote clusters, such as:
 
 * You can open and edit files stored on the remote server directly in VS Code, as if they were on your local machine.
 * If you’re working on a cluster or HPC system, you can submit jobs, monitor queues, and interact with the job scheduler (like SLURM) directly from VS Code
 * You can test on the interactive nodes of the campuscluster a job for submission to run locally, before submitting the work on the queue to run on GPUs. This is convenient to test simulation files that might have errors or warnings.
+
+====== How to Connect VS Code to a Remote Server using SSH =====
+
+Follow these steps to connect Visual Studio Code to a remote server using the Remote - SSH extension:
+
+Install the Remote - SSH Extension
+
+* Open VS Code.
+Go to the Extensions view (View > Extensions or press Ctrl+Shift+X).
+Search for Remote - SSH and click Install.
+
+* Open the Remote - SSH Command
+
+Open the Command Palette (F1 or Ctrl+Shift+P).
+Type Remote-SSH: Connect to Host… and select this command.
+
+* Add Your SSH Host
+
+If this is your first time connecting to the server, you’ll need to add its SSH configuration.
+In the prompt, enter your SSH address in the format user@hostname (e.g., user@remote.server.com).
+VS Code will ask where to save this configuration (e.g., ~/.ssh/config). Select this option to store it for future connections.
+
+* Connect to the Remote Host
+
+After adding the host, select it from the list to connect.
+Enter your SSH password or passphrase if prompted (use an SSH key for automatic login if preferred).
+
+* Set Up Your Workspace
+
+Once connected, VS Code will prompt you to open a folder on the remote server.
+Navigate to the desired directory on the server and open it as your workspace.
+
+* Use the Integrated Terminal
+
+Use the Terminal tab in VS Code to open an integrated terminal, which will run commands directly on the remote server.
+
+* Start Coding!
+
+You can now create, edit, run, and manage files on the remote server as if they were local. Changes are saved directly on the server.
