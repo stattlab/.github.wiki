@@ -45,17 +45,15 @@ force and energy calculations. In the following we will implement the
 Morse bond potential by using the FENE potential as a starting point.
 
 1. Make a new branch, name it feature/bond-potential-bondtype, where bondtype is a short descriptive name of your new bond potential, i.e morse.
-2. In the python file `bond.py` copy an existing bond class and rename it. Document the potential form and all parameters. Cite relevant sources. Think about invalid parameter choices, and other things to check for, ie. does a parameter need to be float? etc. Depending on how many parameters you have, use make_scalar4 or make_scalar3. The name of the C++ class should match the existing scheme and will be mirrored by the C++ code you will write next.  
-3. Find an existing BondEvaluator closest related to your new bond, e.g. `BondEvaluatorFENE.h`. Copy the file and rename it and the class to fit your new bond type. Also rename the include guards at the top and bottom of the file.
-4. If your bond potential doesn't need 'Charge' or 'Diameters' of particles, you only need to change the function `DEVICE bool evalForceAndEnergy(Scalar& force_divr, Scalar& bond_eng)`.
-Implement the correct math for `*`force_divr`*` (force divided by distance) and bond_eng (energy) 
-5. Depending on the number of parameters in your bond potential you can use Scalar3 or Scalar4 for `typedef Scalar3 param_type;` to hold all parameters. If you need more than 4 parameters, see `BondEvaluatorFENEAsh24.h` for an example of a structure to hold more.  
+2. In the python file `bond.py` copy an existing bond class and rename it. Document the potential form and all parameters. Cite relevant sources. Think about invalid parameter choices, and other things to check for, ie. does a parameter need to be float? etc. Depending on how many parameters you have, use make_scalar4 or make_scalar3. The name of the C++ class should match the existing scheme and will be mirrored by the C++ code you will write next. 
+3. Find an existing BondEvaluator closest related to your new bond, e.g. `BondEvaluatorFENE.h`. Copy the file and rename it and the class to fit your new bond type. Also rename the include guards at the top and bottom of the file.
+4. If your bond potential doesn't need 'Charge' or 'Diameters' of particles, you only need to change the function `DEVICE bool evalForceAndEnergy(Scalar& force_divr, Scalar& bond_eng)`. Implement the correct math for `*`force_divr`*` (force divided by distance) and bond_eng (energy)
+5. Depending on the number of parameters in your bond potential you can use Scalar3 or Scalar4 for `typedef Scalar3 param_type;` to hold all parameters. If you need more than 4 parameters, see `BondEvaluatorFENEAsh24.h` for an example of a structure to hold more.  
 6. Add your new BondEvaluator header file to `BondPotentials.h`
 7. Add a kernel driver to `BondPotentials.cu` by copy-pasting an existing one and renaming it.  
 8. Export your bond potential in `module.cc` by copy-pasting an existing one and renaming it. 
-9. Write a unit test for your new bond (test_bond_newname.py). Copy an existing one, for example `test-py/test_bond_fene.py`.
-You should test invalid/missing parameters and potential values at least at two sets of parameters/distances.
-Add your test case to `test-py/CMakeLists.txt`. 
+9. Write a unit test for your new bond (test_bond_newname.py). Copy an existing one, for example `test-py/test_bond_fene.py`.
+You should test invalid/missing parameters and potential values at least at two sets of parameters/distances. Add your test case to `test-py/CMakeLists.txt`.
 
 # Making Pull Requests (PRs)
 Once you feel you are done writing code and committing changes, the next step is to make a pull request. PRs are formal requests for to the managers of the main branch to pull the changes made in another branch. To pull to the Statt lab branch is straightforward since we manage it, but before pulling to the azplugins main managed by Michael Howard (mphoward), the steps below must be followed.
