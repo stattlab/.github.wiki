@@ -112,8 +112,7 @@ the output of your process. Read more
 and
 [here](https://www.howtogeek.com/howto/ubuntu/keep-your-ssh-session-running-when-you-disconnect/ ).
 
-
-===== Connect to ssh campuscluster through Visual Studio ====
+## Connect to ssh campuscluster through Visual Studio
 
 Connecting Visual Studio Code (VS Code) to a remote server via SSH (using the "Remote - SSH" extension) offers some advantages, particularly if you're working with code and data on remote clusters, such as:
 
