@@ -7,12 +7,16 @@ For connections to desktops inside of the University of Illinois
 network, VPN needs to be enabled and working. Follow the instructions
 [here](https://techservices.illinois.edu/services/virtual-private-networking-vpn/download-and-set-up-the-vpn-client ).
 
-Once that is working, a connection to the desktop can be established in
+Once that is working, a connection to the campuscluster can be established in
 the terminal via ssh:
 
 `ssh ``<username>``@``golubh1.campuscluster.illinois.edu`
 
 You can also access ssh using golubh2,3,4,5.
+
+If you want to connect to a remote computer, you can use : 
+
+`ssh ``<username>`{=html}@`<computer-name>
 
 There will be a prompt to add this computer to the \'list of known
 hosts\', hit enter or type \'yes\'. Then you need to provide your
