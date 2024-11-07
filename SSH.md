@@ -39,6 +39,8 @@ Use either
 or
 [rsync](http://manpages.ubuntu.com/manpages/trusty/man1/rsync.1.html ).
 
+Otherwise, globus is a good solution to transfer data from and to the campus cluster directory available to us, or to and from your local system.
+
 For example, if you are logged in or sitting in front of a computer with
 hostname cat and your username is nova, and you want to transfer files
 to a remote computer with hostname dog and your username on that machine
@@ -75,15 +77,11 @@ process so that the terminal can be safely closed or disconnected.
 
 ### Option 1: nohup  
 
-=
-
 `nohup long-running-command &` Output which would normally go to the
 terminal, e.g. stdout goes into a file called *nohup.log*. Read more
 about nohup [here](https://ss64.com/bash/nohup.html ).
 
 ### Option 2: bg + disown  
-
-=
 
 `./long-running-command &> output.log Ctrl+Z bg disown -h`
 
@@ -102,7 +100,6 @@ above in 30 seconds.
 
 ### Option 3: screen  
 
-=
 
 Ssh into your remote computer. Type *screen*. You can name different
 sessions by using *screen -S `<name>`{=html}*. Then start the process
