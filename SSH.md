@@ -111,3 +111,12 @@ the output of your process. Read more
 [here](http://manpages.ubuntu.com/manpages/xenial/en/man1/screen.1.html )
 and
 [here](https://www.howtogeek.com/howto/ubuntu/keep-your-ssh-session-running-when-you-disconnect/ ).
+
+
+===== Connect to ssh campuscluster through Visual Studio ====
+
+Connecting Visual Studio Code (VS Code) to a remote server via SSH (using the "Remote - SSH" extension) offers some advantages, particularly if you're working with code and data on remote clusters, such as:
+
+* You can open and edit files stored on the remote server directly in VS Code, as if they were on your local machine.
+* If you’re working on a cluster or HPC system, you can submit jobs, monitor queues, and interact with the job scheduler (like SLURM) directly from VS Code
+* You can test on the interactive nodes of the campuscluster a job for submission to run locally, before submitting the work on the queue to run on GPUs. This is convenient to test simulation files that might have errors or warnings.
