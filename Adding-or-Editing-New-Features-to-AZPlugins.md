@@ -11,7 +11,7 @@ Then, think about what existing class in the HOOMD-blue [source
 code](https://github.com/glotzerlab/hoomd-blue) resembles the
 algorithm/feature you'd like to implement the closest. Common ones are:
 
-* potentials (pair, bond, angle, dihedral,..) Check `PairPotentials.h` or `BondPotentials.h`, ... for instructions on how to implement a new potential 
+* potentials (pair, bond, angle, dihedral,..) Check `PairPotentials.h` or `BondPotentials.h`, ... for instructions on how to implement a new potential
 * integrators (langevin, brownian, sllod,..) 
 * ...
 
