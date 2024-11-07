@@ -16,7 +16,7 @@ You can also access ssh using golubh2,3,4,5.
 
 If you want to connect to a remote computer, you can use : 
 
-`ssh ``<username>`{=html}@`<computer-name>'
+`ssh ``<username>`{=html}@`<computer-name>`
 
 There will be a prompt to add this computer to the \'list of known
 hosts\', hit enter or type \'yes\'. Then you need to provide your
