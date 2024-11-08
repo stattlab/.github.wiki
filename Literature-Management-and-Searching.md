@@ -1,4 +1,9 @@
-###### Reference managers  
+# To add
+- Feedly for journal updates
+- Google scholar for author and relevant field updates?
+
+
+# Reference managers  
 
 There are many popular choices to sort and mange your references,
 including
