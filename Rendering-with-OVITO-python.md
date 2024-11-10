@@ -1,5 +1,5 @@
-# Rendering a Snapshot
+## Rendering a Snapshot
 
-# Rendering a gif
+## Rendering a gif
 
-# Rendering a composite of many snapshots
+## Rendering a composite of many snapshots
