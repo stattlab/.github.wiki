@@ -4,7 +4,7 @@ A quick cheat sheet for common commands can be found [here](https://docs.conda.i
 
 As a first time user of the campus cluster, a personal virtual environment is required to access the majority of python and conda functionality. The following code snippet creates and activates an environment, allowing one to make use of a lot of the campus cluster's functionality.
 
-However, note that environments created in this way will be in the home directory, which generally only has enough space for one environment. See the section below on creating conda environments in the project folder.
+However, note that environments created in this way will be in the home directory, which generally only has enough space for one environment. See the section below on creating conda environments in the project folder. Note: Check for new conda versions (`module avail`)
 
 ```bash
 module load anaconda/2022-May/3
