@@ -1,3 +1,11 @@
+# Use HOOMD-BLUE with pre-compiled module in shared project folder 
+
+```bash
+module load anaconda3/2024.06-Jun
+conda activate /projects/statt/software/conda/hoomd4.9.1 
+module load hoomd/4.9.1 
+``` 
+
 # Setting up a Python Environment
 
 A quick cheat sheet for common commands can be found [here](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf)
