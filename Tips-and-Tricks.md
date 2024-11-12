@@ -1,6 +1,6 @@
 # Connecting VSCode to the cluster
 
-Hate using vim on the cluster?
+Hate using vim (or vi) on the cluster?
 
 Consider connecting your VScode app to the cluster!
 
