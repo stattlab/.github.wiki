@@ -4,7 +4,7 @@
 module load anaconda3/2024.06-Jun
 conda activate /projects/statt/software/conda/hoomd4.9.1 
 module load hoomd/4.9.1 
-``` 
+```
 
 # Setting up a Python Environment
 
@@ -23,7 +23,7 @@ conda activate <environment_name_here>
 
 There is also a premade Statt lab conda environment with many of the packages hoomd requires. Activate via:
 
-`conda activate /projects/statt/software/conda/hoomd`
+`conda activate /projects/statt/software/conda/hoomd4.9.1`
 
 **To deactivate** the most recently activated conda environment, call `conda deactivate`
 
