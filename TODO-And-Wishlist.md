@@ -28,3 +28,4 @@
 - Signac !! - Ashley, Tzortzis
 - Snips?
 - Add Social life/ resources, ~~mental health~~, to "General Guidelines" SSN, DMV (international students?)
+- How files should be constructed!? (Which files NOT to touch and how cmake/ hoomd-blue/ versions folders should be nested)
