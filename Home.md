@@ -2,7 +2,9 @@
 # Welcome to the Statt Lab Manual!
 
 Getting started - read the  [SharedExpectations](https://github.com/stattlab/.github/blob/main/StattLabExpectations.pdf) and [general guidelines](General-Guidlines)
-first. Also see [Onboarding](Onboarding) and/or [Onboarding for Undergraduates](Onboarding-for-Undergraduates). Onboarding for undergraduates currently has more information actually, have a look at it. 
+first. 
+
+Also see [Onboarding](Onboarding) and/or [Onboarding for Undergraduates](Onboarding-for-Undergraduates). Onboarding for undergraduates currently has more information actually, have a look at it. 
 
 ------------------------------------------------------------------------
 
@@ -17,35 +19,35 @@ Plan
 - which [classes](Classes-to-Take) to take 
 - when to have weekly meetings 
 - which fellowships or grants to apply to and when 
-- your short-,mid-, and long-term goals towards completing your degree 
+- your short-, mid-, and long-term goals towards completing your degree 
 - major milestones for your scientific research progress 
 
 Ask
 
-- which [Books on simulation methods and papers](literature_and_writing:literature_getting_started ) to read 
-- which desk space and computer setup to use [and other related administrative items]([[:onboarding )
+- which [Books](Interesting-Papers-and-Books) on simulation methods and papers/ [Journals](List-of-Journals) to read
+- which desk space and computer setup to use [and other related administrative items](Onboarding)
 - Ask a lot ... 
 
 Learn to
 
-- take [notes](literature_and_writing:take_notes )
-- use the [Bash command line tool](coding:bash )
-- code in [Python](coding:python )
+- take [notes](Take-Notes)
+- use the [Bash command line tool](Bash-Command-Line-Tool)
+- code in [Python](Python )
 - perform simulations 
-    * [ install programs](installation:general_cmake )
-    * [run simulations ](simulation:run_mc_simulations )
-- [visualize simulation data](simulation:configuration_viewers )
-- [ analyze data ](simulation:analyzing_gsd_trajectories )
-- write documents with [LaTeX](literature_and_writing:write_paper#Formatting_with_LaTeX )
-- track code repositories using [git](coding:git )
-- plan your [time efficiently](guidelines:time_management )
+> * [ install programs](CMake)
+> * [run simulations ](Run-MC-Simulations)
+- [visualize simulation data](Configuration-GSD-Viewers)
+- [ analyze data ](Analyzing-GSD-Trajectories)
+- write documents with [LaTeX](Time-management)
+- track code repositories using [git](Git)
+- plan your [time efficiently](Time-management)
 - ...
 
 Learn about
 
-- [simulations](simulation:sidebar )
+- [simulations](simulation:sidebar)
 - soft matter, polymers, colloids 
-- [cluster usage](simulation:campus_cluster )
+- [cluster](Campus-Cluster) usage
 - ...
 
 Group repositories:
