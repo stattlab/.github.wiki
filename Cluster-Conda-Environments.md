@@ -10,9 +10,40 @@ module load hoomd/4.9.1
 
 A quick cheat sheet for common commands can be found [here](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf)
 
-As a first time user of the campus cluster, a personal virtual environment is required to access the majority of python and conda functionality. The following code snippet creates and activates an environment, allowing one to make use of a lot of the campus cluster's functionality.
+As a first time user of the campus cluster, a virtual environment is required to access the majority of python and conda functionality, while maintaining reproducibility. To approach this problem, there are three primary avenues listed in order of ease:
+1. Use one of the conda environments Antonia made
+2. Clone (and modify) one of Antonia's conda environments
+3. Create your own conda environment from scratch
 
-However, note that environments created in this way will be in the home directory, which generally only has enough space for one environment. See the section below on creating conda environments in the project folder. Note: Check for new conda versions (`module avail`)
+## 1. Antonia's Shared Conda Environments
+
+These environments come pre-loaded with all of the packages necessary to run hoomd, BUT NOT HOOMD ITSELF.
+
+The most recent version of the environment is available in the projects folder, by calling:
+```bash
+conda activate /projects/statt/software/conda/hoomd4.9.1 
+```
+
+Previously, a similar, but older environment can be activated by calling:
+```bash
+conda activate /projects/statt/software/conda/hoomd
+```
+
+## 2. Clone (and Modify) one of Antonia's conda environments
+
+If your project has software requirements unique among the group, you can consider making a clone of the conda environment, which gives you a jump on making an environment and allows for customization.
+
+Look at the cheat sheet [here](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf) for brief instructions on cloning environments.
+
+I also highly recommend looking at the instructions below for moving that conda environment to your projects folder.
+
+## 3. Create Your Own Conda Environment From Scratch
+
+The following code snippet creates and activates an environment. The environment will need to be re-activated whenever the user connects to the cluster.
+
+However, note that environments created in this way will be in the home directory, which generally only has enough space for one environment. See the section below on creating conda environments in the project folder. 
+
+Note: Check for new conda versions (`module avail`)
 
 ```bash
 module load anaconda/2022-May/3
@@ -21,13 +52,14 @@ conda create --name <environment_name_here>
 conda activate <environment_name_here>
 ```
 
+# General Conda Instructions
 There is also a premade Statt lab conda environment with many of the packages hoomd requires. Activate via:
 
 `conda activate /projects/statt/software/conda/hoomd4.9.1`
 
 **To deactivate** the most recently activated conda environment, call `conda deactivate`
 
-# Creating Environments in the Projects Folder
+## Creating Environments in the Projects Folder
 
 Since the 5GB of space on the home folder only really has enough space for one conda environment (two if they're small), you may find yourself out of space for a second conda environment. You'll know this happens to you if you get a 'Disk quota exceeded' error when either creating a new conda environment or adding another package to an existing conda environment.
 
