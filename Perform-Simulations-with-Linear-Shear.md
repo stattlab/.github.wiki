@@ -1,9 +1,9 @@
-###### How to perform a simulation with linear shear flow - SLLOD boundary conditions  
+# How to perform a simulation with linear shear flow - SLLOD boundary conditions  
 
 We can run simulations of systems under flow in two ways:
 
-` - Using LAMMPS 
-` - Using HOOMD-blue`
+1. Using LAMMPS 
+2. Using HOOMD-blue
 
 In order to simulate a system under flow using HOOMD-blue, we use
 azplugins. Azplugins is a component (plugin) for HOOMD-blue, which
@@ -13,7 +13,7 @@ is implemented, and the SLLOD boundary conditions that must be used with
 box deformation are also implemented. Sllod boundary conditions are
 explained [here](concepts:sllod ).
 
-##### LAMMPS
+## 1. LAMMPS
 
 LAMMPS (Large-scale Atomic/Molecular Massively Parallel Simulator) is a
 simulation toolkit frequently used for molecular dynamics (MD)
@@ -75,7 +75,7 @@ style is selected for this case, but there are other options for
 shearing that can be found in the LAMMPS documentation at
 <https://docs.lammps.org/fix_deform.html> .
 
-##### HOOMD-blue  
+## 2. HOOMD-blue  
 
 Using HOOMD-blue, we can run simulations with shear, using sllod
 boundary conditions, by modifying a single hoomd script. First we import
