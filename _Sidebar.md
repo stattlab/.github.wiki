@@ -45,7 +45,7 @@
 
 - [Onboarding](Onboarding)
 - [Onboarding for Undergraduates](Onboarding-for-Undergraduates)
-- [General Guidelines](General-Guideline)
+- [General Guidelines](General-Guidelines)
 - [Project Management](Project-Management)
 - [Time Management](Time-Management)
 </details>
