@@ -1,5 +1,6 @@
 # Do\'s
 
+- [Review the Statt Lab shared expectations document](https://github.com/stattlab/.github/blob/main/StattLabExpectations.pdf)
 - [Ten rules for healthier research labs](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006914 )
 - [ Developing shared expectations](https://rackham.umich.edu/sites/default/files/developing-shared-expectations.pdf )
 
@@ -11,7 +12,7 @@
 - Solicit feedback (often and early). 
 - When asking for help, provide a list of at least a couple of things you’ve already tried doing to identify or overcome the issue.  
 - Plan and manage your work and time consciously (to get better at planning and to work more efficiently). 
-- Work during regular-ish hours. Presence in the office at core hours enables you to interact with colleagues, receive help and provide support in turn. 
+- Work during regular-ish hours. Presence in the office at core hours enables you to interact with colleagues, receive help, and provide support in turn. 
 - Take breaks. Take days off. Ideally on weekends, but also otherwise, especially after particularly stressful times. 
 - Remember that your graduate studies are a serious full-time job and requires appropriate commitment of time and effort.  
 - Attend seminars and colloquia. Be present in talks, take notes, think of questions to ask (and ask them). 
@@ -23,40 +24,40 @@
 - Make a (rough) agenda. 
 - Update on current status and recent progress. Discuss data and progress. Plan next steps. Strategize. 
 - Take notes together in a shared Google Drive document. 
-- Find a weekly time slot for these meetings that accommodates classes & other obligations (each term).`
+- Find a weekly time slot for these meetings that accommodates classes & other obligations (each term).
 
 #### Group meetings  
 
 - Weekly group meetings: weekly progress updates, technical questions, logistics. 
-- Weekly  joint group meetings with the Sing & Jackson groups: research update or literature review presented by one or two group members.`
+- Biweekly(ish) Computational and Theoretical Society (CATS) Meetings: One or two students from any computationally-focused group gives a 30-60 minute presentation for practice, feedback, or just to show something cool. The website can be found [here](https://publish.illinois.edu/cats-illinois/)
 
 #### Writing
 
-- For scientific paper writing see [here](literature_and_writing:write_paper )`, and for posters [here](literature_and_writing:make_poster )`. 
+- For scientific paper writing see [here](literature_and_writing:write_paper ), and for posters [here](literature_and_writing:make_poster ).
 - Write in LaTeX (overleaf). (If a text is shorter than a page, e.g., abstracts, use Google Drive or Word.) 
-- Track versions within (private!) GitHub repositories (only source files) or overleaf. Use line breaks between sentences to simplify editing.`
+- Track versions within (private!) GitHub repositories (only source files) or overleaf. Use line breaks between sentences to simplify editing.
 
 #### Computing
 
-- Comment your code while you write it. Extensively. 
-- Make regular backups (at least weekly). 
-- Use your computer with respect 
-- Keep your files organized and delete superfluous files. Always keep simulation scripts, log files, and meta data. 
-- Do not install any pirated software or download anything illegal.`
+- Comment your code while you write it. Extensively.
+- Make regular backups (at least weekly).
+- Use your computer with respect
+- Keep your files organized and delete superfluous files. Always keep simulation scripts, log files, and meta data.
+- Do not install any pirated software or download anything illegal.
 
 #### Applications
 
 - Apply for fellowships / awards whenever you can. 
 - Familiarize yourself with eligibility requirements, necessary documents, and deadlines immediately. 
-- Ask for letters of recommendation early, provide your information (fellowship / award / job, CV, statement drafts, main points for letter, contact person, etc.), and deadlines. Ask current and former advisors, friendly committee members and teachers, and job or internship supervisors. 
+- Ask for letters of recommendation early, provide your information (fellowship / award / job, CV, statement drafts, main points for letter, contact person, etc.), and deadlines. Ask current and former advisors, friendly committee members and teachers, and job or internship supervisors.
 - Find successful example applications (via university resources, peers, PI) and use them for inspiration. (Do not copy-&-paste from these resources. Do not share others' applications with a third party unless explicitly permitted to do so by the author(s).) 
-- Have friends, colleagues, mentors read and edit your statement early. 
-- Submit your application early (//i.e.,// not minutes before the deadline).`
+- Have friends, colleagues, mentors read and edit your statement early.
+- Submit your application early (//i.e.,// not minutes before the deadline).
 
 #### Authorship
 
 - On conference contributions and papers from your main project(s), you will be first author and Antonia will be last (and corresponding) author. 
-- Any co-authorships should be discussed with Antonia first. Make sure to explain any help you received on your project, and we will make authorship decisions together. Protect your own contributions and those of others. Science is a collaborative venture. Look at "authorship contribution statements" of publications to get an idea what a significant contribution looks like.`
+- Any co-authorships should be discussed with Antonia first. Make sure to explain any help you received on your project, and we will make authorship decisions together. Protect your own contributions and those of others. Science is a collaborative venture. Look at "authorship contribution statements" of publications to get an idea what a significant contribution looks like.
 
 #### Conferences & workshops
 
@@ -72,7 +73,7 @@
 - In conference talks as well as departmental seminars, //etc.// really listen, take notes, ask questions. 
 - For any poster or talk presentations: prepare early, give a practice talk in group meeting. 
 - When packing for your trip, pay attention to the weather, as well as whether air-conditioning is to be expected inside conference premises. Dress so that you are comfortable (//i.e.,// nothing that you have never worn before, and be especially careful with shoes, because you will be walking a lot). Engineering conferences are usually more formal than physics ones. Small conferences are often more casual than big ones. 
-- Remember that you are not only representing yourself but your group and your research, so present yourself in a professional manner.`
+- Remember that you are not only representing yourself but your group and your research, so present yourself in a professional manner.
 
 #### Talks
 
@@ -84,7 +85,7 @@ In preparation:
 - Craft a story.
 - Practice your talk several times, and solicit and respond to feedback. 
 - Bring all adapters (HDMI, VGA, and USB for remotes or thumb drives if necessary).
-- Zoom: be mindful of your background (audio and visual), if needed raise your laptop with a couple of books.`
+- Zoom: be mindful of your background (audio and visual), if needed raise your laptop with a couple of books.
 
 When presenting:
 
@@ -93,23 +94,23 @@ When presenting:
 - Mute your phone and mute notifications (and speakers) on your laptop. 
 - Empty your pockets of large or jingly items. 
 - Breathe. Power-pose. Crush it. 
-- Zoom: test the slide view, slide advancing, and your mouse laser pointer beforehand`
+- Zoom: test the slide view, slide advancing, and your mouse laser pointer beforehand
 
 #### Teaching assistantships
 
 - Serving as a teaching assistant (TA) for at least one semester is an integral part of completing a PhD degree. It is an expected component of several programs (e.g., Physics, CBE), while others don't require it (MatSE). Regardless of if it is required or not, it is a valuable experience every graduate student should have.  
-- When planning to serve as a TA, make sure to communicate and coordinate with Antonia before committing to a particular TA-ship.`
+- When planning to serve as a TA, make sure to communicate and coordinate with Antonia before committing to a particular TA-ship.
 
 #### Learning
 
 - Don't worry, if there is anything that you feel you should know but don't, or if something takes longer than you thought it should. You are learning. 
 - //"My expectations for myself have grown with my skill level, which means it doesn't necessarily get easier, or it doesn't necessarily feel like it gets easier but the product gets better for less work." Joshua Schimel // 
-- Find the best time management strategies which work for you `
+- Find the best time management strategies which work for you 
 
 #### Awareness
 
 - Learn about implicit biases  
-- Please be mindful of your colleagues in the lab (noise level, cleanliness,...)`
+- Please be mindful of your colleagues in the lab (noise level, cleanliness,...)
 
 #### Professional conduct
 
@@ -117,7 +118,6 @@ When presenting:
 - Anti-harassment policy [(NCAFM 2018 conference)](https://ncafm2018.aalto.fi/home/anti-harassment-policy/ )
 - [Grainger engineering student policies](https://grainger.illinois.edu/academics/online/current-students/policies )
 - the official lab language is English, so all written and in-person communications should be in English 
-
 
 # Don\'ts
 
@@ -127,8 +127,8 @@ When presenting:
 - skip individual or group meetings  
 - engage in illegal activities (e.g., downloading illegal software or violating user policies) 
 - endanger fellow lab members with your behavior (e.g., coming in sick) 
-- be stuck on one issue for more than couple of days without asking for help 
-- write code without documentation, testing or version control`
+- be stuck on one issue for more than couple of days without asking for help
+- write code without documentation, testing, or version control. [Many lab members use Git/Github for this](https://github.com/stattlab/.github/wiki/Git).
 
 #### Links to other groups\' policies and resources
 
