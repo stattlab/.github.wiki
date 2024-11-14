@@ -1,5 +1,3 @@
-# Section on Modules?
-
 # General 
 
 If there is still information missing, refer to the university starting and user guides:
@@ -336,3 +334,5 @@ remote server without being prompted for a password. Remember, while
 this setup improves convenience, it\'s important to ensure the security
 of your private key. Keep it safe and don\'t share it with anyone you
 don\'t trust.
+
+# Section on Modules?
