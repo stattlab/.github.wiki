@@ -1,6 +1,6 @@
 # Using HOOMD-BLUE with pre-compiled module in shared project folder 
 
-Antonia has made a couple of hoomd and azplugins modules that are pre-compiled on the cluster. If your project does not require major changes to Hoomd's fundamental operation, consider using these modules. If modules are still confusing, [see this previous page](). To view these modules, use:
+Antonia has made a couple of hoomd and azplugins modules that are pre-compiled on the cluster. If your project does not require major changes to Hoomd's fundamental operation, consider using these modules. If modules are still confusing, [see this previous page](https://github.com/stattlab/.github/wiki/Campus-Cluster). To view these modules, use:
 
 ```bash
 module use --append /projects/statt/modulefiles 
