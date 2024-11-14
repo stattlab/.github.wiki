@@ -53,9 +53,6 @@ conda activate <environment_name_here>
 ```
 
 # General Conda Instructions
-There is also a premade Statt lab conda environment with many of the packages hoomd requires. Activate via:
-
-`conda activate /projects/statt/software/conda/hoomd4.9.1`
 
 **To deactivate** the most recently activated conda environment, call `conda deactivate`
 
