@@ -2,11 +2,11 @@
 
 We can run simulations of systems under flow in two ways:
 
-1. Using LAMMPS 
-2. Using HOOMD-blue
+1. Using LAMMPS
+2. Using HOOMD-blue
 
 In order to simulate a system under flow using HOOMD-blue, we use
-azplugins. Azplugins is a component (plugin) for HOOMD-blue, which
+Azplugins. Azplugins is a component (plugin) for HOOMD-blue, which
 expands its functionality for tackling a variety of problems in soft
 matter physics. It is hosted on GitHub. In azplugins, shear couette flow
 is implemented, and the SLLOD boundary conditions that must be used with
@@ -24,7 +24,8 @@ atoms, bonds angles and all potential, as well as carefully defining
 every parameter that will be used in a simulation. An example of a
 simple LAMMPS input file can be seen here:
 
-`<code Bash>`{=html} variable temperature equal 0.722 variable damp
+```bash
+variable temperature equal 0.722 variable damp
 equal 1.0 \# damping parameter for NVT variable gammadot equal 0.1 \#
 shear rate
 
@@ -56,7 +57,8 @@ fix 1 all nvt/sllod temp \${temperature} \${temperature} \${damp} tchain
 
 1.  NVT sampling
 
-run 1000 `</code>`{=html}
+run 1000
+```
 
 This is a simple example of setting up a single particle simulation in a
 box under shear. This is a very simple and straightforward case. When
@@ -127,7 +129,8 @@ of shear flow. The first step is an equilibration run with constant
 energy for the system, and remove overlaps after equilibrating forces
 and velocities.
 
-`<code Bash>`{=html} hoomd.md.integrate.mode_standard(dt=0.002)
+```bash
+hoomd.md.integrate.mode_standard(dt=0.002)
 
 1.  1.  dt timestep can vary
 
@@ -136,7 +139,8 @@ nve = hoomd.md.integrate.nve(group=hoomd.group.all(),limit=0.01)
 1.  if 2 particles are too close they have large force, and large
     velocity.
 
-hoomd.run(1e4) \# remove overlaps nve.disable() `</code>`{=html}
+hoomd.run(1e4) \# remove overlaps nve.disable()
+```
 
 Then, after the equilibration is under constant energy is established,
 we can start the simulation of shear flow using sllod equations of
@@ -144,6 +148,6 @@ motion, with the following command. `<code Bash>`{=html} sllod =
 azplugins.flow.sllod_langevin(group=hoomd.group.all(),kT=kT, seed=512,
 dscale=friction_coefficient, shear_rate=gamma)
 
-hoomd.run(1e7) `</code>`{=html}
+`hoomd.run(1e7)`
 
-##### Analyzing simulation  
+## Analyzing simulation  
