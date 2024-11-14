@@ -1,9 +1,17 @@
-# Use HOOMD-BLUE with pre-compiled module in shared project folder 
+# Using HOOMD-BLUE with pre-compiled module in shared project folder 
+
+Antonia has made a couple of hoomd and azplugins modules that are pre-compiled on the cluster. If your project does not require major changes to Hoomd's fundamental operation, consider using these modules. If modules are still confusing, [see this previous page](). To view these modules, use:
 
 ```bash
-module load anaconda3/2024.06-Jun
-conda activate /projects/statt/software/conda/hoomd4.9.1 
-module load hoomd/4.9.1 
+module use --append /projects/statt/modulefiles 
+# I recommend putting this^ line in your .bashrc because I forget it all the time
+module avail
+```
+
+If you'd like to use the module with the latest installation of hoomd, use this:
+
+```bash
+module load hoomd/4.9.1
 ```
 
 # Setting up a Python Environment
@@ -21,11 +29,13 @@ These environments come pre-loaded with all of the packages necessary to run hoo
 
 The most recent version of the environment is available in the projects folder, by calling:
 ```bash
+module load anaconda3/2024.06-Jun
 conda activate /projects/statt/software/conda/hoomd4.9.1 
 ```
 
 Previously, a similar, but older environment can be activated by calling:
 ```bash
+module load anaconda3/2024.06-Jun
 conda activate /projects/statt/software/conda/hoomd
 ```
 
