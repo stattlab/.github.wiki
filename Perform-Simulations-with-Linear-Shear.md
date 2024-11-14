@@ -94,7 +94,8 @@ rate etc.).
 
 We initialize our simulation:
 
-`<code Bash>`{=html} hoomd.context.initialize(\'\--mode=cpu
+```bash
+hoomd.context.initialize(\'\--mode=cpu
 \--notice=2\') sim = hoomd.context.SimulationContext() snapshot =
 hoomd.data.make_snapshot(N=Ntot,
 particle_types=\[\'A\'\],bond_types=\[\'bond\'\],angle_types=\[\'angle\'\],box=hoomd.data.boxdim(Lx=L,Ly=L,Lz=L))
@@ -122,7 +123,7 @@ nlist=nl) hertz.pair_coeff.set(\'A\', \'A\', epsilon=1.0)
 harmonic = md.bond.harmonic(name=\"bond\")
 harmonic.bond_coeff.set(\'bond\', k_b, r0) harmonicangle =
 md.angle.harmonic() harmonicangle.angle_coeff.set(\'angle\', k_a, t0)
-`</code>`{=html}
+```
 
 After defining the system and interactions, we can start the simulation
 of shear flow. The first step is an equilibration run with constant
@@ -144,10 +145,12 @@ hoomd.run(1e4) \# remove overlaps nve.disable()
 
 Then, after the equilibration is under constant energy is established,
 we can start the simulation of shear flow using sllod equations of
-motion, with the following command. `<code Bash>`{=html} sllod =
-azplugins.flow.sllod_langevin(group=hoomd.group.all(),kT=kT, seed=512,
-dscale=friction_coefficient, shear_rate=gamma)
+motion, with the following command.
 
-`hoomd.run(1e7)`
+```python
+sllod = azplugins.flow.sllod_langevin(group=hoomd.group.all(),kT=kT, seed=512,dscale=friction_coefficient, shear_rate=gamma)
+
+hoomd.run(1e7)
+```
 
 ## Analyzing simulation  
