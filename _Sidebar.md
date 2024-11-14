@@ -83,8 +83,6 @@
 <details>
 <summary><b>Writing, Reading, Literature</b></summary>
 
-- [List of Journals](List-of-Journals) 
-
 - ## Writing 
     - [Write-a-Paper](Write-a-Paper)
     - [Write-a-fellowship-proposal](Write-a-fellowship-proposal)
@@ -93,7 +91,8 @@
     - [Scientific-Writing](Scientific-Writing)
     - [Take Notes](Take-Notes)
 
-- ## Reading 
+- ## Reading
+    - [Interesting Journals](Interesting-Journals) 
     - [Interesting-Papers-and-Books](Interesting-Papers-and-Books)
     - [Literature Management and Searching](Literature-Management-and-Searching)
     - [Managing Literature and Research - Notero](Managing-Literature-‐-Notero)
