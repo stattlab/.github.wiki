@@ -4,7 +4,7 @@
 - [Ten rules for healthier research labs](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006914 )
 - [ Developing shared expectations](https://rackham.umich.edu/sites/default/files/developing-shared-expectations.pdf )
 
-#### Working
+### Working
 
 - Take (plenty of) [notes](literature_and_writing:take_notes). 
 - Organize data. Cleanup your data on a regular basis, roughly once a week. 
@@ -19,25 +19,25 @@
 - Compose (at least) yearly progress reports and hold career planning meetings. 
 - Update your CV regularly. Create and maintain a LinkedIn profile and a Google Scholar page.
 
-#### Weekly individual meetings  
+### Weekly individual meetings  
 
 - Make a (rough) agenda. 
 - Update on current status and recent progress. Discuss data and progress. Plan next steps. Strategize. 
 - Take notes together in a shared Google Drive document. 
 - Find a weekly time slot for these meetings that accommodates classes & other obligations (each term).
 
-#### Group meetings  
+### Group meetings  
 
 - Weekly group meetings: weekly progress updates, technical questions, logistics. 
 - Biweekly(ish) Computational and Theoretical Society (CATS) Meetings: One or two students from any computationally-focused group gives a 30-60 minute presentation for practice, feedback, or just to show something cool. The website can be found [here](https://publish.illinois.edu/cats-illinois/)
 
-#### Writing
+### Writing
 
 - For scientific paper writing see [here](literature_and_writing:write_paper ), and for posters [here](literature_and_writing:make_poster ).
 - Write in LaTeX (overleaf). (If a text is shorter than a page, e.g., abstracts, use Google Drive or Word.) 
 - Track versions within (private!) GitHub repositories (only source files) or overleaf. Use line breaks between sentences to simplify editing.
 
-#### Computing
+### Computing
 
 - Comment your code while you write it. Extensively.
 - Make regular backups (at least weekly).
@@ -45,7 +45,7 @@
 - Keep your files organized and delete superfluous files. Always keep simulation scripts, log files, and meta data.
 - Do not install any pirated software or download anything illegal.
 
-#### Applications
+### Applications
 
 - Apply for fellowships / awards whenever you can. 
 - Familiarize yourself with eligibility requirements, necessary documents, and deadlines immediately. 
@@ -54,12 +54,12 @@
 - Have friends, colleagues, mentors read and edit your statement early.
 - Submit your application early (//i.e.,// not minutes before the deadline).
 
-#### Authorship
+### Authorship
 
 - On conference contributions and papers from your main project(s), you will be first author and Antonia will be last (and corresponding) author. 
 - Any co-authorships should be discussed with Antonia first. Make sure to explain any help you received on your project, and we will make authorship decisions together. Protect your own contributions and those of others. Science is a collaborative venture. Look at "authorship contribution statements" of publications to get an idea what a significant contribution looks like.
 
-#### Conferences & workshops
+### Conferences & workshops
 
 - Attend relevant workshops as soon as your research topic is somewhat defined. 
 - Attend conferences as soon as you have publishable results. Conferences within and outside of your academic discipline both have their merits. Small specialized and large academic society conferences both have their merits.  Choose conferences according to a relevant scientific community, invited speakers, organizing committees and advisory boards, topics, and contributed topics and speakers at previous meetings of the same conference series. 
@@ -75,7 +75,7 @@
 - When packing for your trip, pay attention to the weather, as well as whether air-conditioning is to be expected inside conference premises. Dress so that you are comfortable (//i.e.,// nothing that you have never worn before, and be especially careful with shoes, because you will be walking a lot). Engineering conferences are usually more formal than physics ones. Small conferences are often more casual than big ones. 
 - Remember that you are not only representing yourself but your group and your research, so present yourself in a professional manner.
 
-#### Talks
+### Talks
 
 In preparation:
 - Know the duration of your presentation slot (with and without questions).
@@ -96,23 +96,23 @@ When presenting:
 - Breathe. Power-pose. Crush it. 
 - Zoom: test the slide view, slide advancing, and your mouse laser pointer beforehand
 
-#### Teaching assistantships
+### Teaching assistantships
 
 - Serving as a teaching assistant (TA) for at least one semester is an integral part of completing a PhD degree. It is an expected component of several programs (e.g., Physics, CBE), while others don't require it (MatSE). Regardless of if it is required or not, it is a valuable experience every graduate student should have.  
 - When planning to serve as a TA, make sure to communicate and coordinate with Antonia before committing to a particular TA-ship.
 
-#### Learning
+### Learning
 
 - Don't worry, if there is anything that you feel you should know but don't, or if something takes longer than you thought it should. You are learning. 
 - //"My expectations for myself have grown with my skill level, which means it doesn't necessarily get easier, or it doesn't necessarily feel like it gets easier but the product gets better for less work." Joshua Schimel // 
 - Find the best time management strategies which work for you 
 
-#### Awareness
+### Awareness
 
 - Learn about implicit biases  
 - Please be mindful of your colleagues in the lab (noise level, cleanliness,...)
 
-#### Professional conduct
+### Professional conduct
 
 - Statement on Ethics (APS) [(draft)](https://www.aps.org/policy/statements/ethics.cfm#:~:text=Physicists%20are%20citizens%20of%20the,share%20responsibility%20for%20its%20welfare.&text=Physicists%20must%20strive%20for%20continual,with%20enthusiasm%20to%20future%20generations )
 - Anti-harassment policy [(NCAFM 2018 conference)](https://ncafm2018.aalto.fi/home/anti-harassment-policy/ )
@@ -130,7 +130,7 @@ When presenting:
 - be stuck on one issue for more than couple of days without asking for help
 - write code without documentation, testing, or version control. [Many lab members use Git/Github for this](https://github.com/stattlab/.github/wiki/Git).
 
-#### Links to other groups\' policies and resources
+### Links to other groups\' policies and resources
 
 - [ Ramsey's guide for research students](https://grad.msu.edu/sites/default/files/content/mentoring/Ramsey-Guide-for-Research-Students.pdf )
 - [heilshorn group policies](https://web.stanford.edu/group/heilshorn/files/policies.pdf )
