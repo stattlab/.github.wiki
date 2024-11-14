@@ -63,7 +63,7 @@
 
 - ## Campus-Cluster
     - [Fundamentals](Campus-Cluster)
-    - [Cluster-Conda-Environments](Cluster-Conda-Environments)
+    - [Cluster-Conda-Environments-and-Hoomd](Cluster-Conda-Environments-And-Hoomd)
     - [Tips-and-Tricks](Tips-and-Tricks)
     - [Common-Cluster-Problems](Common-Cluster-Problems)
 - ## Delta-Cluster
