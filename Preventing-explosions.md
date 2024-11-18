@@ -42,3 +42,7 @@ while not fire.converged:
     sim.run(100)
 ```
 method for relaxing your high-energy configuration, note that the fire.converged property does not get re-evaluated if you change anything about the object, such as its force parameters. If you want to iteratively use FIRE minimization, you'll have to re-initialize the object each time.
+
+### Check:
+- Are your masses appropriate?
+- Do you change your timestep suddenly?
