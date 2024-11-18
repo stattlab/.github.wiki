@@ -34,3 +34,11 @@ Here, just replace your LJ potential with a softer DPD potential. You can start 
     fire.forces = [dpd,bond_harmonic,angle_forces]
     sim.operations.integrator = fire
     sim.run(1e3) #or 1e4 or whatever
+
+### Note:
+If you use the 
+```python
+while not fire.converged:
+    sim.run(100)
+```
+method for relaxing your high-energy configuration, note that the fire.converged property does not get re-evaluated if you change anything about the object, such as its force parameters. If you want to iteratively use FIRE minimization, you'll have to re-initialize the object each time.
