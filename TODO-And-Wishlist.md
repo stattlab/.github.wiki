@@ -13,8 +13,8 @@
 - Tutorial "How to calculate single chain radius of gyration with hoomd". I.e. how a first tiny project looks like  
 - File/folder/project management/organization
 - ~~SHH Keys - Brandon~~
-- Brandon's philosophy on organizing things
-- How to use VScode with the cluster - Brandon
+- ~~Brandon's philosophy on organizing things~~
+- ~~How to use VScode with the cluster - Brandon/James~~
 - ~~vpn connections, remote working (terminal) ~~
 - Update page on Choosing timesteps in MD simulations - Antonia, Ashley
 - ~~Mean Squared displacement -Tzortzis~~
