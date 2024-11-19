@@ -1,7 +1,13 @@
+## Contents:
+- Why to backup
+- What to backup
+- How to backup
+
+# Why to backup
 Two main reasons for backups:
 
-- to protect against broken hardware  
-- to protect against your own stupidity
+- to protect against broken hardware  
+- to protect against your own stupidity
 
 Do backups on a regular basis. Both of your computer/operating system as
 a whole as well as your simulation data. Ideally, you want your
@@ -10,26 +16,14 @@ i.e. your laptop and an external hard drive, your desktop and the
 cluster, and so on. This is typically unnecessary for operating systems,
 because most of the time you can recover a broken OS.
 
-There are many programs to do automatic backups, two of them are:
+# What to backup:
 
-- backintime - ubuntu backup scheduler [https://backintime.readthedocs.io/en/latest](https://backintime.readthedocs.io/en/latest)
-- Time Machine - Mac backup scheduler [https://support.apple.com/mac-backup](https://support.apple.com/mac-backup)
-
-In general, there are two types of backups, full backups, which means a
-complete copy of all data, usually resulting in large amounts of data
-needing to be stored. The second type is called \"incremental backup\",
-which saves all changes made since last backup, resulting in smaller
-storage needs. A chain of all incremental backups till last full backup
-is needed to restore data.
-
-What to backup:
-
-- input scripts to run simulations  
-- trajectories, log files, other output from simulations ([trim](simulation:modifying_gsd_trajectories )` down if too large, make zip/tar archives) 
-- analyzing scripts  
-- plotting scripts  
-- README files  
-- Code (should be automatically done with git/github anyway!)`
+- input scripts to run simulations  
+- trajectories, log files, other output from simulations ([trim](simulation:modifying_gsd_trajectories )` down if too large, make zip/tar archives) 
+- analyzing scripts  
+- plotting scripts  
+- README files  
+- Code (should be automatically done with git/github anyway!)`
 
 When actively working on a project, a good backup frequency is about \~1
 week and you shouldn\'t delete too much but clean up and update data
@@ -40,9 +34,23 @@ location.
 
 What not to backup:
 
-- cluster log files (e.g. slurm.out,..) 
-- random testing data and files (periodically clean up your projects/folders) 
-- unnecessary output`
+- cluster log files (e.g. slurm.out,..) 
+- random testing data and files (periodically clean up your projects/folders) 
+- unnecessary output`
+
+# How to backup
+
+There are many programs to do automatic backups, two of them are:
+
+- backintime - ubuntu backup scheduler [https://backintime.readthedocs.io/en/latest](https://backintime.readthedocs.io/en/latest)
+- Time Machine - Mac backup scheduler [https://support.apple.com/mac-backup](https://support.apple.com/mac-backup)
+
+In general, there are two types of backups, full backups, which means a
+complete copy of all data, usually resulting in large amounts of data
+needing to be stored. The second type is called \"incremental backup\",
+which saves all changes made since last backup, resulting in smaller
+storage needs. A chain of all incremental backups till last full backup
+is needed to restore data.
 
 ## Sync files using Globus (webpage) 
 
@@ -66,8 +74,8 @@ storage to Globus, they call this a \"Collection\". On the other search
 box you can link a Cluster (Campuscluster or Delta, maybe more). Their
 respective names to search for are:
 
-- Delta = NCSA Delta Collection 
-- CampusCluster = Illinois Research Storage (without BOX)`
+- Delta = NCSA Delta Collection 
+- CampusCluster = Illinois Research Storage (without BOX)`
 
 Now you can transfer between the two, using the \"Transfer/Sync\" Button
 in the middle. There are advanced options under \'Transfer and Timer
@@ -117,12 +125,12 @@ In practice, you first have to set-up a password for your box. Sign into
 your box account and go to \"Account Settings\" and then create or set a
 password under Account-\>Authentication (scroll down to see it).
 
-Now you need to have *ncftp* installed, type it into the terminal to see
-if it is installed. If you have *ssh* installed you probably are good to
+Now you need to have `ncftp` installed, type it into the terminal to see
+if it is installed. If you have `ssh` installed you probably are good to
 go. If not you need to install it first.
 
-- Windows users: look into filezilla (?).  
-- Mac users: `*`brew install ncftp`*`.`
+- Windows users: look into filezilla (?).  
+- Mac users: ```brew install ncftp```.`
 
 Now to actually transfer files:
 `ncftp -u <username> -p <password> ftp.box.com`
@@ -132,27 +140,27 @@ Your username should be your university email
 in the box account settings. It should say \"331 User name okay, need
 password for <netid>@illinois.edu. Password: 230 User logged
 in, proceed.\". Now you are in a terminal where the prompt at the
-beginning says *ncftp\>*.
+beginning says `ncftp\>`.
 
 From here you can transfer files. If something goes wrong your you typed
-your password wrong you can always type *quit* to get out of ftp and
+your password wrong you can always type `quit` to get out of ftp and
 start again. First, go to the folder in box you want to backup to (what
-you see on your box.com web-interface is \"/\") with *cd*, got to the
-local folder you want to backup from (*lcd*) and then *put* or *mput*
+you see on your box.com web-interface is \"/\") with `cd`, got to the
+local folder you want to backup from (`lcd`) and then `put` or `mput`
 the file(s) you want to backup.
-`cd /backups lcd /Users/statt/simulations/triblocks/equilibrium_properties/plots put test.png (or mput *.png for all pngs) (or mput -r * to sync all files recursively)`
+`cd /backups lcd /Users/statt/simulations/triblocks/equilibrium_properties/plots put test.png (or mput `.png for all pngs) (or mput -r ` to sync all files recursively)`
 Try a single file first and see that it works and ends up in the right
 place. Double check in the graphical web interface that the file/folder
 structure is right. If you don\'t change your directories correctly it
 might attempt to re-create all folders and sub-folders and make a
-gigantic mess. *mput* copies many files. It will ask you to confirm
+gigantic mess. `mput` copies many files. It will ask you to confirm
 every file by entering \'y\'. To deactivate this, do:
 
-Downloading files is done with *get* or *mget*. See
+Downloading files is done with `get` or `mget`. See
 [here](https://kb.iu.edu/d/aceu ). One really important thing
-to realize is that commands like *ls*, *cd*, *pwd* and so on are now
+to realize is that commands like `ls`, `cd`, `pwd` and so on are now
 referring to the REMOTE locations, i.e., your box.com folders. For LOCAL
-commands it\'s now: *!ls*,*lcd* and *!pwd*.
+commands it\'s now: `!ls`,`lcd` and `!pwd`.
 
 You can upload an entire directory from the terminal using this command:
 ```ncftpput -R -u <user>@illinois.edu -p <password> ftp.box.com /remote/foldername/ /local/path/to/folder```
@@ -161,7 +169,7 @@ or, alternatively, in interactive mode:
 ```
 ncftp -u <username>@illinois.edu -p <password> ftp.box.com
 cd /remote/foldername/
-mput -r /local/path/to/folder/*
+mput -r /local/path/to/folder/`
 ```
 
 For downloading files/folders, use `ncftget`. In practice, all of this
@@ -214,7 +222,7 @@ do
     mkdir $remote/$f
     cd $remote/$f
     prompt n
-    mput *
+    mput `
     close
     bye
 HERE
@@ -224,7 +232,7 @@ exit 0
 ```
 
 This script syncs up to 1 subfolder deep (I believe, check with a test
-folder!). Alternatively, using *lftp* once can do this:
+folder!). Alternatively, using `lftp` once can do this:
 
 ```bash
 #!/bin/bash
@@ -260,8 +268,8 @@ NOT up/down-load ALL files again, but skip the already existing ones.
 
 First, install Rclone:
 
-- Mac `*`brew install rclone`*`  
-- Linux `*`curl [https://rclone.org/install.sh](https://rclone.org/install.sh)` | sudo bash`*` (note: if you don't have admin/sudo rights, try installing from [source](https://rclone.org/install/#install-from-source )`))`
+- Mac ```brew install rclone```  
+- Linux ```curl [https://rclone.org/install.sh](https://rclone.org/install.sh)` | sudo bash``` (note: if you don't have admin/sudo rights, try installing from [source](https://rclone.org/install/#install-from-source )`))`
 
 Then, configure it, following these
 [instructions](https://rclone.org/box/ ) (usually default
