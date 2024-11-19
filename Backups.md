@@ -125,7 +125,7 @@ go. If not you need to install it first.
 - Mac users: `*`brew install ncftp`*`.`
 
 Now to actually transfer files:
-`ncftp -u ``<username>`{=html}` -p ``<password>`{=html}` ftp.box.com`
+`ncftp -u <username> -p <password> ftp.box.com`
 
 Your username should be your university email
 (<netid>@illinois.edu) and the password is whatever you set
