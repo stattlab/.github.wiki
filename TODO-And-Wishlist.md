@@ -4,6 +4,8 @@
 - Structure everything so that stuff is findable, ORGANIZE!! Brandon (Everyone)
 - fix formatting 
 - find all hidden pages - Antonia
+- analyzing simulation section on [linear shear simulations](https://github.com/stattlab/.github/wiki/Perform-Simulations-with-Linear-Shear)
+- page on using markdown?
 
 # Topic Wish list 
 
