@@ -128,9 +128,9 @@ Now to actually transfer files:
 `ncftp -u ``<username>`{=html}` -p ``<password>`{=html}` ftp.box.com`
 
 Your username should be your university email
-(*`<netid>`{=html}\@illinois.edu*) and the password is whatever you set
+(<netid>@illinois.edu) and the password is whatever you set
 in the box account settings. It should say \"331 User name okay, need
-password for `<netid>`{=html}\@illinois.edu. Password: 230 User logged
+password for <netid>@illinois.edu. Password: 230 User logged
 in, proceed.\". Now you are in a terminal where the prompt at the
 beginning says *ncftp\>*.
 
@@ -155,11 +155,16 @@ referring to the REMOTE locations, i.e., your box.com folders. For LOCAL
 commands it\'s now: *!ls*,*lcd* and *!pwd*.
 
 You can upload an entire directory from the terminal using this command:
-`ncftpput -R -u ``<user>`{=html}`@illinois.edu -p ``<password>`{=html}` ftp.box.com /remote/foldername/ /local/path/to/folder`
+```ncftpput -R -u <user>@illinois.edu -p <password> ftp.box.com /remote/foldername/ /local/path/to/folder```
 
 or, alternatively, in interactive mode:
-`ncftp -u ``<username>`{=html}`@illinois.edu -p ``<password>`{=html}` ftp.box.com cd /remote/foldername/ mput -r /local/path/to/folder/*`
-For downloading files/folders, use *ncftget*. In practice, all of this
+```
+ncftp -u <username>@illinois.edu -p <password> ftp.box.com
+cd /remote/foldername/
+mput -r /local/path/to/folder/*
+```
+
+For downloading files/folders, use `ncftget`. In practice, all of this
 is fairly limited and clunky. It is best to install a more powerful ftp
 client or program.
 
@@ -171,62 +176,70 @@ remote location (i.e. folder in Box). It
 
 ```bash
 #!/bin/bash
-
-ftp_site=ftp.box.com username=XXX@illinois.edu passwd=XXX remote=/XXX
-dir=\`pwd\`
+ftp_site=ftp.box.com
+username=XXX@illinois.edu
+passwd=XXX
+remote=/XXX
+dir=`pwd`
 
 #files in main folder
+files=`find . -type f -maxdepth 1`
+echo $files
+for f in $files
+do
+    ftp -in <<HERE
+    open $ftp_site
+    user $username $passwd
+    passive on
+    epsv
+    cd $remote/
+    prompt n
+    mput $f
+    close
+    bye
+HERE
+done
 
-files=\`find . -type f -maxdepth 1\` echo \$files for f in \$files do
+# folders and files in subfolders
+folder=`find . -type d`
+echo $folder
+for f in $folder
+do
+    cd $dir/$f
+    ftp -in <<HERE
+    open $ftp_site
+    user $username $passwd
+    passive on
+    epsv
+    mkdir $remote/$f
+    cd $remote/$f
+    prompt n
+    mput *
+    close
+    bye
+HERE
+done
 
-`   ftp -in <<HERE 
-`   open $ftp_site 
-`   user $username $passwd 
-`   passive on 
-`   epsv 
-`   cd $remote/ 
-`   prompt n 
-`   mput $f 
-`   close 
-`   bye`
-
-HERE done
-
-#folders and files in subfolders
-
-folder=\`find . -type d\` echo \$folder for f in \$folder do
-
-`   cd $dir/$f 
-`   ftp -in <<HERE 
-`   open $ftp_site 
-`   user $username $passwd 
-`   passive on 
-`   epsv 
-`   mkdir $remote/$f 
-`   cd $remote/$f 
-`   prompt n 
-`   mput * 
-`   close 
-`   bye`
-
-HERE done
-
-exit 0 
+exit 0
 ```
 
 This script syncs up to 1 subfolder deep (I believe, check with a test
 folder!). Alternatively, using *lftp* once can do this:
 
 ```bash
-
 #!/bin/bash
+ftp_site=ftp.box.com
+username=XXX@illinois.edu
+passwd=XXX
+remote=/XXX
+dir=`pwd`
+folder=`find . -type d`
 
-ftp_site=ftp.box.com username=XXX@illinois.edu passwd=XXX remote=/XXX
-dir=\`pwd\` folder=\`find . -type d\`
-
-lftp -u \"\$username\",\"\$passwd\" \$ftp_site \<\<HERE set
-<sftp:auto-confirm> yes mkdir -f \$remote mirror \--verbose
-\--parallel=10 \--reverse \--only-newer -p \$dir HERE
+lftp -u "$username","$passwd" $ftp_site <<HERE
+set sftp:auto-confirm yes
+mkdir -f $remote
+mirror --verbose --parallel=10 --reverse --only-newer  -p $dir
+HERE
 ```
 
 This script will sync the entire folder and subfolders,
@@ -234,9 +247,9 @@ only copying newer files.
 
 ## Sync files with Box.com over ftp from Pitt cluster (terminal)
 
-use *lftp*. So, type *lftp* into your terminal. Then *user
-`<username>`{=html}\@illinois.edu*, type your password, then you can use
-the same *lcd*, *cd*, *put*, *get* commands like described above.
+use `lftp`. So, type `lftp` into your terminal. Then `user
+<username>@illinois.edu`, type your password, then you can use
+the same `lcd`, `cd`, `put`, `get` commands like described above.
 
 ## Rclone for Box.com syncing 
 
@@ -256,7 +269,7 @@ Then, configure it, following these
 
 Most useful commands:
 `rclone sync /local/path/ remote:/remote/path/. #sync, see [https://rclone.org/commands/rclone_sync/](https://rclone.org/commands/rclone_sync/)` rclone lsd remote: #list all remote folders`
-Useful flags for *sync* are *\--dry-run* to test first what would
-happen, check that it\'s correct. And also *-P* for progress output. See
-<https://rclone.org/commands/> for a list and documentation of all
+Useful flags for `sync` are `--dry-run` to test first what would
+happen, check that it\'s correct. And also `-P` for progress output. See
+[https://rclone.org/commands/](https://rclone.org/commands/) for a list and documentation of all
 commands.
