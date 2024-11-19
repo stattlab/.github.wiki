@@ -167,14 +167,15 @@ client or program.
 
 This can be useful if you want to sync an entire folder as is to box.
 Copy this script to the folder to sync, adjust username, passwd, and
-remote location (i.e. folder in Box). It `<code>`{=html}
+remote location (i.e. folder in Box). It 
 
-1.  !/bin/bash
+```bash
+#!/bin/bash
 
 ftp_site=ftp.box.com username=XXX@illinois.edu passwd=XXX remote=/XXX
 dir=\`pwd\`
 
-1.  files in main folder
+#files in main folder
 
 files=\`find . -type f -maxdepth 1\` echo \$files for f in \$files do
 
@@ -191,7 +192,7 @@ files=\`find . -type f -maxdepth 1\` echo \$files for f in \$files do
 
 HERE done
 
-1.  folders and files in subfolders
+#folders and files in subfolders
 
 folder=\`find . -type d\` echo \$folder for f in \$folder do
 
@@ -210,14 +211,15 @@ folder=\`find . -type d\` echo \$folder for f in \$folder do
 
 HERE done
 
-exit 0 `</code>`{=html}
+exit 0 
+```
 
 This script syncs up to 1 subfolder deep (I believe, check with a test
 folder!). Alternatively, using *lftp* once can do this:
 
-`<code>`{=html}
+```bash
 
-1.  !/bin/bash
+#!/bin/bash
 
 ftp_site=ftp.box.com username=XXX@illinois.edu passwd=XXX remote=/XXX
 dir=\`pwd\` folder=\`find . -type d\`
@@ -225,8 +227,9 @@ dir=\`pwd\` folder=\`find . -type d\`
 lftp -u \"\$username\",\"\$passwd\" \$ftp_site \<\<HERE set
 <sftp:auto-confirm> yes mkdir -f \$remote mirror \--verbose
 \--parallel=10 \--reverse \--only-newer -p \$dir HERE
+```
 
-`</code>`{=html} This script will sync the entire folder and subfolders,
+This script will sync the entire folder and subfolders,
 only copying newer files.
 
 ## Sync files with Box.com over ftp from Pitt cluster (terminal)
