@@ -33,9 +33,7 @@ gsd_file = ./out/trajectory.gsd
 restart_file = ./out/restart.gsd
 
 #------------------------------------------------------------------------
-
 #                       Setup system
-
 #------------------------------------------------------------------------
 
 hoomd.context.initialize()
@@ -57,9 +55,7 @@ else: # restart file exists - read it
     system = hoomd.init.read_gsd(filename=restart_file,frame=-1)
 
 #    ------------------------------------------------------------------------
-
-#  Particle interactions
-
+#    Particle interactions
 #    ------------------------------------------------------------------------
 
 nl = hoomd.md.nlist.cell() lj = hoomd.md.pair.lj(r_cut=3.0, nlist=nl)
@@ -67,9 +63,7 @@ lj.set_params(mode=\'shift\') lj.pair_coeff.set(\'A\', \'A\',
 epsilon=1.0, sigma=1.0, r_on=2.5, r_cut=3.0)
 
 #    ------------------------------------------------------------------------
-
-#  Output
-
+#    Output
 #    ------------------------------------------------------------------------
 
 if not os.path.exists(./out/):
@@ -82,20 +76,15 @@ gsd_restart_dump = hoomd.dump.gsd(filename=restart_file, truncate=True,\\
     period=1e5, dynamic=['property','momentum'], group=all)
 
 #    ------------------------------------------------------------------------
-
 #    Run
-
 #    ------------------------------------------------------------------------
 
 hoomd.md.integrate.mode_standard(dt=0.005)
 langevin=hoomd.md.integrate.langevin(group=all,kT=1.0,dscale=0.1,seed=567)
 
 try:
-
     hoomd.run_upto(1e7)
-
 except WalltimeLimitReached:
-
     pass
 
 gsd_restart_dump.write_restart()
