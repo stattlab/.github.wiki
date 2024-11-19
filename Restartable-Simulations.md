@@ -92,7 +92,7 @@ gsd_restart_dump.write_restart()
 
 If you want to keep it simpler, the \"try-except\" at the end is not
 strictly necessary, one can simply also do `hoomd.run(1e7)`. One also
-doesn\'t need a separate *restart.gsd* file, in principle the last frame
+doesn\'t need a separate `restart.gsd` file, in principle the last frame
 of the trajectory can be used for restarting, too.
 
 ## Future reading  
