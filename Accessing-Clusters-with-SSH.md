@@ -40,6 +40,23 @@ ssh-add ~/.ssh/id_rsa
 ```
 *If you specified different argument in the first step, or a different file location, the argument to this command will be slightly different.
 
+
+
+
+If none of that works, try manually copy your public key:
+
+First, use code below to print your public key and copy that. 
+```bash
+cat ~/.ssh/id_rsa.pub
+```
+You should get something starting with "ssh-rsa AAAAB3" and ending with your email as identifier.
+
+Append the key you just copied to ~/.ssh/authorized_keys on the cluster:
+bash
+```
+echo "your-public-key" >> ~/.ssh/authorized_keys
+```
+
 Since ssh-agent manages your private key, you may or may not need to redo the `ssh-copy-id` command to copy the public key to the cluster. You can test this simply by attempting to log in to the cluster as usual.
 
 *Note: Do not blindly accept "changed keys" notifications, as they may be a sign of man-in-the-middle attacks. Be smart and check if this is something the cluster is doing themselves.
