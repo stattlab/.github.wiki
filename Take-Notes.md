@@ -67,7 +67,9 @@ e^x & = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \cdots \\
 \end{align*} 
 ```
 
-which turns into: \\begin{align\*} e\^x & = 1 + x + \\frac{x\^2}{2} +
+which turns into: 
+
+\\begin{align\*} e\^x & = 1 + x + \\frac{x\^2}{2} +
 \\frac{x\^3}{6} + \\cdots \\\\
 & = \sum_{n\geq 0} \frac{x^n}{n!}
 \\end{align\*}
