@@ -18,3 +18,7 @@ MSE 458 | Polymer Physics
     MSE 485 Atomistic Scale Simulations (Fall) - overview survey (needs stat mech knowledge), needs python, HW, project, no exam
     MSE 583 Dynamics of Complex Fluids
     CHBE 513 Advanced Transport Phenomena
+
+MSE 455   Macromolecular Solids   credit: 3 Hours. https://courses.illinois.edu/schedule/terms/MSE/455
+
+Advanced Polymer Chemistry offered sparingly ChBE 594 - https://matse.illinois.edu/academics/courses/CHBE594
