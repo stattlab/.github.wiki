@@ -1,3 +1,7 @@
+To add:
+Interactive runs:
+`srun -A account_name --partition=ncsa --time=00:30:00 --nodes=1 --ntasks-per-node=16 --pty /bin/bash`
+
 # General 
 
 If there is still information missing, refer to the university starting and user guides:
