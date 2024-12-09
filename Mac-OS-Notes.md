@@ -63,3 +63,10 @@ Stack Overflow posts:
 
 - [https://stackoverflow.com/questions/18423124/please-check-gdb-is-codesigned-see-taskgated8-how-to-get-gdb-installed-w/20048346](https://stackoverflow.com/questions/18423124/please-check-gdb-is-codesigned-see-taskgated8-how-to-get-gdb-installed-w/20048346)\
 - [https://sourceware.org/gdb/wiki/BuildingOnDarwin](https://sourceware.org/gdb/wiki/BuildingOnDarwin)
+
+
+## Make Mac Terminal utilities behave more like Linux
+
+on Linux `ls -la Folder` and `ls Folder -la` work the same way, very convinent. On mac, it doesn't! To make these "core-utilities" behave more the same:
+
+[https://apple.stackexchange.com/questions/69223/how-to-replace-mac-os-x-utilities-with-gnu-core-utilities](https://apple.stackexchange.com/questions/69223/how-to-replace-mac-os-x-utilities-with-gnu-core-utilities) 
