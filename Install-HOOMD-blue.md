@@ -175,3 +175,35 @@ print(hoomd.version.build_dir)
 print(hoomd.version.source_dir)                                   
 ```
 
+
+# Installing on Delta 
+
+Load the following modules (some of them are loaded by default)
+```
+gcc/11.4.0  
+openmpi/4.1.6   
+cuda/11.8.0   
+cue-login-env/1.1  
+slurm-env/0.1   
+default-s11   
+cudnn/8.9.0.131  
+anaconda3_gpu/23.9.0 
+``` 
+Create a conda environment and install all hoomd prerequisites 
+load that conda environment 
+clone hoomd 
+```
+git clone --recursive https://github.com/glotzerlab/hoomd-blue.git 
+cd hoomd-blue
+git checkout v4.9.0
+git submodule update --init 
+```
+then build and install hoomd 
+
+```
+cmake -B build -S . -DBUILD_HPMC=OFF -DBUILD_METAL=OFF -DENABLE_GPU=ON -DCUDA_ARCH_LIST=80
+cd build/
+make -j4 
+make install 
+```
+
