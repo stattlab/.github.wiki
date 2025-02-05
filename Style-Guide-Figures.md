@@ -1,28 +1,30 @@
 * All figures need to be made with python/matplotlib 
 * All figures should be made in one of two dimensions: 
-  * single-column figure: 3.25” wide 
-  * double-column figure: 7” wide
-  * height can be adjusted as needed 
-* Export as both .pdf and .png 
+  * single-column figure: 3.25" wide 
+  * double-column figure: 7" wide
+  * height can be adjusted as needed, default starting point should be 3.25" x 2.0"
+  * always import a representative figure into a one- or two-column LaTeX document to check formatting, size, font-size etc. before proceeding.
+* Export as both pdf and png. For any print-quality or publication ready figures use pdf. 
 * Labels:
   * Axes: write out in words (not variables) if space allows 
-  * Give units in parentheses []
+  * Give (reduced) units in parentheses like so $[\sigma]$ or $[nm]$
   * Include a clear legend without boxes or shadows
 * Colors:
-  * black, red, blue, dark (NOT light) green preferred - bold colors with strong contrast
+  * Black, red, blue, dark (NOT light) green preferred - bold colors with strong contrast
   * Use consistent color scheme for entire project  
+  * Keep colorblindness in mind
 * Points vs. lines:
   * Discrete data points -> plot as points
   * Include error bars whenever possible
   * Fits or Theory -> plot as lines
 * Fonts:
-  * about 10 pt (about the same as fontsize of text in paper/poster/presentation)
-  * no bold or italic (unless there is an explicit reason)
+  * About 10 pt (about the same as fontsize of text in paper/poster/presentation)
+  * No bold or italic (unless there is an explicit reason)
 * Line widths:
-  * figure axes: 1pt 
-  * plot: 1pt
-* tick marks:
-  * point inward on all sides of plot
+  * Figure axes: 1pt 
+  * Plot: 1pt
+* Tick marks:
+  * Point inward on all sides of plot, use at least 3 major ticks per axis, and about 5 minor ticks between major ticks
 * Log-log plots:
   * Make decades equal on x and y axes whenever possible
 
