@@ -24,7 +24,9 @@
   * Figure axes: 1pt 
   * Plot: 1pt
 * Tick marks:
-  * Point inward on all sides of plot, use at least 3 major ticks per axis, and about 5 minor ticks between major ticks
+  * Point inward on all sides of plot, use at least 3 major ticks per axis, and about 5 minor ticks between major ticks.
+  * Box around plot, i.e., axis on all four sides. 
+  * Background of plot should be clear, no grid (unless there is a good reason for marking specific things in the background).
 * Log-log plots:
   * Make decades equal on x and y axes whenever possible
 
@@ -92,3 +94,4 @@ savefig.bbox : tight
 savefig.pad_inches : 0.05
 
 ```
+All settings and the default values can be found here: https://matplotlib.org/stable/users/explain/customizing.html#the-matplotlibrc-file
