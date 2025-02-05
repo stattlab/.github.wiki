@@ -31,3 +31,62 @@
 
 https://matplotlib.org/stable/users/explain/customizing.html
 
+
+Define standard style in matplotlib by putting your default settings into a style file, for example `stattlab.mplstyle`, which then can be imported into any scripts by
+```
+import matplotlib.pyplot as plt
+plt.style.use(['./path-to/stattlab.mplstyle'])
+``` 
+
+`stattlab.mplstyle` file content: 
+```
+### LINES
+lines.linewidth : 1
+lines.markersize : 3
+
+### FONT
+font.family : sans-serif
+font.size : 10
+font.sans-serif :  Arial
+text.usetex : False
+mathtext.fontset : cm
+
+### AXES
+axes.linewidth : 1
+axes.labelsize : 10
+axes.labelpad : 2
+axes.formatter.limits: -3,4
+# red, blue, green, orange, purple, pink, gold, grey, black
+axes.prop_cycle : cycler(color=['cc0000','0000cc','009900','ff8000','6f00ff','e500e5','e5c100','858585','000000'])
+
+## TICKS
+xtick.top : True
+xtick.bottom : True
+xtick.labelsize : 9
+xtick.minor.visible : True
+xtick.direction : in
+
+ytick.left : True
+ytick.right : True
+ytick.labelsize : 9
+ytick.minor.visible : True
+ytick.direction : in
+
+## LEGEND
+legend.frameon : False
+legend.fontsize : 10
+legend.handletextpad : 0.2
+legend.handlelength : 1.8
+legend.columnspacing : 1
+legend.labelspacing : 0.3
+legend.borderpad : 0.2
+
+## FIGURE
+figure.figsize : 3.25, 2.0
+figure.autolayout: True
+
+## SAVING FIGURES
+savefig.bbox : tight
+savefig.pad_inches : 0.05
+
+```
