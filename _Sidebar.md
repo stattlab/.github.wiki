@@ -28,6 +28,7 @@
     - [SLLOD equations of motion](SLLOD-equations-of-motion)
     - [Preventing Explosions](Preventing-explosions)
     - [Thermostats](Thermostats)
+    - [Diffusion Constant]( Diffusion-constant)
 
 
 - ## Simulations 
