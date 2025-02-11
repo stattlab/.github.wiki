@@ -1,4 +1,4 @@
-Outline : 
+Outline draft : 
 
 1. Run Simulation and measure mean squared displacement : code - For best accuracy, reccomended to run 4-5 replicas to get mean values of D(t).
 2. Calculate Rg^2 for each replica. Calculate average Rg^2, then use its square root to find values of Rg. Calculation of errors like standard error and standard deviation suggested.
