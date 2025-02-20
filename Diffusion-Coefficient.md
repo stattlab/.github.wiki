@@ -1,5 +1,7 @@
-Outline draft : 
+Diffusion coefficient calculation:
 
+In order to calculate Diffusion coefficients from simulations of polymer solutions or melts, it is advisable to get 5 replicas of the simulation for better statistics.
+Diffusion coefficients in general are derived from the derivative of mean squared displacement, by fitting a line in a region with plateau for D(t)
 1. Run Simulation and measure mean squared displacement : code - For best accuracy, reccomended to run 4-5 replicas to get mean values of D(t).
 2. Calculate Rg^2 for each replica. Calculate average Rg^2, then use its square root to find values of Rg. Calculation of errors like standard error and standard deviation suggested.
 3. Calculate from msd data the gradient of msd with respect to time.
