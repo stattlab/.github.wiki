@@ -23,25 +23,9 @@ Then, when you execute `conda env list` it will show all availabe ones. Then sim
 A quick cheat sheet for common commands can be found [here](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf)
 
 As a first time user of the campus cluster, a virtual environment is required to access the majority of python and conda functionality, while maintaining reproducibility. To approach this problem, there are three primary avenues listed in order of ease:
-1. Use one of the conda environments Antonia made
+1. Use one of the conda environments Antonia made (see above)
 2. Clone (and modify) one of Antonia's conda environments
 3. Create your own conda environment from scratch
-
-## 1. Antonia's Shared Conda Environments
-
-These environments come pre-loaded with all of the packages necessary to run hoomd, BUT NOT HOOMD ITSELF.
-
-The most recent version of the environment is available in the projects folder, by calling:
-```bash
-module load anaconda3/2024.06-Jun
-conda activate /projects/statt/software/conda/hoomd4.9.1 
-```
-
-Previously, a similar, but older environment can be activated by calling:
-```bash
-module load anaconda3/2024.06-Jun
-conda activate /projects/statt/software/conda/hoomd
-```
 
 ## 2. Clone (and Modify) one of Antonia's conda environments
 
@@ -57,14 +41,36 @@ The following code snippet creates and activates an environment. The environment
 
 However, note that environments created in this way will be in the home directory, which generally only has enough space for one environment. See the section below on creating conda environments in the project folder. 
 
-Note: Check for new conda versions (`module avail`)
+Note: Check for new conda and cuda versions (`module avail`)
 
 ```bash
-module load anaconda/2022-May/3
+module load anaconda3/2024.10
+module load cuda/12.6
 init bash
 conda create --name <environment_name_here>
 conda activate <environment_name_here>
+
+conda install conda install pybind11 eigen scipy numpy 
+conda install -c conda-forge gsd freud signac signac-flow 
+
+# only needed if you start from scatch, if not got to the source folder and do a "git pull" to update
+git clone --recursive https://github.com/glotzerlab/hoomd-blue.git 
+cd hoomd-blue 
+git checkout v<version-number-here>
+
+#if you have compiled before, do a "rm -rf build/*" to remove old files, especially if experiencing issues
+cmake -B build/ -S .  -DBUILD_HPMC=OFF -DBUILD_METAL=OFF -DENABLE_GPU=ON -DENABLE_MPI=OFF  
+(potentially needed: git submodule update --init) 
+
+cd build/
+make -j4 
+make install 
+
 ```
+
+To add azplugins, also execute: 
+
+TODO
 
 # General Conda Instructions
 
