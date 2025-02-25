@@ -1,18 +1,22 @@
-# Using HOOMD-BLUE with pre-compiled module in shared project folder 
+# Using HOOMD-BLUE with pre-compiled conda environments in shared project folder 
 
-Antonia has made a couple of hoomd and azplugins modules that are pre-compiled on the cluster. If your project does not require major changes to Hoomd's fundamental operation, consider using these modules. If modules are still confusing, [see this previous page](https://github.com/stattlab/.github/wiki/Campus-Cluster). To view these modules, use:
+Antonia has made a couple of hoomd and azplugins conda environments that are pre-compiled on the cluster. If your project does not require major changes to Hoomd's fundamental operation, consider using these. [See this previous page](https://github.com/stattlab/.github/wiki/Campus-Cluster) for general information. To view these conda environments, you need to add the path to your conda. 
+
+```bash 
+module activate anaconda3/2024.10
+```
+Then edit your `~./condarc` file and add this path under `envs_dirs`: 
 
 ```bash
-module use --append /projects/statt/modulefiles 
-# I recommend putting this^ line in your .bashrc because I forget it all the time
-module avail
+envs_dirs:
+  - /projects/illinois/eng/matse/statt/software/conda
 ```
-
-If you'd like to use the module with the latest installation of hoomd, use this:
+Then, when you execute `conda env list` it will show all availabe ones. Then simply activate with
 
 ```bash
-module load hoomd/4.9.1
+ conda activate /projects/illinois/eng/matse/statt/software/conda/hoomd-5.0.1
 ```
+ 
 
 # Setting up a Python Environment
 
