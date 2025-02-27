@@ -23,9 +23,6 @@ The calculation follows these key steps:
    - Compute the plateau average and standard error.
 5. **Calculate the relaxation time**:
   τ = Rg²/D
----
-
-## **Code Snippet: Calculating Diffusion Coefficient and Relaxation Time**
 
 ```python
 import numpy as np
