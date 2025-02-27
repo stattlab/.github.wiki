@@ -50,5 +50,5 @@ sim.operations.updaters.append(dpd_updater)
 sim.run(push_off_steps)
 ```
 
-One can tune using the updater the method speed. Fast push-off methods which is a common approach for initialization can be applied by reducing the *push_off_steps* parameter.
+One can tune using the updater the method speed. Fast push-off methods which is a common approach for initialization can be applied by reducing the **push_off_steps** parameter.
 By using a large number of steps you automatically switch to the Slow push-off method.
