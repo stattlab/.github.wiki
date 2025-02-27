@@ -1,10 +1,11 @@
-# **Measuring Diffusion Coefficient and Relaxation Time**
+## **Measuring Diffusion Coefficient and Relaxation Time**
 
 To characterize polymer chain dynamics in solution or melt simulations, we compute:
 - **Diffusion Coefficient (D):** Derived from the **mean squared displacement (MSD)** of the polymer center of mass (COM).
 - **Relaxation Time (τ_relax):** Defined as **τ_relax = Rg² / D**, where Rg is the **radius of gyration**.
 
-## **Methodology**
+### **Methodology**
+
 The calculation follows these key steps:
 
 1. **Run multiple simulation replicas** (recommended: 4-5) for better statistical accuracy.
