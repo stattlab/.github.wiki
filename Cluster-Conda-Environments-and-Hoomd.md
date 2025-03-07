@@ -1,3 +1,25 @@
+# HOOMD-Blue precomiled from conda forge
+If you just want to use generic pre-compiled hoomd of a specific version, you can do:
+
+```bash 
+module load anaconda3/2024.10
+conda create -n <environment-name> # or you can use -p <environment-path>
+conda activate <environment-name>
+conda install hoomd=5.1.0
+```
+to install hoomd into your own conda environment. This will ONLY be a cpu version, as selecting a GPU version prompts conda to try to install cuda, which doesn't work (currently). You can force a GPU installation by doing this instead:
+```bash 
+export CONDA_OVERRIDE_CUDA="12.6" 
+conda install "hoomd=5.1.0=*gpu*" "cuda-version=12.6" 
+```
+Not all versions are available in all combinations. But this way it is very easy and quick to get a default pre-compiled hoomd in your own enivironment. When running simulations, you MUST do
+```bash 
+module load cuda/12.6
+conda activate <environment-name>
+# submit your jobs 
+sbatch submit.sh 
+```
+
 # Using HOOMD-BLUE with pre-compiled conda environments in shared project folder 
 
 Antonia has made a couple of hoomd and azplugins conda environments that are pre-compiled on the cluster. If your project does not require major changes to Hoomd's fundamental operation, consider using these. [See this previous page](https://github.com/stattlab/.github/wiki/Campus-Cluster) for general information. To view these conda environments, you need to add the path to your conda. 
@@ -11,14 +33,34 @@ Then edit your `~./condarc` file and add this path under `envs_dirs`:
 envs_dirs:
   - /projects/illinois/eng/matse/statt/software/conda
 ```
-Then, when you execute `conda env list` it will show all availabe ones. Then simply activate with
+Then, when you execute `conda env list` it will show all available ones. Then simply activate with
 
 ```bash
  conda activate /projects/illinois/eng/matse/statt/software/conda/hoomd-5.0.1
 ```
- 
+The downside of this is that as soon as *anyone* is installing anything into any of these, the permissions break in an unfixable way. 
 
-# Setting up a Python Environment
+# Using modules 
+
+A few modules for hoomd are also installed. To get started, you need to first create your conda environment
+```bash 
+module load anaconda3/2024.10
+conda create -n <environment-name> # or you can use -p <environment-path>
+
+module use /projects/illinois/eng/matse/statt/software/modules # this can be added to your ~/.bashrc 
+module load hoomd/5.1.0 
+conda activate <environment-name>  
+``` 
+
+Then you can use your environment to run jobs as usual: 
+```bash 
+module load hoomd/5.1.0 
+conda activate <environment-name>  
+sbatch submit.sh 
+``` 
+Note that there sometimes might be a funny dependency on which order you load the module and activate the conda environment, you can test and check by executing `whereis python` - that should include the conda environmemt path at the second spot, and NOT `/sw/apps/anaconda3/2024.10/bin/python`. This can be fixed by simply activating the base conda environment, and then reactivating the actual environment. 
+
+# Setting up your own Conda Environment
 
 A quick cheat sheet for common commands can be found [here](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf)
 
