@@ -38,7 +38,7 @@
     - [Restartable-Simulations](Restartable-Simulations)
     - [Martini-Force-Field](Martini-Force-Field)
     - [Perform-Simulations-with-Linear-Shear](Perform-Simulations-with-Linear-Shear)
-    - [Diffusion-Coefficient-&-Relaxation-Time](Diffusion-Coefficient-&-Relaxation-Time)
+    - [Diffusion Coefficient & Relaxation Time](Diffusion-Coefficient-&-Relaxation-Time)
     - [Run-MC-Simulations](Run-MC-Simulations)
 </details>
 
