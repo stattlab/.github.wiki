@@ -3,13 +3,16 @@
 To characterize polymer chain dynamics in solution or melt simulations, we compute:
 - **Diffusion Coefficient (D):** Derived from the **mean squared displacement (MSD)** of the polymer center of mass (COM).
 - **Relaxation Time (τ_relax):** Defined as **τ_relax = Rg² / D**, where Rg is the **radius of gyration**.
+- **There is also the colloquium definition for the relaxation time, stating that it is the time needed for a chain to diffuse each own size $$R_g^2$$ in the msd curve of the melt.
+
 
 ### **Methodology**
 
 The calculation follows these key steps:
 
 1. **Run multiple simulation replicas** (recommended: 4-5) for better statistical accuracy.
-2. **Compute the radius of gyration (Rg) over time:**
+2. **Compute the radius of gyration (Rg) over time - look also here [Radius of Gyration calculation](Radius-of-Gyration-calculation)
+:**
    - Unwrap polymer coordinates.
    - Compute the polymer center of mass (COM).
    - Calculate Rg² and Rg for each frame.
