@@ -1,4 +1,3 @@
-# Installing HOOMD-blue 5.1.0 with azplugins 1.1.0 on CampusCluster
 
 This page explains the step-by-step process to set up HOOMD-blue (version 5.1.0) along with azplugins (version 1.1.0) on CampusCluster. We use a dedicated Conda environment, load the necessary modules (CUDA, etc.), install dependencies from conda-forge, and build the software using Ninja.  
 
