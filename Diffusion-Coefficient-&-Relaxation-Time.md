@@ -11,12 +11,12 @@ To characterize polymer chain dynamics in solution or melt simulations, we compu
 The calculation follows these key steps:
 
 1. **Run multiple simulation replicas** (recommended: 4-5) for better statistical accuracy.
-2. **Compute the radius of gyration (Rg) over time - look also here [Radius of Gyration calculation](Radius-of-Gyration-calculation)
+2. **Compute the radius of gyration (Rg) over time - look also here [Radius of Gyration](Radius-of-Gyration)
 :**
    - Unwrap polymer coordinates.
    - Compute the polymer center of mass (COM).
    - Calculate Rg² and Rg for each frame.
-3. **Compute the mean squared displacement (MSD) of polymer COM:**
+3. **Compute the mean squared displacement (MSD) of polymer COM- look also here [Mean Squared Displacement](Mean-Squared-Displacement):**
    - Extract polymer COM trajectory.
    - Calculate MSD as ⟨(r(t) - r(0))²⟩ over time.
    - Differentiate MSD to obtain the diffusion coefficient **D(t)**.
