@@ -1,16 +1,12 @@
 
 This page explains the step-by-step process to set up HOOMD-blue (version 5.1.0) along with azplugins (version 1.1.0) on CampusCluster. We use a dedicated Conda environment, load the necessary modules (CUDA, etc.), install dependencies from conda-forge, and build the software using Ninja.  
 
-> **Note:**  
-> HOOMD-blue and azplugins were built against a NumPy version below 2 (e.g., 1.24) to ensure compatibility.  
-> Make sure to adjust paths or module names if your system configuration changes.
-
 ---
 
 ## Table of Contents
 
 - Step 1: Create and Activate a Conda Environment
-- Step 2: Load the CUDA Module
+- Step 2: Load the CUDA Module and Anaconda3
 - Step 3: Install Additional Dependencies
 - Step 4: Build and Install HOOMD-blue 5.1.0
 - Step 5: Build and Install azplugins 1.1.0
@@ -22,10 +18,10 @@ This page explains the step-by-step process to set up HOOMD-blue (version 5.1.0)
 
 ## Step 1: Create and Activate a Conda Environment
 
-Create a new Conda environment with Python 3.9 and pin NumPy to a version below 2 (e.g., 1.24) to ensure compatibility with the HOOMD and azplugins binaries.
+Start by creating a new Conda environment, use tha anaconda3/2024.10 as the original python and pin NumPy to a version below 2 (e.g., 1.24) to ensure compatibility with the HOOMD and azplugins binaries.
 
 ```bash
-conda create -n hoomd_env python=3.9 "numpy<2" -c conda-forge -y
+conda create -n hoomd_env python -c conda-forge 
 conda activate hoomd_env
 ```
 
@@ -37,6 +33,7 @@ On CampusCluster, load the appropriate CUDA module. For example:
 
 ```bash
 module load cuda/12.6
+module load anaconda3/2024.10
 ```
 
 Make sure `nvcc` is in your PATH:
@@ -70,15 +67,8 @@ conda install -c conda-forge eigen pybind11 ovito gsd freud ninja -y
 2. **Create a Build Directory and Configure with CMake (Using Ninja):**
 
    ```bash
-   mkdir build && cd build
-   cmake -G Ninja \
-     -DCMAKE_INSTALL_PREFIX=$CONDA_PREFIX \
-     -DPYTHON_EXECUTABLE="$(which python)" \
-     -DENABLE_GPU=ON \
-     -DCMAKE_CUDA_COMPILER="$(which nvcc)" \
-     -DENABLE_HPMC=OFF \
-     -DENABLE_METAL=OFF \
-     ..
+   cmake -B build -S . -GNinja -DENABLE_GPU=ON -DENABLE_HPMC=OFF -DENABLE_METAL=OFF
+   cd build
    ```
 
 3. **Build and Install Using Ninja:**
@@ -101,24 +91,12 @@ conda install -c conda-forge eigen pybind11 ovito gsd freud ninja -y
    git checkout v1.1.0
    ```
 
-2. **Create a Build Directory and Configure with CMake (Using Ninja):**
+2. **Create a Build Directory and Configure with CMake :**
 
    ```bash
-   mkdir build && cd build
-   cmake -G Ninja \
-         -DHOOMD_BASE_DIR="$CONDA_PREFIX" \
-         -DPYTHON_EXECUTABLE="$(which python)" \
-         -DCMAKE_INSTALL_PREFIX="$CONDA_PREFIX" \
-         -DENABLE_GPU=ON \
-         -DCMAKE_CUDA_COMPILER="$(which nvcc)" \
-         ..
-   ```
-
-3. **Build and Install Using Ninja:**
-
-   ```
-   ninja
-   ninja install
+   cmake -B build/azplugins -S azplugins
+   cmake --build build/azplugins
+   cmake --install build/azplugins
    ```
 
 ---
