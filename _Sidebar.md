@@ -58,6 +58,7 @@
 - [CMake](CMake)
 - [Install-HOOMD-blue](Install-HOOMD-blue)
 - [Install-LAMMPS](Install-LAMMPS)
+- [HOOMD‐5.1.0 & Azplugins‐1.1.0](HOOMD‐5.1.0-&-Azplugins‐1.1.0)
 </details>
 
 <details>
