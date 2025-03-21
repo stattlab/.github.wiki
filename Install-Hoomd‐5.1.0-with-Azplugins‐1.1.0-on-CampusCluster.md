@@ -57,25 +57,25 @@ conda install -c conda-forge eigen pybind11 ovito gsd freud ninja -y
 
 1. **Clone the Repository and Initialize Submodules:**
 
-   ```bash
-   git clone --branch v5.1.0 https://github.com/glotzerlab/hoomd-blue.git hoomd-blue-5.1.0
-   cd hoomd-blue-5.1.0
-   git submodule update --init
-   ```
+```bash
+git clone --branch v5.1.0 https://github.com/glotzerlab/hoomd-blue.git hoomd-blue-5.1.0
+cd hoomd-blue-5.1.0
+git submodule update --init
+```
 
 2. **Create a Build Directory and Configure with CMake (Using Ninja):**
 
-   ```bash
-   cmake -B build -S . -GNinja -DENABLE_GPU=ON -DENABLE_HPMC=OFF -DENABLE_METAL=OFF
-   cd build
-   ```
+```bash
+cmake -B build -S . -GNinja -DENABLE_GPU=ON -DENABLE_HPMC=OFF -DENABLE_METAL=OFF
+cd build
+```
 
 3. **Build and Install Using Ninja:**
 
-   ```
-   ninja
-   ninja install
-   ```
+```
+ninja
+ninja install
+```
 
 ---
 
@@ -83,20 +83,20 @@ conda install -c conda-forge eigen pybind11 ovito gsd freud ninja -y
 
 1. **Clone and Checkout the Correct Version:**
 
-   ```bash
-   cd ../..
-   git clone https://github.com/mphowardlab/azplugins.git
-   cd azplugins
-   git checkout v1.1.0
-   ```
+```bash
+cd ../..
+git clone https://github.com/mphowardlab/azplugins.git
+cd azplugins
+git checkout v1.1.0
+```
 
 2. **Create a Build Directory and Configure with CMake :**
 
-   ```bash
-   cmake -B build/azplugins -S azplugins
-   cmake --build build/azplugins
-   cmake --install build/azplugins
-   ```
+```bash
+cmake -B build/azplugins -S azplugins
+cmake --build build/azplugins
+cmake --install build/azplugins
+```
 
 ---
 
@@ -121,18 +121,18 @@ You should see the HOOMD version (e.g., "5.1.0") and a confirmation that `hoomd.
 
   
 - **Environment Verification:**  
-  Always verify your environment variables:
-  ```bash
-  echo $CONDA_PREFIX
-  which python
-  which nvcc
-  ```
+Always verify your environment variables:
+```bash
+echo $CONDA_PREFIX
+which python
+which nvcc
+```
   
 - **CMake Verbosity:**  
-  Increase verbosity if configuration hangs:
-  ```bash
-  cmake -G Ninja ... -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON ..
-  ```
+Increase verbosity if configuration hangs:
+```bash
+cmake -G Ninja ... -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON ..
+```
 
 ---
 
