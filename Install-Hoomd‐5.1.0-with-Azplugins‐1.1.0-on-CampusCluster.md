@@ -18,8 +18,7 @@ This page explains the step-by-step process to set up HOOMD-blue (version 5.1.0)
 
 ## Step 1: Create and Activate a Conda Environment
 
-Start by creating a new Conda environment, use tha anaconda3/2024.10 as the original python and pin NumPy to a version below 2 (e.g., 1.24) to ensure compatibility with the HOOMD and azplugins binaries.
-
+Start by creating a new Conda environment, use tha anaconda3/2024.10 as the original python.
 ```bash
 conda create -n hoomd_env python -c conda-forge 
 conda activate hoomd_env
