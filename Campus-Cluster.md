@@ -71,8 +71,7 @@ Then, make it executable with `chmod +x touch_old_files.sh` and run it with
 Your two options are `rsync` or `scp`. (Brandon recommends rsync)
 Both commands can transfer to and from the cluster, and are usually called from the device that is connected to the cluster, not the cluster itself. The reason is that you need a static ip address or hostname, which laptops usually do not have. All PCs in the lab do have a static ip and hostname.
 
-See also this help page for [storage, transfer, and
-data.](https://campuscluster.illinois.edu/resources/docs/storage-and-data-guide/)
+See also this help page for [storage, transfer, and data.](https://campuscluster.illinois.edu/resources/docs/storage-and-data-guide/)
 
 ### rsync
 
@@ -91,6 +90,9 @@ Notable options:
 * -i: information: Provides more detailed information about what it is changing
 * -n: dry-run: does NOT do the transfer, but gives you information about what it would have done
 * -u: update: excludes files that exist at both source and destination, but are newer at the destination.`
+* -m:
+* --include
+* --exclude
 
 For -i option, refer to [this website](http://www.staroceans.org/e-book/understanding-the-output-of-rsync-itemize-changes.html) to understand the output.
 
