@@ -121,3 +121,97 @@ This input will run a WCA (i.e., LJ with cutoff 1.12246 shifted to zero at cutof
 ---
 
 Let me know if you want a version with images, links in buttons, or more CampusCluster-specific notes!
+
+
+---
+# LAMMPS on CampusCluster (with SLLOD Support)
+
+LAMMPS Installation on Illinois CampusCluster (with SLLOD Support)
+This guide summarizes the steps to install LAMMPS with SLLOD support on the Illinois CampusCluster. The instructions have been tested using:
+
+- **GCC 13.3.0**
+- **OpenMPI 5.0.1** (built with GCC 13.3.0)
+- **CMake** (version ≥3.31.6)
+
+---
+
+## Prerequisites
+
+Ensure that your environment has the following set up:
+
+- **Compiler:** GCC 13.3.0
+- **MPI:** OpenMPI 5.0.1
+- **Build System:** CMake (and optionally gmake)
+- (Optional) **Conda Environment:** Activate if needed
+
+---
+
+## Step 1: Load Environment and Modules
+
+Even if you prefer not to load modules inside your script, it’s important that your environment includes the proper paths for the compilers and MPI wrappers. For example:
+
+```bash
+module purge
+module load gcc/13.3.0
+module load openmpi/5.0.1-gcc-13.3.0
+module load cmake
+```
+
+---
+
+## Step 2: Clone the LAMMPS Repository
+
+Create a directory for your programs, clone the LAMMPS source, and enter the repository:
+
+```bash
+mkdir -p ~/Programs
+cd ~/Programs
+git clone https://github.com/lammps/lammps.git
+cd lammps
+```
+
+---
+
+## Step 3: Configure the Build with CMake
+
+Create a build directory, clear any existing cache (if necessary), and configure the build. This example enables the required packages including `USER-MISC` for SLLOD, and also sets the MPI compilers explicitly:
+
+```bash
+mkdir build
+cd build
+
+cmake ../cmake \
+  -DCMAKE_INSTALL_PREFIX="$HOME/Programs/lammps-19Sep2019" \
+  -DPKG_MOLECULE=yes \
+  -DPKG_OPT=yes \
+  -DPKG_USER-MISC=yes \
+  -DPKG_KSPACE=yes \
+  -DBUILD_MPI=yes \
+  -DCMAKE_C_COMPILER=mpicc \
+  -DCMAKE_CXX_COMPILER=mpicxx
+```
+
+---
+
+## Step 4: Build and Install LAMMPS
+
+Build the project using 8 cores (adjust `-j8` as needed) and install:
+
+```bash
+make -j8
+make install
+```
+
+---
+
+## Step 5: Verify the SLLOD Build
+
+Ensure that the SLLOD fix is available by checking the LAMMPS help output:
+
+```bash
+~/Programs/lammps-19Sep2019/bin/lmp -h | grep sllod
+```
+
+You should see an entry like `nvt/sllod` in the output, confirming that SLLOD support is enabled.
+
+---
