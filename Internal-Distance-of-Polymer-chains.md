@@ -135,12 +135,10 @@ if __name__ == "__main__":
 
 ## Additional Notes & References
 
-Various studies explore polymer chain conformation and scaling behavior in both coarse-grained and atomistic simulations. For ideal (or near-ideal) chain scaling or theoretical arguments, see, for example:
+Various studies explore polymer chain conformation and scaling behavior in simulations, and compare the obtained internal distance curve to some ideal chain theoretical Internal distance. For ideal (or near-ideal) chain scaling or theoretical arguments, see, for example:
 
 - (https://linkinghub.elsevier.com/retrieve/pii/S0009261411015508)
 
 - (https://onlinelibrary.wiley.com/doi/10.1002/mats.201500013)
 
 - (https://pubs.aip.org/jcp/article/150/9/091101/76067)
-
-These references give additional background on the theoretical and computational approaches used to analyze and interpret internal chain structure in polymer simulations.
