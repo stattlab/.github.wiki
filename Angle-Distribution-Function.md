@@ -10,16 +10,26 @@ The scripts takes as arguments :
 This way, one can include, or exclude, as many frames in the calculation, or take for example 1 single frame and analyze ( at the end of the simulation).
 
 The calculation in steps has : 
+1. **Read the GSD File**  
+   - The script opens the GSD trajectory and determines the total number of frames.  
+   - It then reads the **bond data** (from the first frame) to identify where each polymer chain begins and ends.
 
-1. The script reads particle positions and their “image” flags from each frame in the GSD trajectory.
+2. **Identify Chains**  
+   - It looks for breaks where the second index of one bond is not the first index of the next bond; these breaks indicate new polymers.  
+   - The resulting chain boundaries are stored as a list of start/end indices for each linear chain.
+   - This simplistic chain identification only works for linear chains so be careful, if used with branched polymers for example it will fail.
 
-2. Positions are “unwrapped” by adding the box size multiplied by the image counts to get continuous coordinates.
+3. **Loop Over the Chosen Frames**  
+   - For each frame from `start_frame` to `end_frame`, the script loads the wrapped particle positions and the image flags.  
+   - It **unwraps** each position by adding the box size multiplied by the integer image count (assuming an orthorhombic box).
 
-3. For every triplet of consecutive particles j, j+1, j+2, it computes two vectors v1 and v2 (to the middle particle).
+4. **Compute Angles**  
+   - Within each chain, the script loops over triplets of **consecutive particles** \((j, j+1, j+2)\).  
+   - It forms two vectors \(\mathbf{v}_1\) and \(\mathbf{v}_2\), each connecting the middle particle to one of its neighbors, and calculates the angle in degrees between these vectors.
 
-4. The angle between v1 and v2 is computed and converted to degrees.
-
-5. All angles from all frames are collected into one array and plotted as a histogram.
+5. **Accumulate and Plot**  
+   - All angles (from all chains in all frames) are collected into a single list.  
+   - Finally, the script plots a histogram of these angles over the range 0-180 degrees
 
 ```python
 #!/usr/bin/env python3
