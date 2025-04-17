@@ -21,7 +21,6 @@ The calculation has the following steps :
 
 
 ```python
-#!/usr/bin/env python3
 
 import argparse
 import numpy as np
