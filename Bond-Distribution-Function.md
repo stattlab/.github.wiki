@@ -10,13 +10,19 @@ The calculation has the following steps :
 
 1. The script reads the GSD trajectory and unpacks particle positions into continuous coordinates by adding the box size times the “image” flags.
 
-2. It retrieves the bonded particle pairs from the file and computes the distance between each bonded pair.
+2. It splits the particles into chains and retrieves the bonded particle pairs, then it computes the distance between each bonded pair.
 
 3. These distances are collected into a histogram, then normalized to create a probability distribution.
 
-4. Additional normalization is done by dividing by the volume of spherical shells around each bin to account for geometry.
+4. All bond lengths from all frames are collected into a single array. These are binned into a histogram **without** normalizing the counts (raw counts are plotted).
 
-5. The resulting normalized bond distribution is averaged over all frames and then plotted as a histogram.
+
+5. The final histogram of bond lengths (x-axis) vs. count (y-axis) is displayed as a bar plot
+
+
+
+
+
 
 
 
@@ -28,7 +34,7 @@ import gsd.hoomd
 import matplotlib.pyplot as plt
 
 def main():
-    parser = argparse.ArgumentParser(description="Compute bond distribution function from GSD.")
+    parser = argparse.ArgumentParser(description="Compute bond length distribution for multiple linear chains.")
     parser.add_argument("-i", "--input", required=True, help="Input GSD file")
     parser.add_argument("-s", "--start_frame", type=int, default=0, help="First frame to process")
     parser.add_argument("-e", "--end_frame",   type=int, default=-1, help="Last frame to process (-1 = last)")
@@ -37,43 +43,56 @@ def main():
     with gsd.hoomd.open(args.input, 'r') as traj:
         nframes = len(traj)
         end_frame = nframes - 1 if args.end_frame < 0 else args.end_frame
-        bond_dist_avg_hist = []
-        num_bins = 100
 
+        #identify the chains from bonds list and split the particles array into chains
+        first_frame = traj[0]
+        bonds = first_frame.bonds.group  # shape (N_bonds, 2)
+        idx_sorted = np.lexsort((bonds[:, 1], bonds[:, 0]))
+        bonds_sorted = bonds[idx_sorted]
+
+        if len(bonds_sorted) > 1:
+            breaks = np.where(bonds_sorted[:-1, 1] != bonds_sorted[1:, 0])[0] + 1
+            polymer_delimiters = bonds_sorted[breaks, 0]
+        else:
+            polymer_delimiters = np.array([])
+
+        N_part = len(first_frame.particles.position)
+        chain_starts = [0] + polymer_delimiters.tolist() + [N_part]
+
+        #collect all bond lengths across frames
+        all_bond_lengths = []
         for frame_idx in range(args.start_frame, end_frame + 1):
             frame = traj[frame_idx]
-            box = frame.configuration.box
-            Lx, Ly, Lz = box[:3]
+            Lx, Ly, Lz = frame.configuration.box[:3]
             pos_wrapped = frame.particles.position
             img_flags   = frame.particles.image
             pos_unwrapped = pos_wrapped + img_flags * np.array([Lx, Ly, Lz])
 
-            bonds = frame.bonds.group  # shape (Nbonds, 2)
-            bond_vecs = pos_unwrapped[bonds[:,1]] - pos_unwrapped[bonds[:,0]]
-            bond_distances = np.linalg.norm(bond_vecs, axis=1)
+            # For each chain, measure consecutive pairs j..(j+1)
+            for i in range(len(chain_starts) - 1):
+                start_idx = chain_starts[i]
+                end_idx   = chain_starts[i+1]
+                for j in range(start_idx, end_idx - 1):
+                    bond_vec = pos_unwrapped[j+1] - pos_unwrapped[j]
+                    bond_dist = np.linalg.norm(bond_vec)
+                    all_bond_lengths.append(bond_dist)
 
-            bond_dist_hist, bin_edges = np.histogram(bond_distances, bins=num_bins)
-            bond_dist_hist = bond_dist_hist / bond_dist_hist.sum()
-            bin_centers = 0.5 * (bin_edges[:-1] + bin_edges[1:])
+        #build a histogram of counts, no normalization
+        num_bins = 100
+        hist, bin_edges = np.histogram(all_bond_lengths, bins=num_bins)
 
-            # Shell volume normalization
-            shell_vols = (4.0 * np.pi / 3.0) * (bin_edges[1:]**3 - bin_edges[:-1]**3)
-            bond_dist_avg_hist.append(bond_dist_hist / shell_vols)
+        #plot histogram as a bar chart - you can use plot or hist as well.
+        bin_centers = 0.5 * (bin_edges[:-1] + bin_edges[1:])
+        width = bin_edges[1] - bin_edges[0]
 
-        bond_dist_avg_hist = np.array(bond_dist_avg_hist)
-        bond_dist_avg_hist = np.mean(bond_dist_avg_hist, axis=0)
-
-        # Plot as a histogram using bin_centers as "data" and bond_dist_avg_hist as weights
-        plt.hist(bin_centers, bins=bin_edges, weights=bond_dist_avg_hist,
-                 edgecolor='black', alpha=0.7, label="Bond Distribution")
-
+        plt.bar(bin_centers, hist, width=width, edgecolor='black', alpha=0.7)
         plt.xlabel("Distance")
-        plt.ylabel("Frequency")
-        plt.title("Bond Distribution Function")
-        plt.legend()
+        plt.ylabel("Counts")
+        plt.title("Bond Length Distribution (Raw Counts)")
         plt.tight_layout()
         plt.show()
 
 if __name__ == "__main__":
     main()
+
 ```
