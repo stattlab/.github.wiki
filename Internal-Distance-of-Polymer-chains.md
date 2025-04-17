@@ -1,12 +1,12 @@
 # Computing RMS Internal Distances in a Single Frame
 
-This guide shows a **minimal** example of how to compute and plot the root mean square (RMS) internal distances for a linear polymer chain using **HOOMD GSD** data.
+This guide shows an example of how to compute and plot the root mean square (RMS) internal distances for a linear polymer chain using gsd data.
 
-This metric is often used:
+This metric is used:
 - to examine the internal structure of the chain at different length scales,  
 - and to validate that a chain has reached equilibrium (by comparing to expected behavior or monitoring changes over time).
 
-For a subchain separation \(s\), **all possible** pairs of monomers separated by \(s\) bonds are used in the calculation, ensuring maximum statistics.
+For a subchain separation \(s\), **all possible** pairs of monomers separated by \(s\) bonds are used in the calculation.
 
 ---
 
