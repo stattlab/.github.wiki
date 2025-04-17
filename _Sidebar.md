@@ -28,9 +28,11 @@
     - [SLLOD equations of motion](SLLOD-equations-of-motion)
     - [Preventing Explosions](Preventing-explosions)
     - [Thermostats](Thermostats)
-    - [Diffusion Coefficient & Relaxation Time]( Diffusion-Coefficient-&-Relaxation-Time)
-    - [Internal Distance of Polymer chains]( Internal-Distance-of-Polymer-chains)
-    - [Angle Distribution Function] (Angle-Distribution-Function)
+    - [Diffusion Coefficient & Relaxation Time](Diffusion-Coefficient-&-Relaxation-Time)
+    - [Internal Distance of Polymer chains](Internal-Distance-of-Polymer-chains)
+    - [Angle Distribution Function](Angle-Distribution-Function)
+
+
 
 
 - ## Simulations 
