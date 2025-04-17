@@ -12,7 +12,7 @@ This way, one can include, or exclude, as many frames in the calculation, or tak
 The calculation in steps has : 
 1. **Read the GSD File**  
    - The script opens the GSD trajectory and determines the total number of frames.  
-   - It then reads the **bond data** (from the first frame) to identify where each polymer chain begins and ends.
+   - It reads the **bond data** in the first frame to identify where each polymer chain begins and ends.
 
 2. **Identify Chains**  
    - It looks for breaks where the second index of one bond is not the first index of the next bond; these breaks indicate new polymers.  
@@ -25,11 +25,11 @@ The calculation in steps has :
 
 4. **Compute Angles**  
    - Within each chain, the script loops over triplets of **consecutive particles** \((j, j+1, j+2)\).  
-   - It forms two vectors \(\mathbf{v}_1\) and \(\mathbf{v}_2\), each connecting the middle particle to one of its neighbors, and calculates the angle in degrees between these vectors.
+   - It forms two vectors, each connecting the middle particle to one of its neighbors, and calculates the angle in degrees between these vectors.
 
 5. **Accumulate and Plot**  
    - All angles (from all chains in all frames) are collected into a single list.  
-   - Finally, the script plots a histogram of these angles over the range 0-180 degrees
+   - Finally, the script plots a histogram.
 
 ```python
 #!/usr/bin/env python3
