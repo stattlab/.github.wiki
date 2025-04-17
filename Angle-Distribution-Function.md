@@ -1,0 +1,58 @@
+# Compute the Angle Distribution function
+---
+
+In this page, a simple calculation of the angle distribution function is described.
+The scripts takes as arguments : 
+- input file
+- start frame : the first frame of the gsd file to be considered
+- end frame : the last frame of the gsd file that we want to analyze
+
+This way, one can include, or exclude, as many frames in the calculation, or take for example 1 single frame and analyze ( at the end of the simulation).
+
+```python
+import argparse
+import numpy as np
+import gsd.hoomd
+import matplotlib.pyplot as plt
+
+def angle_between(v1, v2):
+    norm1 = np.linalg.norm(v1)
+    norm2 = np.linalg.norm(v2)
+    dot_val = np.dot(v1 / norm1, v2 / norm2)
+    return np.degrees(np.arccos(np.clip(dot_val, -1.0, 1.0)))
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("-i", "--input", required=True)
+    parser.add_argument("-s", "--start_frame", type=int, default=0)
+    parser.add_argument("-e", "--end_frame", type=int, default=-1)
+    args = parser.parse_args()
+
+    with gsd.hoomd.open(args.input, 'r') as traj:
+        nframes = len(traj)
+        end_frame = nframes - 1 if args.end_frame < 0 else args.end_frame
+
+        all_angles = []
+        for frame_idx in range(args.start_frame, end_frame + 1):
+            frame = traj[frame_idx]
+            box   = frame.configuration.box[:3]
+            pos   = frame.particles.position
+            img   = frame.particles.image
+            pos_unwrapped = pos + img * box
+
+            for j in range(len(pos_unwrapped) - 2):
+                v1 = pos_unwrapped[j]   - pos_unwrapped[j+1]
+                v2 = pos_unwrapped[j+2] - pos_unwrapped[j+1]
+                all_angles.append(angle_between(v1, v2))
+
+    plt.hist(all_angles, bins=180, range=(0, 180), edgecolor='black')
+    plt.xlabel("Angle (degrees)")
+    plt.ylabel("Frequency")
+    plt.title("Angle Distribution Histogram")
+    plt.show()
+
+if __name__ == "__main__":
+    main()
+
+```
+
