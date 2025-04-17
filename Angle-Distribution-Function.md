@@ -3,7 +3,7 @@
 
 In this page, a simple calculation of the angle distribution function is described.
 The scripts takes as arguments : 
-- input file
+- input : input file to analyze
 - start frame : the first frame of the gsd file to be considered
 - end frame : the last frame of the gsd file that we want to analyze
 
