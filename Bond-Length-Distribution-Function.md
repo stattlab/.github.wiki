@@ -1,4 +1,4 @@
-# Calculation of Bond Distribution Function
+# Calculation of Bond Length Distribution Function
 
 This page includes an example script to calculate the bond distribution function from a gsd file.
 It takes 3 arguments : 
