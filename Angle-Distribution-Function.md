@@ -9,6 +9,18 @@ The scripts takes as arguments :
 
 This way, one can include, or exclude, as many frames in the calculation, or take for example 1 single frame and analyze ( at the end of the simulation).
 
+The calculation in steps has : 
+
+1. The script reads particle positions and their “image” flags from each frame in the GSD trajectory.
+
+2. Positions are “unwrapped” by adding the box size multiplied by the image counts to get continuous coordinates.
+
+3. For every triplet of consecutive particles j, j+1, j+2, it computes two vectors v1 and v2 (to the middle particle).
+
+4. The angle between v1 and v2 is computed and converted to degrees.
+
+5. All angles from all frames are collected into one array and plotted as a histogram.
+
 ```python
 import argparse
 import numpy as np
