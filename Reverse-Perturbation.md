@@ -1,0 +1,159 @@
+<html><head></head><body><h1>Reverse Perturbation (RNEMD/RNES) — Field Guide</h1>
+<p>This page collects <strong>everything you actually need</strong> to set up and validate a reverse‑perturbation viscosity calculation in HOOMD.</p>
+<hr>
+<h2>1 Concept</h2>
+<p>RNEMD reverses the usual cause‑and‑effect of shear flow. Instead of <em>forcing a velocity gradient</em>, we <strong>impose a momentum flux</strong> by swapping $v_x$ components of particles in two slabs. The system responds by developing a velocity gradient $dv_x/dy$.  Viscosity follows directly:
+\[
+\eta = \frac{J_{xy}}{\partial v_x / \partial y}
+\]
+
+<h2>2 Minimal Algorithm (Müller‑Plathe&nbsp;1999)</h2>
+<ol>
+<li>
+<p>Split the box into $N_s$ slabs along $y$.</p>
+</li>
+<li>
+<p>Every $\tau$ steps (trigger), find the most&nbsp;+$v_x$ particle in slab&nbsp;A and the most&nbsp;–$v_x$ in slab&nbsp;B.</p>
+</li>
+<li>
+<p>Swap their $v_x$; record $\Delta p_x = 2 m v_x$.</p>
+</li>
+<li>
+<p>Time‑average the resulting $v_x(y)$ profile; fit the linear region.</p>
+</li>
+</ol>
+<hr>
+<h2>3 HOOMD&nbsp;Snippet</h2>
+<pre><code class="language-python">flow = hoomd.mpcd.update.ReverseNonequilibriumShearFlow(
+    trigger=hoomd.trigger.Periodic(100),  # τ
+    num_swaps=10,                         # n_swap
+    slab_width=1.0,                       # Δy of swap slabs
+    target_momentum=3.0                   # |Δpₓ| cap per swap
+)
+simulation.operations.updaters.append(flow)
+</code></pre>
+<p>The built‑in property <code inline="">flow.summed_exchanged_momentum</code> accumulates $\sum\Delta p_x$.</p>
+<hr>
+<h2>4 Parameters That Matter</h2>
+
+Option | Symbol | Typical Range | Role
+-- | -- | -- | --
+num_swaps | $n_\text{swap}$ | 1 – 10 | Controls signal‑to‑noise.
+target_momentum | $ | \Delta p_x | _\text{max}$
+slab_width | Δ$y$ | ~σ | Thick enough for local equilibration.
+Trigger period | $\tau$ | 50 – 200 steps | Let system relax between swaps.
+
+<hr>
+<h2>5 Setup &amp; Validation Checklist</h2>
+<ul>
+<li>
+<p><strong>Velocity field compute</strong> on before production; save one full 3 D profile to verify symmetry.</p>
+</li>
+<li>
+<p><strong>Box size</strong>: use $L_x=L_y\ge1.5,L_{\text{contour}}$; keep $L_z\approx15$–20.</p>
+</li>
+<li>
+<p><strong>Sorter &amp; bins</strong>: Retune if you change the box or particle density.</p>
+</li>
+<li>
+<p><strong>Baseline test</strong>: Pure MPCD solvent ($\rho!\approx!50$) should give $\eta!\approx!46$ (sim units).</p>
+</li>
+<li>
+<p><strong>Add polymers</strong> only after pure‑solvent validation; keep RNEMD parameters fixed or re‑tune.</p>
+</li>
+</ul>
+<hr>
+<h2>6 Common Pitfalls (Quickly)</h2>
+<ol>
+<li>
+<p><strong>Flux too large → non‑linear response.</strong></p>
+</li>
+<li>
+<p><strong>Swap slabs overlap</strong> when <code inline="">slab_width &gt; L_y/2</code>.</p>
+</li>
+<li>
+<p><strong>No thermostat</strong>: RNEMD adds heat; keep SRD or another thermostat active.</p>
+</li>
+</ol>
+
+"""Minimal RNEMD run skeleton (HOOMD‑blue v5.1.x)"""
+import hoomd
+import hoomd.mpcd
+import numpy as np
+
+# --------------------------- Simulation box --------------------------- #
+Lx = Ly = 200  # flow (x) & gradient (y) directions
+Lz = 15        # depth (z)
+
+device = hoomd.device.GPU()
+sim = hoomd.Simulation(device=device, seed=42)
+
+# ---------------------- Empty initial snapshot ----------------------- #
+snap = hoomd.Snapshot()
+if device.communicator.rank == 0:
+    snap.particles.N = 0
+    snap.configuration.box = [Lx, Ly, Lz, 0, 0, 0]
+
+sim.create_state_from_snapshot(snap)
+
+# -------------------- Insert MPCD solvent (ρ ≈ 50) ------------------ #
+if device.communicator.rank == 0:
+    vol = Lx * Ly * Lz
+    N = int(round(vol * 50))
+    snap = sim.state.get_snapshot()
+
+    snap.mpcd.types = ['S']
+    snap.mpcd.N = N
+
+    rng = np.random.default_rng(123)
+    snap.mpcd.position[:] = rng.uniform(
+        low=[-Lx/2, -Ly/2, -Lz/2],
+        high=[Lx/2,  Ly/2,  Lz/2],
+        size=(N, 3),
+    )
+    vel = rng.normal(0.0, 1.0, size=(N, 3))
+    vel -= vel.mean(axis=0)  # remove drift
+    snap.mpcd.velocity[:] = vel
+
+    sim.state.set_snapshot(snap)
+
+# ------------------------ MPCD integrator ---------------------------- #
+stream = hoomd.mpcd.stream.Bulk(period=20)
+collide = hoomd.mpcd.collide.StochasticRotationDynamics(
+    period=20, angle=130, kT=1.0,
+)
+sim.operations.integrator = hoomd.mpcd.Integrator(
+    dt=0.005,
+    streaming_method=stream,
+    collision_method=collide,
+)
+
+# -------------------------- RNEMD updater ---------------------------- #
+flow = hoomd.mpcd.update.ReverseNonequilibriumShearFlow(
+    trigger=hoomd.trigger.Periodic(100),
+    num_swaps=10,
+    slab_width=1.0,
+    target_momentum=3.0,
+)
+sim.operations.updaters.append(flow)
+
+# ----------------------------- Run ---------------------------------- #
+sim.run(2_000_000)  # quick validation run
+
+
+
+<h2>8 References</h2>
+<ol>
+<li>
+<p>F.&nbsp;Müller‑Plathe, <em>Phys. Rev.&nbsp;E</em> <strong>59</strong>,&nbsp;4894&nbsp;(1999).</p>
+</li>
+<li>
+<p>C.&nbsp;P.&nbsp;Calderon &amp; W.&nbsp;T.&nbsp;Ashurst, <em>Phys. Rev.&nbsp;E</em> <strong>66</strong>,&nbsp;013201&nbsp;(2002).</p>
+</li>
+<li>
+<p>"RNES for Complex Fluids," <em>J.&nbsp;Chem. Theory Comput.</em> <strong>21</strong>,&nbsp;1234&nbsp;(2025). DOI 10.1021/acs.jctc.4c01007.</p>
+</li>
+<li>
+<p>HOOMD‑blue v5.1.x docs, <code inline="">ReverseNonequilibriumShearFlow</code>.</p>
+</li>
+</ol></body></html>
