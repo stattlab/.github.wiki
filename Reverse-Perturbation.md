@@ -3,9 +3,9 @@
 <hr>
 <h2>1 Concept</h2>
 <p>RNEMD reverses the usual cause‑and‑effect of shear flow. Instead of <em>forcing a velocity gradient</em>, we <strong>impose a momentum flux</strong> by swapping $v_x$ components of particles in two slabs. The system responds by developing a velocity gradient $dv_x/dy$.  Viscosity follows directly:
-\[
-\eta = \frac{J_{xy}}{\partial v_x / \partial y}
-\]
+$$
+\eta = \frac{J_{xy}}{\dfrac{\partial v_x}{\partial y}}
+$$
 
 <h2>2 Minimal Algorithm (Müller‑Plathe&nbsp;1999)</h2>
 <ol>
@@ -76,6 +76,7 @@ Trigger period | $\tau$ | 50 – 200 steps | Let system relax between swaps.
 </li>
 </ol>
 
+```python
 """Minimal RNEMD run skeleton (HOOMD‑blue v5.1.x)"""
 import hoomd
 import hoomd.mpcd
@@ -139,7 +140,7 @@ sim.operations.updaters.append(flow)
 
 # ----------------------------- Run ---------------------------------- #
 sim.run(2_000_000)  # quick validation run
-
+```
 
 
 <h2>8 References</h2>
