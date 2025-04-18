@@ -44,6 +44,7 @@
     - [Perform-Simulations-with-Linear-Shear](Perform-Simulations-with-Linear-Shear)
     - [Diffusion Coefficient & Relaxation Time](Diffusion-Coefficient-&-Relaxation-Time)
     - [Run-MC-Simulations](Run-MC-Simulations)
+    - [Multi Particle Collision Dynamics](Multi-Particle-Collision-Dynamics)
 </details>
 
 <details>
