@@ -31,7 +31,7 @@
     - [Diffusion Coefficient & Relaxation Time](Diffusion-Coefficient-&-Relaxation-Time)
     - [Internal Distance of Polymer chains](Internal-Distance-of-Polymer-chains)
     - [Angle Distribution Function](Angle-Distribution-Function)
-    - [Bond Distribution Function](Bond-Distribution-Function)
+    - [Bond Length Distribution Function](Bond-Length-Distribution-Function)
 
 
 
