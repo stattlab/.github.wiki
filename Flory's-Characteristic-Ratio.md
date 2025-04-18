@@ -30,10 +30,10 @@ Computing $C_\infty$ therefore reduces to an ensemble average of cos θ.
 # last 10 frames of traj.gsd
 python c_infinity.py traj.gsd --last 10
 
-# frames 500‑509 (inclusive)
+# frames 500‑509 
 python c_infinity.py traj.gsd --start 500 --end 509
 
-# single frame (default = last)
+# single frame
 python c_infinity.py traj.gsd
 ```
 
@@ -42,7 +42,6 @@ The script prints results and also creates `traj_cinfty.txt` containing:
 * number of angles  
 * ⟨θ⟩ in degrees  
 * ⟨cos θ⟩  
-* \(C_\infty\)
 
 ---
 
