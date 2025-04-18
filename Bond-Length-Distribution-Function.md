@@ -27,7 +27,6 @@ The calculation has the following steps :
 
 
 ```python
-
 import argparse
 import numpy as np
 import gsd.hoomd
