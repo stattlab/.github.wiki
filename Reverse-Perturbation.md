@@ -1,4 +1,4 @@
-<html><head></head><body><h1>Reverse Perturbation (RNEMD/RNES) — Field Guide</h1>
+<html><head></head><body><h1>Reverse Perturbation (RNEMD/RNES)</h1>
 <p>This page collects <strong>everything you actually need</strong> to set up and validate a reverse‑perturbation viscosity calculation in HOOMD.</p>
 <hr>
 <h2>1 Concept</h2>
@@ -62,7 +62,7 @@ Trigger period | $\tau$ | 50 – 200 steps | Let system relax between swaps.
 </li>
 </ul>
 <hr>
-<h2>6 Common Pitfalls (Quickly)</h2>
+<h2>6 Common Pitfalls</h2>
 <ol>
 <li>
 <p><strong>Flux too large → non‑linear response.</strong></p>
