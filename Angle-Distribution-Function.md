@@ -104,3 +104,5 @@ if __name__ == "__main__":
 
 ```
 
+For testing purposes, one can draw configurations of small chains fixes at different angles and validate the proper measurement.
+One good idea is to test the angle script in linear, rigid rods and in hilbert curves. With the first configuration, one would get 
