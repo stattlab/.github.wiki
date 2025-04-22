@@ -9,6 +9,8 @@ The scripts takes as arguments :
 
 This way, one can include, or exclude, as many frames in the calculation, or take for example 1 single frame and analyze ( at the end of the simulation).
 
+**Angle Definition** : In this angle definition, 0° means the consecutive bond vectors are parallel and aligned, and 180° means they are reversed (back-folding).
+
 The calculation in steps has : 
 1. **Read the GSD File**  
    - The script opens the GSD trajectory and determines the total number of frames.  
