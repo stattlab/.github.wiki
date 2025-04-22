@@ -106,8 +106,10 @@ if __name__ == "__main__":
 
 For testing purposes, one can draw configurations of small chains fixes at different angles and validate the proper measurement.
 One good idea is to test the angle script in linear, rigid rods and in hilbert curves. 
-With the first configuration, one would get a distribution function with a peak at 0 angle degrees.
-With the hilbert curves, one would get a distribution function with a peak at 90 degrees.
+* With the first configuration, one would get a distribution function with a peak at 0 angle degrees.
+* With the hilbert curves, one would get a distribution function with a peak at 90 degrees.
+One could use alternative placement of chains at specified angles to validate that the measurement of the angle is correct.
+
 
 ![](https://github.com/tzortziskoul/images/blob/main/ap.png)
 ![](https://github.com/tzortziskoul/images/blob/main/ah.png)
