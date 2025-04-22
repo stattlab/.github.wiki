@@ -9,7 +9,7 @@ The scripts takes as arguments :
 
 This way, one can include, or exclude, as many frames in the calculation, or take for example 1 single frame and analyze ( at the end of the simulation).
 
-**Angle Definition** : In this angle definition, 0° means the consecutive bond vectors are parallel and aligned, and 180° means they are reversed (back-folding).
+**Angle Definition** : **In this angle definition, 0° means the consecutive bond vectors are parallel and aligned, and 180° means they are reversed (back-folding).**
 
 The calculation in steps has : 
 1. **Read the GSD File**  
@@ -105,4 +105,153 @@ if __name__ == "__main__":
 ```
 
 For testing purposes, one can draw configurations of small chains fixes at different angles and validate the proper measurement.
-One good idea is to test the angle script in linear, rigid rods and in hilbert curves. With the first configuration, one would get 
+One good idea is to test the angle script in linear, rigid rods and in hilbert curves. 
+With the first configuration, one would get a distribution function with a peak at 0 angle degrees.
+With the hilbert curves, one would get a distribution function with a peak at 90 degrees.
+
+![](https://github.com/tzortziskoul/images/blob/main/ap.png)
+![](https://github.com/tzortziskoul/images/blob/main/ah.png)
+
+
+There is also the alternative definition one could use for the angle distribution function.
+The script below calculates and plots the distribution of the angles with the 2nd definition, smooths the function using a gaussian kernel and plots the distribution evolution with a colorbar, indicating the frame number with a different color.
+**In this angle definition, 180° means the consecutive bond vectors are parallel and aligned, and 0° means they are reversed (back-folding).**
+
+```python
+#!/usr/bin/env python3
+"""
+Usage
+-----
+python adf_evolution.py -i traj.gsd
+python adf_evolution.py -i traj.gsd --stride 5
+"""
+import argparse
+import numpy as np
+import gsd.hoomd
+import matplotlib.pyplot as plt
+from matplotlib import cm
+from collections import defaultdict
+
+def connected_components(lists):
+    neighbors = defaultdict(set)
+    seen = set()
+    for each in lists:
+        for item in each:
+            neighbors[item].update(each)
+
+    def component(node, neighbors=neighbors, seen=seen, see=seen.add):
+        nodes = set([node])
+        next_node = nodes.pop
+        while nodes:
+            node = next_node()
+            see(node)
+            nodes |= neighbors[node] - seen
+            yield node
+
+    for node in neighbors:
+        if node not in seen:
+            yield sorted(component(node))
+
+# ──────────────────────────────────────────────────────────────────────────
+def angle_between(v1, v2):
+    """
+    Returns the standard geometric angle (0° to 180°) between vectors v1 and v2.
+    """
+    norm1, norm2 = np.linalg.norm(v1), np.linalg.norm(v2)
+    if norm1 == 0 or norm2 == 0:
+        return np.nan
+    cos_val = np.dot(v1 / norm1, v2 / norm2)
+    return np.degrees(np.arccos(np.clip(cos_val, -1.0, 1.0)))
+
+try:
+    from scipy.stats import gaussian_kde
+    HAVE_SCIPY = True
+except ModuleNotFoundError:
+    HAVE_SCIPY = False
+    from math import ceil
+    def gaussian_kernel(sigma):
+        r = ceil(3*sigma)
+        x = np.arange(-r, r+1)
+        k = np.exp(-0.5*(x/sigma)**2)
+        return k/k.sum()
+
+def smooth_pdf(angles, bins, bw, sigma):
+    grid = np.linspace(0, 180, bins)
+    if HAVE_SCIPY:
+        kde = gaussian_kde(angles, bw_method=bw)
+        return grid, kde(grid)
+    counts, edges = np.histogram(angles, bins=bins, range=(0,180), density=True)
+    k = gaussian_kernel(sigma)
+    smooth = np.convolve(counts, k, mode="same")
+    centres = 0.5*(edges[1:]+edges[:-1])
+    return centres, smooth
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("-i","--input", required=True)
+    ap.add_argument("-s","--start_frame", type=int, default=0)
+    ap.add_argument("-e","--end_frame",   type=int, default=-1)
+    ap.add_argument("--stride", type=int, default=1)
+    ap.add_argument("--bins",   type=int, default=360)
+    ap.add_argument("--bw",     default="scott")
+    ap.add_argument("--sigma",  type=float, default=2.0)
+    ap.add_argument("--cmap",   default="turbo")
+    ap.add_argument("--cb_label", default="Frame index")
+    args = ap.parse_args()
+
+    with gsd.hoomd.open(args.input) as traj:
+        last_frame = len(traj) - 1 if args.end_frame < 0 else args.end_frame
+        frames = list(range(args.start_frame, last_frame+1, args.stride))
+        cmap   = cm.get_cmap(args.cmap, len(frames))
+
+        total_angles = 0
+        all_angles   = []
+
+        fig, ax = plt.subplots(figsize=(6.4,4.8))
+
+        for k, f in enumerate(frames):
+            fr   = traj[f]
+            box  = fr.configuration.box[:3]
+            # unwrap the positions
+            pos  = fr.particles.position + fr.particles.image * box
+
+            frame_angles = []
+            # identify each chain in the frame
+            for chain in connected_components(fr.bonds.group):
+                p = pos[chain]
+                b = np.diff(p, axis=0)  
+
+                for i in range(len(b) - 1):
+                    u = -b[i]       
+                    v =  b[i+1]    
+                    ang = angle_between(u, v)
+                    frame_angles.append(ang)
+
+            total_angles += len(frame_angles)
+            all_angles.extend(frame_angles)
+
+            x, y = smooth_pdf(frame_angles, args.bins, args.bw, args.sigma)
+            ax.plot(x, y, color=cmap(k), lw=1.2)
+
+        avg_theta = np.nanmean(all_angles)
+        avg_cos   = np.nanmean(np.cos(np.radians(all_angles)))
+
+        ax.set_xlabel("Angle (°)")
+        ax.set_ylabel("Probability density")
+        ax.set_title("Smoothed angle‑distribution evolution")
+        ax.set_xlim(0,180)
+        fig.tight_layout()
+
+        norm = plt.Normalize(vmin=frames[0], vmax=frames[-1])
+        sm   = cm.ScalarMappable(cmap=cmap, norm=norm)
+        sm.set_array([])
+        cbar = fig.colorbar(sm, ax=ax, pad=0.03)
+        cbar.set_label(args.cb_label)
+        plt.show()
+
+if __name__ == "__main__":
+    main()
+
+
+
+```
