@@ -52,6 +52,7 @@ Steps
 | *a* | Cell size | 1.0 (sets length scale) |
 | α | Rotation angle (SRD) | 130° (≈2.27 rad) |
 | *m* | Particle mass | 1.0 |
+| *ρ* | Density | 5.0 |
 
 **Rule of thumb.** Keep the mean free path λ = √(k<sub>B</sub>T/m) Δt<sub>c</sub> ≲ 0.25 a to stay in the hydrodynamic regime.
 
