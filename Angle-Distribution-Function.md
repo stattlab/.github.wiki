@@ -257,3 +257,16 @@ if __name__ == "__main__":
 
 
 ```
+
+## Common pitfalls and limitations 
+1. In the first script, a rather simplistic chain identification scheme is used - it is short but can identify only linear chains - this bond breaking identification line is simplistic and works very good for linear polymer chains but it fails when it has to treat for example, branched polymers.
+If one wants to analyze branched or star polymers, it would be preferrable to adopt the connected components function in the script, which can identify chain connections better.
+
+2. Both scripts assume an orthorombic (cubic) box. The script fails when it has to do with tilted boxes. In general, when one has to treat tilted boxes, the best practice would be to transform the box back to cubic and wrap particles in the box.
+
+3. Images must be saved in the gsd file , in order for the script to calculate angles accurately. If the images are not stored, then the unwrapping fails, and the script will not work.
+
+4. The script has not been tested for cases of dynamic bond breaking events.
+
+5. Be careful in choosing which of the 2 angle definitions is chosen at every time
+ 
