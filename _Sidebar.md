@@ -33,7 +33,7 @@
     - [Angle Distribution Function](Angle-Distribution-Function)
     - [Bond Length Distribution Function](Bond-Length-Distribution-Function)
     - [Reverse Perturbation](Reverse-Perturbation)
-
+    - [Chain placement generation](Chain-placement-generation)
 
 - ## Simulations 
     - [Analyzing GSD Trajectories](Analyzing-GSD-Trajectories)
