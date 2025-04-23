@@ -269,4 +269,8 @@ If one wants to analyze branched or star polymers, it would be preferrable to ad
 4. The script has not been tested for cases of dynamic bond breaking events.
 
 5. Be careful in choosing which of the 2 angle definitions is chosen at every time
- 
+
+## References
+
+- K. Kremer & G. S. Grest, *Dynamics of Entangled Linear Polymer Melts: A Molecular-Dynamics Simulation*, J. Chem. Phys. **92**, 5057–5086 (1990). 
+- M. Rubinstein & R. H. Colby, *Polymer Physics*, Oxford University Press, New York (2003).
