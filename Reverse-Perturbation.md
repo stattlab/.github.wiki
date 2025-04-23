@@ -62,6 +62,7 @@ Trigger period | $\tau$ | 50 – 200 steps | Let system relax between swaps.
 </li>
 </ul>
 <hr>
+
 <h2>6 Common Pitfalls</h2>
 <ol>
 <li>
@@ -73,7 +74,11 @@ Trigger period | $\tau$ | 50 – 200 steps | Let system relax between swaps.
 <li>
 <p><strong>No thermostat</strong>: RNEMD adds heat; keep SRD or another thermostat active.</p>
 </li>
+<li>
+<p><strong>Bad aspect ratio</strong>: RNES breaks down when the box is elongated in the flow direction. If <code>L<sub>x</sub> &gt; L<sub>z</sub></code>, unphysical secondary flows (vortices in <code>xz</code>-plane) may form. To avoid this, use <strong>cubic or tall boxes</strong> where <code>L<sub>x</sub> ≤ L<sub>z</sub></code>. See: <em>Statt et al., Phys. Rev. Fluids 4, 043905 (2019)</em>.</p>
+</li>
 </ol>
+
 
 
 ## Example script
