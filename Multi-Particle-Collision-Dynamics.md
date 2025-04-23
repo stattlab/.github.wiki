@@ -125,8 +125,76 @@ simulation.run(200000000)
 
 ---
 
+## 7  Saving MPCD Snapshots
 
-## 7&nbsp;&nbsp;Selected References
+### Custom GSD Writer for MPCD Particles
+
+```python
+class MPCDGSDWriter(hoomd.custom.Action):
+    """
+    Writes a single GSD frame (box + MPCD particle data) at the triggered timestep.
+    """
+    def __init__(self, filename, simulation):
+        self.filename = filename
+        self.simulation = simulation
+
+    def act(self, timestep):
+        snap = self.simulation.state.get_snapshot()
+        if snap.communicator.rank == 0:
+            gsd_frame = gsd.hoomd.Frame()
+            gsd_frame.configuration.step = timestep
+            box = snap.configuration.box
+            # copy box geometry
+            gsd_frame.configuration.box = [box[0], box[1], box[2], 0, 0, 0]
+            # number of MPCD particles
+            N = snap.mpcd.N
+            gsd_frame.particles.N = N
+            gsd_frame.particles.types = ["A"]                   # your MPCD type
+            gsd_frame.particles.typeid = numpy.zeros(N, dtype=numpy.uint32)
+            gsd_frame.particles.position = snap.mpcd.position[:]  # positions
+            gsd_frame.particles.velocity = snap.mpcd.velocity[:]  # velocities
+            with gsd.hoomd.open(self.filename, mode="a") as f:
+                f.append(gsd_frame)
+```
+
+And how to attach it on the simulation : 
+
+``` python 
+# Set up MPCDGSDWriter to record MPCD snapshots – add this after your integrator
+mpcd_writer = MPCDGSDWriter("mpcd_snapshot.gsd", sim)
+sim.operations.writers.append(
+    hoomd.write.CustomWriter(
+        action=mpcd_writer,
+        trigger=hoomd.trigger.Periodic(10_000)
+    )
+)
+```
+
+## 8  Use AZPlugins Flow Profiler (example form an expansion_contraction channel)
+```python
+
+# vx(y) at contraction (split by x PBC)
+flow_contraction_1 = hoomd.azplugins.compute.CartesianVelocityFieldCompute(
+    num_bins=[1, num_bins_contraction, 0],
+    lower_bounds=[-0.5 * Lx, -H_c, 0],
+    upper_bounds=[-0.5 * (Lx - bin_size), H_c, 0],
+    include_mpcd_particles=True,
+)
+flow_contraction_2 = hoomd.azplugins.compute.CartesianVelocityFieldCompute(
+    num_bins=[1, num_bins_contraction, 0],
+    lower_bounds=[0.5 * (Lx - bin_size), -H_c, 0],
+    upper_bounds=[0.5 * Lx, H_c, 0],
+    include_mpcd_particles=True,
+)
+
+
+# register computes & writer
+sim.operations.computes.extend([flow_contraction_1, flow_contraction_2])
+
+```
+
+
+## 9&nbsp;&nbsp;Selected References
 1. A. Malevanets & R. Kapral, *J. Chem. Phys.* **110** (1999) 8605 – original SRD paper.
 2. T. Ihle & D. M. Kroll, *Phys. Rev. E* **67** (2003) 066705 – transport coefficients.
 3. G. Gompper *et al.*, *Adv. Polym. Sci.* **221** (2009) 1 – comprehensive review.
