@@ -58,8 +58,75 @@ Steps
 
 ---
 
+## 6  Example Python Code
 
-## 6&nbsp;&nbsp;Selected References
+The snippet below assumes you’ve already set up any MD particles and box geometry upstream in your script, and shows how to swap in the MPCD integrator (streaming + collision) alongside your usual bonded and nonbonded forces.
+
+```python
+# === MPCD Configuration ===
+mpcd_stream = hoomd.mpcd.stream.Bulk(period=20)
+#   └─ defines the streaming step (free particle propagation) every 20 timesteps
+
+mpcd_collide = hoomd.mpcd.collide.StochasticRotationDynamics(
+    period=20,
+    angle=130,
+    kT=kT,
+    embedded_particles=hoomd.filter.All()
+)
+#   └─ performs the SRD collision: rotates relative velocities by 130° in each cell,
+#      conserving momentum/energy, also every 20 steps
+
+# Treat embedded MD particles as collision partners in a ConstantVolume integrator
+solute_method = hoomd.md.methods.ConstantVolume(
+    filter=mpcd_collide.embedded_particles
+)
+#   └─ wraps your MD beads into a standard constant-volume integrator,
+#      so they exchange momentum with the MPCD solvent during collisions
+
+mpcd_integrator = hoomd.mpcd.Integrator(
+    dt=0.005,                       # time step for both streaming & collision steps
+    methods=[solute_method],        # apply the MD‐coupling method to your embedded beads
+    streaming_method=mpcd_stream,   # use the Bulk streaming object defined above
+    collision_method=mpcd_collide,  # use the SRD collision object defined above
+    mpcd_particle_sorter=hoomd.mpcd.tune.ParticleSorter(trigger=20 * 20)
+)
+#   └─ coordinates the MPCD streaming+collision cycle every dt,
+
+# === Polymer interaction potentials ===
+polymer_nlist = hoomd.md.nlist.Tree(buffer=0.4)
+polymer_lj = hoomd.md.pair.LJ(nlist=polymer_nlist)
+polymer_lj.params[('A', 'A')] = dict(epsilon=1.0, sigma=1.0)
+polymer_lj.r_cut[('A', 'A')]    = 2**(1/6)
+
+polymer_fenewca = hoomd.md.bond.FENEWCA()
+polymer_fenewca.params['A'] = dict(
+    k=30.0, r0=1.5,
+    epsilon=1.0, sigma=1.0,
+    delta=0.0
+)
+
+# Attach integrator and forces to the simulation
+simulation.operations.integrator = mpcd_integrator
+mpcd_integrator.forces.append(polymer_lj)
+mpcd_integrator.forces.append(polymer_fenewca)
+
+# === Periodic GSD Writer for Output ===
+gsd_writer = hoomd.write.GSD(
+    trigger=hoomd.trigger.Periodic(20000),
+    mode='wb',
+    dynamic=['property', 'momentum'],
+    filename=output_gsd_file
+)
+simulation.operations.writers.append(gsd_writer)
+
+# === Run the Simulation ===
+simulation.run(200000000)
+```
+
+---
+
+
+## 7&nbsp;&nbsp;Selected References
 1. A. Malevanets & R. Kapral, *J. Chem. Phys.* **110** (1999) 8605 – original SRD paper.
 2. T. Ihle & D. M. Kroll, *Phys. Rev. E* **67** (2003) 066705 – transport coefficients.
 3. G. Gompper *et al.*, *Adv. Polym. Sci.* **221** (2009) 1 – comprehensive review.
