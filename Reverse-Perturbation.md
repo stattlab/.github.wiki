@@ -151,16 +151,21 @@ sim.run(2_000_000)  # quick validation run
 
 <h2>References</h2>
 <ol>
-<li>
-<p>F.&nbsp;Müller‑Plathe, <em>Phys. Rev.&nbsp;E</em> <strong>59</strong>,&nbsp;4894&nbsp;(1999).</p>
-</li>
-<li>
-<p>C.&nbsp;P.&nbsp;Calderon &amp; W.&nbsp;T.&nbsp;Ashurst, <em>Phys. Rev.&nbsp;E</em> <strong>66</strong>,&nbsp;013201&nbsp;(2002).</p>
-</li>
-<li>
-<p>"RNES for Complex Fluids," <em>J.&nbsp;Chem. Theory Comput.</em> <strong>21</strong>,&nbsp;1234&nbsp;(2025). DOI 10.1021/acs.jctc.4c01007.</p>
-</li>
-<li>
-<p>HOOMD‑blue v5.1.x docs, <code inline="">ReverseNonequilibriumShearFlow</code>.</p>
-</li>
-</ol></body></html>
+  <li>
+    <p>Antonia&nbsp;Statt, <em>Phys. Rev.&nbsp;Fluids</em> <strong>4</strong>,&nbsp;043905&nbsp;(2019). 
+    <a href="https://doi.org/10.1103/PhysRevFluids.4.043905">doi: 10.1103/PhysRevFluids.4.043905</a></p>
+  </li>
+  <li>
+    <p>F.&nbsp;Müller‑Plathe, <em>Phys. Rev.&nbsp;E</em> <strong>59</strong>,&nbsp;4894&nbsp;(1999).</p>
+  </li>
+  <li>
+    <p>C.&nbsp;P.&nbsp;Calderon &amp; W.&nbsp;T.&nbsp;Ashurst, <em>Phys. Rev.&nbsp;E</em> <strong>66</strong>,&nbsp;013201&nbsp;(2002).</p>
+  </li>
+  <li>
+    <p>"RNES for Complex Fluids," <em>J.&nbsp;Chem. Theory Comput.</em> <strong>21</strong>,&nbsp;1234&nbsp;(2025). 
+    DOI&nbsp;10.1021/acs.jctc.4c01007.</p>
+  </li>
+  <li>
+    <p>HOOMD‑blue v5.1.x docs, <code inline="">ReverseNonequilibriumShearFlow</code>.</p>
+  </li>
+</ol>
