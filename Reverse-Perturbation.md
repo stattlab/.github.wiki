@@ -2,34 +2,44 @@
 <p>This page collects <strong>everything you actually need</strong> to set up and validate a reverse‑perturbation viscosity calculation in HOOMD.</p>
 <hr>
 <h2>1 Concept</h2>
-<p>RNEMD reverses the usual cause‑and‑effect of shear flow. Instead of <em>forcing a velocity gradient</em>, we <strong>impose a momentum flux</strong> by swapping $v_x$ components of particles in two slabs. The system responds by developing a velocity gradient $dv_x/dy$.  Viscosity follows directly: $\eta = \dfrac{J_{xy}}{\dfrac{\partial v_x}{\partial y}}$
+<p>RNEMD reverses the usual cause‑and‑effect of shear flow. Instead of <em>forcing a velocity gradient</em>, we <strong>impose a momentum flux</strong> by swapping $v_x$ components of particles in two slabs. The system responds by developing a velocity gradient $dv_x/dy$.    Viscosity follows directly:
+</p>
+
+<p align="center">
+  &eta; = J<sub>xy</sub> / ( &part;v<sub>x</sub> / &part;y )
+</p>
 
 
-
-<h2>2 Minimal Algorithm (Müller‑Plathe&nbsp;1999)</h2>
+<h2>2 Minimal Algorithm (Müller‑Plathe&nbsp;1999)</h2>
 <ol>
-<li>
-<p>Split the box into $N_s$ slabs along $y$.</p>
-</li>
-<li>
-<p>Every $\tau$ steps (trigger), find the most&nbsp;+$v_x$ particle in slab&nbsp;A and the most&nbsp;–$v_x$ in slab&nbsp;B.</p>
-</li>
-<li>
-<p>Swap their $v_x$; record $\Delta p_x = 2 m v_x$.</p>
-</li>
-<li>
-<p>Time‑average the resulting $v_x(y)$ profile; fit the linear region.</p>
-</li>
+  <li>
+    <p>Split the box into N<sub>s</sub> slabs along y.</p>
+  </li>
+  <li>
+    <p>
+      Every &tau; steps (trigger), find the most +v<sub>x</sub> particle 
+      in slab A and the most -v<sub>x</sub> particle in slab B.
+    </p>
+  </li>
+  <li>
+    <p>Swap their v<sub>x</sub>; record &Delta;p<sub>x</sub> = 2&nbsp;m&nbsp;v<sub>x</sub>.</p>
+  </li>
+  <li>
+    <p>Time-average the resulting v<sub>x</sub>(y) profile; fit the linear region.</p>
+  </li>
 </ol>
 <hr>
-<h2>3 HOOMD&nbsp;Snippet</h2>
-<pre><code class="language-python">flow = hoomd.mpcd.update.ReverseNonequilibriumShearFlow(
-    trigger=hoomd.trigger.Periodic(100),  # τ
+<h2>3 HOOMD&nbsp;Snippet</h2>
+<pre><code class="language-python">
+flow = hoomd.mpcd.update.ReverseNonequilibriumShearFlow(
+    trigger=hoomd.trigger.Periodic(100),  # &tau; 
     num_swaps=10,                         # n_swap
-    slab_width=1.0,                       # Δy of swap slabs
-    target_momentum=3.0                   # |Δpₓ| cap per swap
+    slab_width=1.0,                       # &Delta;y of swap slabs
+    target_momentum=3.0                   # |&Delta;p<sub>x</sub>| cap per swap
 )
 simulation.operations.updaters.append(flow)
+</code></pre>
+
 </code></pre>
 <p>The built‑in property <code inline="">flow.summed_exchanged_momentum</code> accumulates $\sum\Delta p_x$.</p>
 <hr>
