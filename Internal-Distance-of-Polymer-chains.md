@@ -15,14 +15,14 @@ Compute and plot \(RMS(s)\) for all subchain separations \(s\) in one or many fr
 $$
 \langle r^2(s)\rangle
 = \frac{1}{N_{\mathrm{pairs}}(s)} \sum_{i=1}^{N-s} \bigl\lVert \mathbf r_{i+s} - \mathbf r_i\bigr\rVert^2
-\,,\quad
+\,\quad
 RMS(s) = \sqrt{\langle r^2(s)\rangle}.
 $$
 
 ### 2.2 Ideal Chain
 
 $$
-RMS_{\mathrm{ideal}}(s) \;=\; b\,\sqrt{s}.
+RMS_{\mathrm{ideal}}(s) \=\ b\\sqrt{s}.
 $$
 
 ### 2.3 Worm-Like Chain (WLC)
@@ -31,7 +31,7 @@ Let \(\ell = s\,b\). Then
 
 $$
 RMS_{\mathrm{WLC}}(s)
-= \sqrt{\,2\,\ell_p\,\ell \;-\; 2\,\ell_p^2\bigl(1 - e^{-\ell/\ell_p}\bigr)\,}.
+= \sqrt{\,2\\ell_p\\ell \-\ 2\\ell_p^2\bigl(1 - e^{-\ell/\ell_p}\bigr)\}.
 $$
 
 ---
@@ -41,9 +41,11 @@ $$
 1. **Open** GSD file and select start/end frames (with optional stride)  
 2. **Unwrap** positions via image flags and box vectors  
 3. **Identify** chains by connected-component analysis of the bond list  
-4. **Accumulate** \(\sum r^2\) and counts for each \(s\) over all chains & frames  
+4. **Accumulate**  
+   $R_2(s)=\sum_{i=1}^{N-s}\|\mathbf r_{i+s}-\mathbf r_i\|^2$, and record $N_{\mathrm{pairs}}(s)$ for each $s$.
+
 5. **Compute**  
-   \(\langle r^2(s)\rangle\), \(\text{RMS}(s)\), and optionally rescaled \(\text{RMS}/b\)  
+   $\langle r^2(s)\rangle = R_2(s)/N_{\mathrm{pairs}}(s)$,  $\mathrm{RMS}(s)=\sqrt{\langle r^2(s)\rangle}$,  
 6. **Plot** per-frame curves, average, ideal-chain line, and optional WLC line  
 7. **Save** figure to PNG  
 
