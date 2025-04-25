@@ -1,144 +1,206 @@
-# Computing RMS Internal Distances in a Single Frame
+# Root-Mean-Square (RMS) Internal Distance of Polymer Chains
+## 1. Overview
 
-This guide shows an example of how to compute and plot the root mean square (RMS) internal distances for a linear polymer chain using gsd data.
+Compute and plot \(RMS(s)\) for all subchain separations \(s\) in one or many frames of a GSD trajectory. This helps you:
 
-This metric is used:
-- to examine the internal structure of the chain at different length scales,  
-- and to validate that a chain has reached equilibrium (by comparing to expected behavior or monitoring changes over time).
-
-For a subchain separation \(s\), **all possible** pairs of monomers separated by \(s\) bonds are used in the calculation.
+- **Characterize** chain conformation at different length scales  
+- **Monitor** equilibration by comparing to ideal- or worm-like-chain theory  
 
 ---
+
+## 2. Theory & Scaling
+
+### 2.1 Definition
+
+$$
+\langle r^2(s)\rangle
+= \frac{1}{N_{\mathrm{pairs}}(s)} \sum_{i=1}^{N-s} \bigl\lVert \mathbf r_{i+s} - \mathbf r_i\bigr\rVert^2
+\,,\quad
+RMS(s) = \sqrt{\langle r^2(s)\rangle}.
+$$
+
+### 2.2 Ideal Chain
+
+$$
+RMS_{\mathrm{ideal}}(s) \;=\; b\,\sqrt{s}.
+$$
+
+### 2.3 Worm-Like Chain (WLC)
+
+Let \(\ell = s\,b\). Then
+
+$$
+RMS_{\mathrm{WLC}}(s)
+= \sqrt{\,2\,\ell_p\,\ell \;-\; 2\,\ell_p^2\bigl(1 - e^{-\ell/\ell_p}\bigr)\,}.
+$$
+
+---
+
+## 3 Workflow  
+
+1. **Open** GSD file and select start/end frames (with optional stride)  
+2. **Unwrap** positions via image flags and box vectors  
+3. **Identify** chains by connected-component analysis of the bond list  
+4. **Accumulate** \(\sum r^2\) and counts for each \(s\) over all chains & frames  
+5. **Compute**  
+   \(\langle r^2(s)\rangle\), \(\text{RMS}(s)\), and optionally rescaled \(\text{RMS}/b\)  
+6. **Plot** per-frame curves, average, ideal-chain line, and optional WLC line  
+7. **Save** figure to PNG  
+
+---
+
+## 4 Implementation  
 
 ```python
 #!/usr/bin/env python3
 
-"""
-Minimal script to compute and plot RMS internal distances for linear chains
-from a single frame of a GSD file.
-
-It unwrapped positions (accounting for periodic images in a cubic or orthorhombic box)
-and then calculates all subchain separation distances from s=1 up to s=(chain_length-1).
-For each chain, for each s, all possible monomer pairs (i, i+s) are considered.
- 
-Usage:
-    python script.py path/to/simulation.gsd chain_length frame_index
-"""
-
-import os
 import sys
+import os
 import numpy as np
 import matplotlib.pyplot as plt
 import gsd.hoomd
+from collections import defaultdict
 
-def compute_rms_internal_distances(positions, images, box_vec, chain_length, bond_length):
-    """
-    Compute the RMS internal distances for all subchain separations s in a single frame.
+def connected_components(bond_list):
+    neighbors = defaultdict(set)
+    seen = set()
+    for a, b in bond_list:
+        neighbors[a].add(b)
+        neighbors[b].add(a)
+    def component(node):
+        stack = [node]
+        comp = set()
+        while stack:
+            n = stack.pop()
+            if n not in comp:
+                comp.add(n)
+                stack.extend(neighbors[n] - comp)
+        return comp
+    for node in neighbors:
+        if node not in seen:
+            comp = component(node)
+            seen |= comp
+            yield sorted(comp)
 
-    Args:
-        positions      (np.ndarray): (N, 3) raw positions
-        images         (np.ndarray): (N, 3) image flags for periodic unwrapping
-        box_vec        (np.ndarray): (3,) box lengths (assuming cubic/orthorhombic)
-        chain_length         (int) : Number of monomers in each chain
-        bond_length        (float) : Characteristic bond length (used for rescaling)
-    
-    Returns:
-        s_values             (np.ndarray): subchain separations, 1..(chain_length-1)
-        measured_rms         (np.ndarray): RMS distances for each s
-        measured_rms_rescaled(np.ndarray): RMS distances / bond_length
-    """
-
-    # Unwrap positions
+def compute_rms_internal_distances(positions, images, box_vec, bond_list, bond_length):
     unwrapped = positions + images * box_vec
+    unwrapped -= np.mean(unwrapped, axis=0)
+    chains = list(connected_components(bond_list))
+    sum_r2 = {}
+    count = {}
+    for chain in chains:
+        coords = unwrapped[chain]
+        n = len(coords)
+        for s in range(1, n):
+            for j in range(n - s):
+                r = coords[j + s] - coords[j]
+                sum_r2[s] = sum_r2.get(s, 0.0) + np.dot(r, r)
+                count[s] = count.get(s, 0)   + 1
+    if not sum_r2:
+        return None, None, None, None, None
+    max_s = max(sum_r2)
+    s_arr = np.arange(1, max_s + 1)
+    sum_arr = np.array([sum_r2.get(s, 0.0) for s in s_arr])
+    cnt_arr = np.array([count.get(s, 0) for s in s_arr])
+    avg_r2 = sum_arr / cnt_arr
+    rms    = np.sqrt(avg_r2)
+    rms_res = rms / bond_length
+    return s_arr, sum_arr, cnt_arr, rms, rms_res
 
-    # (Optional) shift by system center-of-mass (COM) — doesn't affect internal distances
-    com = np.mean(unwrapped, axis=0)
-    unwrapped -= com
-
-    n_total = len(unwrapped)
-    n_chains = n_total // chain_length
-
-    s_values = np.arange(1, chain_length)
-    sum_r2 = np.zeros_like(s_values, dtype=float)
-    count_r2 = np.zeros_like(s_values, dtype=float)
-
-    # Loop through each chain
-    for c in range(n_chains):
-        start = c * chain_length
-        end = start + chain_length
-        chain_coords = unwrapped[start:end]
-
-        # Accumulate subchain distances for each separation s
-        for i, s in enumerate(s_values):
-            # Use all valid pairs i, i+s
-            for j in range(chain_length - s):
-                r_vec = chain_coords[j+s] - chain_coords[j]
-                sum_r2[i] += np.dot(r_vec, r_vec)
-                count_r2[i] += 1
-
-    avg_r2 = sum_r2 / count_r2
-    measured_rms = np.sqrt(avg_r2)
-    measured_rms_rescaled = measured_rms / bond_length
-
-    return s_values, measured_rms, measured_rms_rescaled
+def wlc_rms(s, lp, b):
+    ℓ = s * b
+    return np.sqrt(2*lp*ℓ - 2*lp**2*(1 - np.exp(-ℓ/lp)))
 
 def main():
     if len(sys.argv) < 4:
-        print("Usage: python script.py path/to/simulation.gsd chain_length frame_index")
+        print("usage: python script.py file.gsd start_frame end_frame "
+              "[--colormap] [--average] [-stride N] [--wlc lp b]")
         sys.exit(1)
-    
-    gsd_file = sys.argv[1]
-    chain_length = int(sys.argv[2])
-    frame_index = int(sys.argv[3])
-    
-    # Set a default bond length for rescaling (modify as needed)
+
+    gsd_file    = sys.argv[1]
+    start_frame = int(sys.argv[2])
+    end_frame   = int(sys.argv[3])
+    use_cmap    = '--colormap' in sys.argv
+    do_avg      = '--average'  in sys.argv
+    stride      = 1
+    if '-stride' in sys.argv:
+        idx = sys.argv.index('-stride')
+        stride = int(sys.argv[idx+1])
+
     bond_length = 0.5
+    lp = b_wlc = None
+    if '--wlc' in sys.argv:
+        i = sys.argv.index('--wlc')
+        lp, b_wlc = float(sys.argv[i+1]), float(sys.argv[i+2])
 
     with gsd.hoomd.open(gsd_file, 'r') as traj:
-        total_frames = len(traj)
-        if frame_index >= total_frames:
-            print(f"Error: Frame {frame_index} is out of range. File has {total_frames} frames.")
-            sys.exit(1)
-        frame = traj[frame_index]
-        positions = frame.particles.position
-        images = frame.particles.image
-        box_vec = frame.configuration.box[:3]  # for cubic/orthorhombic
+        if start_frame<0 or end_frame>=len(traj) or start_frame> end_frame:
+            print("invalid frame range"); sys.exit(1)
 
-    # Compute measured RMS internal distances
-    s_vals, meas_rms, meas_rms_rescaled = compute_rms_internal_distances(
-        positions, images, box_vec, chain_length, bond_length
-    )
+        all_s, all_sum, all_cnt = [], [], []
+        frames = range(start_frame, end_frame+1, stride)
+        for f in frames:
+            frame    = traj[f]
+            pos, img = frame.particles.position, frame.particles.image
+            box      = frame.configuration.box[:3]
+            bonds    = frame.bonds.group.astype(int)
+            s, s2, cnt, rms, rmsr = compute_rms_internal_distances(
+                pos, img, box, bonds, bond_length)
+            if s is None: continue
+            all_s.append(s); all_sum.append(s2); all_cnt.append(cnt)
 
-    # Plot the results
-    plt.figure(figsize=(8, 5))
-    plt.plot(s_vals, meas_rms, 'bo-', label='RMS (normal)')
-    plt.plot(s_vals, meas_rms_rescaled, 'go-', label='RMS (rescaled)')
-    plt.xlabel("Subchain separation s (bonds)")
-    plt.ylabel("RMS internal distance")
-    plt.title(f"RMS Internal Distance (Frame {frame_index})")
-    plt.legend()
-    plt.tight_layout()
+    if not all_s:
+        print("no data in selected frames"); return
 
-    # Save figure
-    output_dir = os.path.dirname(gsd_file) or "."
-    save_name = os.path.join(output_dir, f"rmsid_frame_{frame_index}.png")
-    plt.savefig(save_name, dpi=150)
+    plt.figure(figsize=(8,5))
+    if use_cmap:
+        cmap = plt.cm.get_cmap('viridis', len(all_s))
+        for i, s in enumerate(all_s):
+            rms = np.sqrt(all_sum[i]/all_cnt[i])
+            plt.plot(s, rms, color=cmap(i), label=f'frame {frames[i]}')
+    else:
+        for i, s in enumerate(all_s):
+            rms = np.sqrt(all_sum[i]/all_cnt[i])
+            plt.plot(s, rms, label=f'frame {frames[i]}')
+
+    if do_avg:
+        agg_sum = {}; agg_cnt = {}
+        for s_arr, s2, cnt in zip(all_s, all_sum, all_cnt):
+            for s_i, s2_i, c_i in zip(s_arr, s2, cnt):
+                agg_sum[s_i] = agg_sum.get(s_i,0)+s2_i
+                agg_cnt[s_i] = agg_cnt.get(s_i,0)+c_i
+        s_sorted = np.array(sorted(agg_sum))
+        avg_rms = np.sqrt(np.array([agg_sum[s] for s in s_sorted]) /
+                          np.array([agg_cnt[s] for s in s_sorted]))
+        plt.plot(s_sorted, avg_rms, 'k--', lw=2, label='average')
+
+    # ideal chain
+    max_s = max(s.max() for s in all_s)
+    s_th = np.arange(1, max_s+1)
+    plt.plot(s_th, bond_length*np.sqrt(s_th), 'k:', label='ideal chain')
+
+    # WLC if requested
+    if lp and b_wlc:
+        plt.plot(s_th, wlc_rms(s_th, lp, b_wlc),
+                 'r-.', label=f'WLC lp={lp}, b={b_wlc}')
+
+    plt.xlabel("subchain separation $s$")
+    plt.ylabel("RMS distance")
+    plt.title(f"RMSID frames {start_frame}–{end_frame}, stride {stride}")
+    plt.legend(); plt.grid(True); plt.tight_layout()
+    out = os.path.join(os.path.dirname(gsd_file) or ".",
+                       f"rmsid_{start_frame}_{end_frame}_s{stride}.png")
+    plt.savefig(out, dpi=150)
     plt.show()
+    print(f"Plot saved to {out}")
 
-    print(f"Plot saved to {save_name}")
-
-if __name__ == "__main__":
+if __name__=="__main__":
     main()
 ```
 
----
+## 6. References
+* Kremer, K.; Grest, G. S. J. Chem. Phys. 1990, 92, 5057.
 
-## Additional Notes & References
+* Rubinstein, M.; Colby, R. Polymer Physics; Oxford University Press, 2003.
 
-Various studies explore polymer chain conformation and scaling behavior in simulations, and compare the obtained internal distance curve to some ideal chain theoretical Internal distance. For ideal (or near-ideal) chain scaling or theoretical arguments, see, for example:
-
-- (https://linkinghub.elsevier.com/retrieve/pii/S0009261411015508)
-
-- (https://onlinelibrary.wiley.com/doi/10.1002/mats.201500013)
-
-- (https://pubs.aip.org/jcp/article/150/9/091101/76067)
+* Auhl, R. et al. J. Chem. Phys. 2003, 119, 12718.
