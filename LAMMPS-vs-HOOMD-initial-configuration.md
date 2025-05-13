@@ -93,3 +93,6 @@ frame.configuration.box  = [L, L, L, 0.0, 0.0, 0.0]
 with gsd.hoomd.open(name='init_centered.gsd', mode='w') as traj:
     traj.append(frame)
 ```
+
+
+If one wants to get more details about the LAMMPS input files, this is a useful guide : https://lammpstutorials.github.io/index.html
