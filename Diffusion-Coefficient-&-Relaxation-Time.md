@@ -116,4 +116,28 @@ This method extracts polymer dynamics from **mean squared displacement (MSD)**:
 - **A stable plateau region is selected for accurate D estimation**.
 - **The relaxation time is computed as Rg²/D**.
 
-## 
+## **How to decide fit_time_range**
+The example method above requires the user to pass a fit_time_range variable, which determines the domain of t in the MSD that is then used to calculate the diffusion coefficient. 
+
+This is because at small values of t, MSD measurements may be subject to smaller scale motion, that is not visible at the long time scales. Secondarily, at large values of t, MSD is calculated with fewer and fewer samples, and thus increasingly susceptible to statistical noise and outliers.
+
+$$ D = 1/6 * \lim_{t\to\infty} \frac{d\text{MSD}}{dt} $$
+
+### **Brute force**
+Using this function and estimating an appropriate time range is an alright approach if your precision and accuracy is not too much of a concern
+
+### **Variance (Standard Deviation) between Replicates
+Another, more rigorous method, would be to use the average and variability between replicates as functions of timestep and set cutoff threshholds.
+
+An example is shown below for the Cation and Anion, conducted by Brandon:
+![MSD_var_cis_301 15_D](https://github.com/user-attachments/assets/8a69889c-46ed-47a4-8b80-8e1ca6be6e33)
+
+Here in the top graphs, the shaded gray region indicates a maximum cutoff of 110% global diffusion coefficient across all times and replicates​. This sets the criterion for **the shortest delta t** (lower limit)
+As long as the diffusion coefficient is at most 110% the global average, the short time effects can be considered absent.
+
+In the bottom graphs, the dotted gray line is 10% of the average diffusion coefficient at that t value​.
+This sets the criterion for **the longest delta t** (upper limit)
+As long as the standard deviation at any t is less than 10% of the average diffusion coefficient at that t, the variability between replicates can be considered "low", and thus the values are reliable.
+
+Note: the numerical values given here were chosen fairly arbitrarily. Feel free to change them according to your needs.
+
