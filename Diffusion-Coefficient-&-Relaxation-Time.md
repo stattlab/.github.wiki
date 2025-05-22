@@ -115,3 +115,5 @@ This method extracts polymer dynamics from **mean squared displacement (MSD)**:
 - **D(t) is obtained from MSD differentiation**.
 - **A stable plateau region is selected for accurate D estimation**.
 - **The relaxation time is computed as Rg²/D**.
+
+## 
