@@ -28,8 +28,8 @@ To apply the above procedure in HOOMD-blue, your simulation must write out at re
   - Normal components: `Pxx`, `Pyy`, `Pzz`  
   - Shear components:  `Pxy`, `Pxz`, `Pyz`  
 - **Box dimensions** (or volume) and coupling parameters:  
-  - Box lengths `Lx`, `Ly`, `Lz` (for volume \(V=L_xL_yL_z\))  
-  - Temperature `T` (to compute \(k_{B}T\))  
+  - Box lengths `Lx`, `Ly`, `Lz` (for volume $$\(V=L_xL_yL_z\)$$)  
+  - Temperature `T` (to compute $$\(k_{B}T\)$$)  
 
 Typically one uses a HOOMD logger block such as:  
 ```python
