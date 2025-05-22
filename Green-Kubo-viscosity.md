@@ -33,16 +33,6 @@ To apply the above procedure in HOOMD-blue, your simulation must write out at re
 
 Typically one uses a HOOMD logger block such as:  
 ```python
-# logging & compute thermodynamic properties
-thermo_props = hoomd.md.compute.ThermodynamicQuantities(filter=hoomd.filter.All())
-sim.operations.computes.append(thermo_props)
-logger = hoomd.logging.Logger(categories=['scalar'])
-logger.add(sim, quantities=['timestep'])
-logger.add(thermo_props, quantities=['kinetic_temperature','kinetic_energy','potential_energy','pressure'])
-log = open('log.txt','w')
-table = hoomd.write.Table(trigger=hoomd.trigger.Periodic(5), logger=logger, output=log, delimiter=' ', pretty=True)
-sim.operations.writers.append(table)
-
 tensor_log = open('pressure_tensor.txt','w')
 class LogPressureTensor(hoomd.custom.Action):
     def __init__(self, thermo, fh):
@@ -230,11 +220,14 @@ plt.savefig('viscosity_gk_trap_calc_3.png', dpi=300)
 ```
 ---
 
-### Other common methods for viscosity estimation : 
+### Other common methods for viscosity estimation
 
-1) SLLOD Non-equilibrium molecular dynamics simulation
-In this case, from the shear stress
-
+1. **SLLOD Non-equilibrium Molecular Dynamics (NEMD)**  
+   In SLLOD NEMD, a constant shear rate $$\(\dot\gamma\)$$ is imposed and the system evolves under the SLLOD equations of motion together with Lees–Edwards boundary conditions:
+   - **Measuring shear stress**  
+     At steady state, the ensemble-average off-diagonal stress $$\(\langle P_{xy}\rangle\)$$ is recorded.
+   - **Viscosity calculation**  
+$$\eta(\dot\gamma) = -\frac{\langle P_{xy}\rangle}{\dot\gamma}$$  
 
 
 2) Reverse perturbation simulations
