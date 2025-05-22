@@ -232,3 +232,11 @@ $$\eta(\dot\gamma) = -\frac{\langle P_{xy}\rangle}{\dot\gamma}$$
 
 2) Reverse perturbation simulations
 Take a look at page: https://github.com/stattlab/.github/wiki/Reverse-Perturbation
+
+ ---
+
+
+## Useful references
+
+- [Phys. Rev. B **37**, 5677 (1988)](https://doi.org/10.1103/PhysRevB.37.5677)  
+- [J. Chem. Phys. **116**, 6058 (2002)](https://doi.org/10.1063/1.1421362)  
