@@ -217,3 +217,212 @@ print           "running average viscosity: ${eta}"
 ```
 
 
+### HOOMD-blue Implementation
+
+The HOOMD-blue implementation to run an equilibrium Green–Kubo simulation for viscosity calculation follows. Instead of in-run correlators, we record instantaneous stress components and post-process them to extract η. All system parameters (LJ units, ρ=0.8442, L=10, N=844, r_cut=4.0) match the LAMMPS setup.
+
+#### System Setup
+
+- Define a cubic box of side length 10 via `hoomd.Box` and load 844 particles on a simple-cubic grid into a `Snapshot`.  
+- Assign type “A”, mass=1.0, and initialize velocities from a Maxwell–Boltzmann distribution at the target temperature.
+
+#### Equilibration
+
+- Thermalize with a Langevin thermostat (`md.methods.Langevin`) for 100 000 steps.  
+- Switch to NVE by clearing the thermostat to collect natural stress fluctuations.
+
+#### Stress Recording
+
+- Attach `md.compute.ThermodynamicQuantities` to record `pressure_xy`, `pressure_xz`, and `pressure_yz` every 1 000 steps via `write.Table`.  
+- Save a GSD trajectory for reference.
+
+#### Actual script to run 
+
+```python
+#!/usr/bin/env python3
+import argparse
+import hoomd
+import hoomd.md
+import numpy as np
+
+# ─── parse arguments ─────────────────────────────────────────────────────────
+parser = argparse.ArgumentParser(
+    description="Run SLLOD viscosity sim with variable L, rho, T, γ̇"
+)
+parser.add_argument("--L",           type=float, default=10,    help="box length")
+parser.add_argument("--rho",         type=float, default=0.8442, help="number density")
+parser.add_argument("--temperature", type=float, default=1.5,   help="target temperature")
+parser.add_argument("--gamma",       type=float, default=0.1,   help="shear rate")
+args = parser.parse_args()
+
+L           = args.L
+rho         = args.rho
+temperature = args.temperature
+gamma       = args.gamma
+
+# ─── fixed parameters ────────────────────────────────────────────────────────
+rcut   = 4.0      # LJ cutoff
+dt     = 0.003    # timestep
+seed   = 42       # random seed
+buffer = 0.3      # neighborlist buffer
+
+
+# ─── filename templates ──────────────────────────────────────────────────────
+base         = f"rho_{rho}_temp_{temperature}_L_{L}_gamma_{gamma}"
+init_gsd     = f"init_sllod_{base}.gsd"
+shear_gsd    = f"shear_sllod_{base}.gsd"
+prod_gsd     = f"production_sllod_{base}.gsd"
+log_name     = f"log_{base}.txt"
+log1_name   = f"log_sllod_{base}.txt"
+pressure_name= f"pressure_tensor_{base}.txt"
+
+# ─── manual SC grid with exactly 844 atoms ───────────────────────────────────
+n_target = 844
+n_cells = 10
+dx = L / n_cells
+
+positions = []
+for i in range(n_cells):
+    for j in range(n_cells):
+        for k in range(n_cells):
+            if len(positions) < n_target:
+                x = (i + 0.5) * dx - 0.5 * L
+                y = (j + 0.5) * dx - 0.5 * L
+                z = (k + 0.5) * dx - 0.5 * L
+                positions.append([x, y, z])
+
+N = len(positions)
+snap = hoomd.Snapshot()
+snap.configuration.box = (L, L, L, 0.0, 0.0, 0.0)
+snap.particles.N       = N
+snap.particles.types   = ['A']
+snap.particles.position[:] = np.array(positions)
+snap.particles.image[:]    = np.zeros((N, 3), dtype=int)
+snap.particles.typeid[:]   = np.zeros(N, dtype=int)
+snap.particles.mass[:]     = np.ones(N)
+snap.wrap()
+
+snap.particles.image[:]    = np.zeros((N, 3), dtype=int)
+snap.particles.mass[:]     = np.ones(N)
+snap.wrap()
+# ─── initialize simulation ───────────────────────────────────────────────────
+device = hoomd.device.CPU()
+sim    = hoomd.Simulation(device=device, seed=seed)
+sim.create_state_from_snapshot(snap)
+
+# ─── pair potential ──────────────────────────────────────────────────────────
+nl = hoomd.md.nlist.Cell(buffer=buffer)
+lj1 = hoomd.md.pair.LJ(nlist=nl)
+lj1.params[('A','A')] = dict(epsilon=1.0, sigma=1.0)
+lj1.r_cut[('A','A')]  = rcut
+
+lj2 = hoomd.md.pair.LJ(nlist=nl)
+lj2.params[('A','A')] = dict(epsilon=1.0, sigma=1.0)
+lj2.r_cut[('A','A')]  = rcut
+
+# ─── thermalize & equilibration ──────────────────────────────────────────────
+sim.state.thermalize_particle_momenta(filter=hoomd.filter.All(),kT=temperature)
+
+langevin = hoomd.md.methods.Langevin(filter=hoomd.filter.All(),kT=temperature,default_gamma=10)
+integrator_eq = hoomd.md.Integrator(dt=dt,forces=[lj1],methods=[langevin])
+sim.operations.integrator = integrator_eq
+
+# write out initial lattice every 10 steps
+init_writer = hoomd.write.GSD(filename=init_gsd,trigger=hoomd.trigger.Periodic(1000),dynamic=['configuration','momentum','property'])
+sim.operations.writers.append(init_writer)
+
+sim.run(10_000)
+sim.operations.writers.remove(init_writer)  # clear the initial writer
+
+# ─── shear‐equilibration (SLLOD) ─────────────────────────────────────────────
+sim.state.thermalize_particle_momenta(filter=hoomd.filter.All(), kT=temperature)
+sim.state.timestep = 0
+
+mttk = hoomd.md.methods.thermostats.MTTK(kT=temperature, tau=0.1)
+sllod = hoomd.md.methods.ConstantVolumeSLLOD(filter=hoomd.filter.All(),
+                                             thermostat=mttk,
+                                             shear_rate=gamma)
+integrator_s = hoomd.md.Integrator(dt=dt,
+                                   forces=[lj2],
+                                   methods=[sllod])
+sim.operations.integrator = integrator_s
+
+# thermo + log table
+thermo = hoomd.md.compute.ThermodynamicQuantities(filter=hoomd.filter.All())
+sim.operations.computes.append(thermo)
+
+logger = hoomd.logging.Logger(categories=['scalar'])
+logger.add(sim,      quantities=['timestep'])
+logger.add(thermo,   quantities=['kinetic_temperature',
+                                  'kinetic_energy',
+                                  'potential_energy',
+                                  'pressure'])
+log_file = open(log_name, 'w')
+sim.operations.writers.append(hoomd.write.Table(
+    trigger=hoomd.trigger.Periodic(1000),
+    logger=logger,
+    output=log_file,
+    delimiter=' ',
+    pretty=True
+))
+
+# pressure tensor dump
+pt_file = open(pressure_name, 'w')
+class LogPressureTensor(hoomd.custom.Action):
+    def __init__(self, thermo, fh):
+        self.thermo = thermo
+        self.fh     = fh
+    def act(self, timestep):
+        t = self.thermo.pressure_tensor
+        self.fh.write(f"{timestep} " + " ".join(f"{v:.6f}" for v in t) + "\n")
+        self.fh.flush()
+
+sim.operations.updaters.append(hoomd.update.CustomUpdater(
+    action  = LogPressureTensor(thermo, pt_file),
+    trigger = hoomd.trigger.Periodic(1000)
+))
+
+thermo1 = hoomd.md.compute.ThermoSLLOD(filter=hoomd.filter.All(), shear_rate=gamma)
+sim.operations.computes.append(thermo1)
+
+logger1 = hoomd.logging.Logger(categories=['scalar'])
+logger1.add(sim,      quantities=['timestep'])
+logger1.add(thermo1, quantities=['kinetic_temperature',
+                                  'kinetic_energy',
+                                  'potential_energy',
+                                  'pressure'])
+log_file1 = open(log1_name, 'w')
+sim.operations.writers.append(hoomd.write.Table(
+    trigger=hoomd.trigger.Periodic(1000),
+    logger=logger1,
+    output=log_file1,
+    delimiter=' ',
+    pretty=True
+))
+
+pt1_file = open(f"pressure_tensor_sllod_{base}.txt", 'w')
+sim.operations.updaters.append(hoomd.update.CustomUpdater(
+    action  = LogPressureTensor(thermo1, pt1_file),
+    trigger = hoomd.trigger.Periodic(1000)
+))
+
+# write out shear‐equilibration trajectory
+shear_gsd = hoomd.write.GSD(filename=shear_gsd,trigger=hoomd.trigger.Periodic(1000),dynamic=['configuration','momentum','property'])
+sim.operations.writers.append(shear_gsd)
+
+sim.run(500_000)
+sim.operations.writers.remove(shear_gsd)  # clear the shear‐equilibration writer
+# ─── production stage ────────────────────────────────────────────────────────
+sim.operations.writers.append(hoomd.write.GSD(
+    filename=prod_gsd,
+    trigger=hoomd.trigger.Periodic(1000),
+    dynamic=['configuration','momentum','property']
+))
+
+sim.run(10_000_000)
+```
+
+
+#### Post-Processing & Viscosity Calculation
+
+See the [Green Kubo viscosity](#green-kubo-viscosity) section for the full details.
