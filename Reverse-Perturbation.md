@@ -158,6 +158,120 @@ sim.operations.updaters.append(flow)
 sim.run(2_000_000)  # quick validation run
 ```
 
+<h2>7 Viscosity simulation in lammps</h2>
+
+This section includes a script in lammps to run a Reverse perturbation simulation, comparable with the calculation in sections : 
+
+- [Green Kubo viscosity](Green-Kubo-viscosity)
+- [SLLOD viscosity](SLLOD-viscosity)
+
+```shell
+# LAMMPS input script: Müller-Plathe viscosity, N = 844 particles, 10x10x10 box
+
+# Settings 
+variable x equal 10.0
+variable y equal 10.0
+variable z equal 10.0
+variable rho equal 0.8442
+variable N_target equal 844
+variable n_cells equal ceil(${N_target}^(1.0/3.0))
+variable dx equal ${x}/${n_cells}
+variable dy equal ${y}/${n_cells}
+variable dz equal ${z}/${n_cells}
+variable rc equal 4.0
+variable dt equal 0.003
+#variable t  equal 0.80
+
+units           lj
+dimension       3
+atom_style      atomic
+neigh_modify	delay 0 every 1
+
+
+lattice         sc 1.0
+region          box block 0 ${x} 0 ${y} 0 ${z}
+create_box      1 box
+
+# -------------------- Atom Placement: EXACTLY 844 --------------------
+variable count equal 0
+
+label loop_i
+variable i loop ${n_cells}
+  label loop_j
+  variable j loop ${n_cells}
+    label loop_k
+    variable k loop ${n_cells}
+
+      variable xpos equal (${i}-0.5)*${dx}
+      variable ypos equal (${j}-0.5)*${dy}
+      variable zpos equal (${k}-0.5)*${dz}
+
+      if "${count} < ${N_target}" then &
+        "create_atoms 1 single ${xpos} ${ypos} ${zpos}" &
+        "variable count equal ${count} + 1"
+
+    next k
+    jump SELF loop_k
+  next j
+  jump SELF loop_j
+next i
+jump SELF loop_i
+
+pair_style      lj/cut ${rc}
+pair_modify     shift yes
+pair_coeff      * * 1 1
+
+mass            * 1.0
+velocity        all create $t 97287
+
+timestep        ${dt}
+fix             2 all nvt temp $t $t $(100.0*dt)
+
+# equilibration run
+log             MuellerPlathe_rho_${rho}_temp_${t}.log
+
+thermo          1000
+run             5000
+
+unfix           2
+fix             1 all nve
+# turn on Muller-Plathe driving force and equilibrate some more
+
+velocity        all scale $t
+
+compute         layers all chunk/atom bin/1d z lower 0.5 units box
+fix             5 all ave/chunk 100 10 1000 layers vx file MuellerPlathe_rho_${rho}_temp_${t}.profile
+fix             4 all viscosity 10 x z 20 swap 1 vtarget 0.5
+
+# equilibration run
+
+# layer 11 and 1 are the ones where momentum is exchanged (for 20 layers in viscosity fix)
+variable        dVx equal f_5[11][3]-f_5[1][3]
+
+thermo          1000
+thermo_style    custom step temp press f_4 f_5[11][3] f_5[1][3] v_dVx
+run             20000
+
+# data gathering run
+# reset fix viscosity to zero flux accumulation
+unfix           4
+dump            1 all custom 1000 MuellerPlathe_rho_${rho}_temp_${t}.lammpstrj id type x y z ix iy iz vx vy vz
+
+fix             4 all viscosity 10 x z 20 swap 1 vtarget 0.5
+
+variable        flux equal (f_4/(2*(step*${dt}-25000*${dt})*${x}*${z}+1.0e-10))
+variable        visc equal -v_flux/(v_dVx/(${z}/2))
+
+fix             dVxave all ave/time 1000 1 1000 v_dVx ave running start 26000
+fix             vave all ave/time 1000 1 1000 v_visc ave running start 26000
+
+thermo_style    custom step temp press f_4 f_5[11][3] f_5[1][3] v_dVx v_flux v_visc f_vave
+
+run             500000
+
+
+```
+
 
 <h2>References</h2>
 <ol>
