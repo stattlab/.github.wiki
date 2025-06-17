@@ -32,10 +32,12 @@
     - [Internal Distance of Polymer chains](Internal-Distance-of-Polymer-chains)
     - [Angle Distribution Function](Angle-Distribution-Function)
     - [Bond Length Distribution Function](Bond-Length-Distribution-Function)
-    - [Reverse Perturbation](Reverse-Perturbation)
     - [Chain placement generation](Chain-placement-generation)
     - [Crystallinity](Crystallinity)
     - [Viscosity calculation](Viscosity-calculation)
+    - [Green Kubo viscosity](Green-Kubo-viscosity)
+    - [SLLOD viscosity](SLLOD-viscosity)
+    - [Reverse Perturbation](Reverse-Perturbation)
 - ## Simulations 
     - [Analyzing GSD Trajectories](Analyzing-GSD-Trajectories)
     - [Modifying GSD Trajectories](Modifying-GSD-Trajectories)
