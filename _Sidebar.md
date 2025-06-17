@@ -34,7 +34,7 @@
     - [Bond Length Distribution Function](Bond-Length-Distribution-Function)
     - [Reverse Perturbation](Reverse-Perturbation)
     - [Chain placement generation](Chain-placement-generation)
-
+    - [Crystallinity](Crystallinity)
 - ## Simulations 
     - [Analyzing GSD Trajectories](Analyzing-GSD-Trajectories)
     - [Modifying GSD Trajectories](Modifying-GSD-Trajectories)
