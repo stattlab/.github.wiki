@@ -35,6 +35,7 @@
     - [Reverse Perturbation](Reverse-Perturbation)
     - [Chain placement generation](Chain-placement-generation)
     - [Crystallinity](Crystallinity)
+    - [Viscosity calculation](Viscosity-calculation)
 - ## Simulations 
     - [Analyzing GSD Trajectories](Analyzing-GSD-Trajectories)
     - [Modifying GSD Trajectories](Modifying-GSD-Trajectories)
