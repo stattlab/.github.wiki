@@ -45,12 +45,14 @@ simulation.operations.updaters.append(flow)
 <hr>
 <h2>4 Parameters That Matter</h2>
 
-Option | Symbol | Typical Range | Role
--- | -- | -- | --
-num_swaps | $n_\text{swap}$ | 1 – 10 | Controls signal‑to‑noise.
-target_momentum | $ | \Delta p_x | _\text{max}$
-slab_width | Δ$y$ | ~σ | Thick enough for local equilibration.
-Trigger period | $\tau$ | 50 – 200 steps | Let system relax between swaps.
+
+| Option           | Symbol              | Typical Range   | Role                                      |
+|------------------|---------------------|------------------|-------------------------------------------|
+| `num_swaps`       | nₛₐₚ               | 1 – 10           | Controls signal-to-noise.                 |
+| `target_momentum` | Δpₓ,ₘₐₓ           | 1 – 10           | Max exchanged momentum per swap.          |
+| `slab_width`      | Δy                 | ~σ               | Thick enough for local equilibration.     |
+| `trigger`         | τ                  | 50 – 200 steps   | Let system relax between swaps.           |
+
 
 <hr>
 <h2>5 Setup &amp; Validation Checklist</h2>
