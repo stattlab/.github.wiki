@@ -43,9 +43,9 @@ Before detailing each approach, the following practices were applied consistentl
 
 Each of the three methods is described in detail in the following sections:
 
-- [Green-Kubo Method](#green-kubo-method)
-- [SLLOD Method](#sllod-method)
-- [Müller-Plathe Method](#müller-plathe-method)
+- [Green Kubo viscosity](Green-Kubo-viscosity)
+- [SLLOD viscosity](SLLOD-viscosity)
+- [Reverse Perturbation](Reverse-perturbation)
 
 Each section includes:
 
