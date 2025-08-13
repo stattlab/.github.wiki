@@ -1,7 +1,3 @@
-Sure! Here's your content formatted nicely in **Markdown** for a wiki page, **without changing any of the original wording**:
-
----
-
 # Install LAMMPS
 
 Instructions on how to install lammps using cmake are here:  
@@ -189,6 +185,68 @@ cmake ../cmake \
   -DBUILD_MPI=yes \
   -DCMAKE_C_COMPILER=mpicc \
   -DCMAKE_CXX_COMPILER=mpicxx
+```
+
+---
+
+## Step 4: Build and Install LAMMPS
+
+Build the project using 8 cores (adjust `-j8` as needed) and install:
+
+```bash
+make -j8
+make install
+```
+
+---
+
+## Step 5: Verify the SLLOD Build
+
+Ensure that the SLLOD fix is available by checking the LAMMPS help output:
+
+```bash
+~/Programs/lammps-19Sep2019/bin/lmp -h | grep sllod
+```
+
+You should see an entry like `nvt/sllod` in the output, confirming that SLLOD support is enabled.
+
+---
+
+
+# Updated Commands for Build with SLLOD and GPU support : 
+
+## Step 1: Load Environment and Modules
+
+
+```bash
+module load gcc/13.3.0
+module load openmpi/5.0.1-gcc-13.3.0
+module load cuda/12.6
+```
+
+
+## Step 2: Clone the LAMMPS Repository
+
+Create a directory for your programs, clone the LAMMPS source, and enter the repository:
+
+```bash
+mkdir -p ~/Programs
+cd ~/Programs
+git clone https://github.com/lammps/lammps.git
+cd lammps
+```
+
+---
+
+## Step 3: Configure the Build with CMake
+
+Create a build directory, clear any existing cache (if necessary), and configure the build. This example enables the required packages including `USER-MISC` for SLLOD, and also sets the MPI compilers explicitly:
+
+```bash
+mkdir build
+cd build
+
+ cmake ../cmake   -DCMAKE_INSTALL_PREFIX="$HOME/Programs/lammps-13Aug2025"   -DPKG_MOLECULE=yes   -DPKG_OPT=yes   -DPKG_USER-MISC=yes   -DPKG_KSPACE=yes  -DPKG_GPU=ON -DBUILD_MPI=OFF
 ```
 
 ---
