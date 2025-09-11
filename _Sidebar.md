@@ -77,6 +77,10 @@
     - [Cluster-Conda-Environments-and-Hoomd](Cluster-Conda-Environments-And-Hoomd)
     - [Tips-and-Tricks](Tips-and-Tricks)
     - [Common-Cluster-Problems](Common-Cluster-Problems)
+    - [Delta-Allocations] (Delta-Allocations)
+
+
+
 - ## Delta-Cluster
     - [Fundamentals](Delta-Cluster)
 </details>
