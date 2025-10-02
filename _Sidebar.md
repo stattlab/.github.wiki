@@ -68,7 +68,6 @@
 - [Install-LAMMPS](Install-LAMMPS)
 - [HOOMD‐5.1.0 & Azplugins‐1.1.0](HOOMD‐5.1.0-&-Azplugins‐1.1.0)
 - [Install HOOMD‐Blue with Azplugins on Delta HPC](Install-HOOMD-Blue-with-Azplugins-on-Delta-HPC)
-- [HOOMD-5.3.0 & Azplugins on Delta]([Install HOOMD‐Blue with Azplugins on Delta HPC]
 </details>
 
 <details>
