@@ -1,5 +1,3 @@
-# Installing HOOMD-blue with azplugins on Delta (HPC)
-
 This page provides step-by-step instructions for building **HOOMD-blue v5.3.1** with **azplugins (main branch)** on Delta HPC. It includes module setup, environment creation, building from source, and verification.
 
 ---
