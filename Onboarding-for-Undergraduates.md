@@ -1,6 +1,6 @@
-If you have any questions, do not hesitate to ask anyone at any time:
+If you have any questions, do not hesitate to ask anyone at any time!
 
-## Group expectations: [SharedExpectations](https://github.com/stattlab/.github/blob/main/StattLabExpectations.pdf)
+The group expectations can be found [here](Expectations-and-Policies).
 Note: this is written for graduate students. Not everything applies. I want to write a version for undergraduate students.
 
 
