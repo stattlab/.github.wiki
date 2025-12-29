@@ -6,14 +6,15 @@ Note: this is written for graduate students. Not everything applies. I want to w
 
 ## Other things to note:
 
-Weekly group meeting - usually during the afternoon on Monday's. We decide something that fits into all of our schedules though so don't worry.
-    Biweekly meetings with Antonia. Also time TBD. The two of us can meet at the same time on the alternate weeks
-    CATS: Computational and Theoretical Society. Fridays @2. This is a meeting between like 7 or so groups in MatSE, CHBE, MechE, etc. You do not have to attend. If you do, the talks are usually pretty relevant to some type of computation or simulation.
-    Writing Meeting. This is a biweekly meeting at the same time as CATS but on the opposite weeks. You do not have to attend. We typically discuss some written work one of us is working on
+### Meetings: 
+* Weekly group meeting - usually during the afternoon on Monday's. We decide something that fits into all of our schedules though so don't worry. It is strongly encouraged to attend if you can. 
+* Biweekly meetings with Antonia. Also time TBD. The two of us can meet at the same time on the alternate weeks
+* CATS: Computational and Theoretical Society. Fridays @2. This is a meeting between like 7 or so groups in MatSE, CHBE, MechE, etc. You do not have to attend. If you do, the talks are usually pretty relevant to some type of computation or simulation. It is strongly encouraged to attend if you can. 
+* Writing Meeting. This is a biweekly meeting at the same time as CATS but on the opposite weeks. You do not have to attend. We typically discuss some written work one of us is working on
 
 The group office is in MSEB on the 3rd floor. You are encouraged to work in here when you are on campus and doing work. Also, it can be a handy place to store lunch in our fridge or get coffee during the day.
 
-## Group wiki:
+## Group wiki
 A good go to if you have questions). We are currently migrating from wiki to github so some pages are still under construction.
 
 https://github.com/stattlab/.github/wiki
