@@ -1,7 +1,7 @@
 New Member of the lab joins
 Great! Welcome!
 
-Read the [SharedExpectations](https://github.com/stattlab/.github/blob/main/StattLabExpectations.pdf)
+Read the [Shared expectations and policies of the lab](Expectations-and-Policies)
 
 What to do immediately/soon:
 
