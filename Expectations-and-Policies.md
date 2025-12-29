@@ -21,7 +21,7 @@ At the end of it, you will have completed a substantial body of research that wi
 The main part of my role is to act as a mentor and provide direction and advice on your research. I will try to provide assistance with science, project design, data analysis, writing, and giving informal and formal presentations of your work; however, you are responsible for your own your project and the goal is to graduate as independent researcher. 
  
  
-## What you can expect from me
+# What you can expect from me
 
 * I will set the broad scientific direction for the lab and seek out the means to pursue those directions. This will include helping you to find a research topic, writing grants to fund our research. Additionally, I will seek out collaborators for our work to further your opportunities.  This includes but is not limited to: writing and re-writing grants, meeting funding agency demands,  finding and nurturing collaborations with experimental groups here at UIUC and elsewhere, establish and maintain relationships with companies, mediating  existing collaborations, deciding on research directions, responding to external opportunities.  These activities consume most of my time and might not be immediately noticeable to you as a graduate student. Some of these external factors will also most likely have an appreciable effect on your research journey, which we will navigate together.
 * I am committed to mentoring you now and in the future. I am committed to your education and training while in my lab, and to advising and guiding your career development. I will work to promote you and your work, and I am your advocate.  I will provide honest letters of evaluation for you when you request them. I will work tirelessly for the good of the lab group; the success of every member of our group is my top priority, no matter their personal strengths and weaknesses, or career goals.
@@ -29,9 +29,10 @@ The main part of my role is to act as a mentor and provide direction and advice 
 * I will provide a work environment that is intellectually stimulating, supportive, safe, and free from harassment. I will strive to be supportive, equitable, accessible, encouraging, and respectful. I am open to your suggestions on how to improve your experience in the lab.  I will try my best to understand your unique situation, and mentor you accordingly. I am mindful that each student comes from a different background and has different professional goals.
 * I will encourage you to attend and present at scientific meetings and conferences. These meetings are important to showcase your work and for the networking opportunities as you pursue positions after your time in my lab ends. They are also important for me for finding and nurturing collaborations, developing new ideas and maintaining professional relationships. At meetings and conferences I will actively support you by promoting your work, introduce you where appropriate and help you establish a professional network.  I will discuss data ownership and authorship policies regarding papers and presentations with you. 
 * I will lead by example and facilitate your training in complementary skills needed to be a successful scientist, such as oral and written communication skills, grant writing, lab management, mentoring, and scientific professionalism. I will strongly encourage you to seek opportunities in teaching, even if not required for your degree program. I will also  encourage you to gain practice in mentoring undergraduate students.
+* I will support all your grant and fellowship applications by providing input on content and writing required letters of recommendations. 
 
 
-## What I expect from you
+# What I expect from you
 
 ### You will take ownership of your research and educational experience
 
@@ -39,6 +40,7 @@ The main part of my role is to act as a mentor and provide direction and advice 
 * Be knowledgeable of the policies, deadlines, and requirements of the graduate program, the graduate school, and the university. Comply with all institutional policies, including academic program milestones, ethical conduct, laboratory practices, and rules related to safety.
 * Ensure that you meet regularly with me and provide me with updates on the progress and results of all your activities, be proactive and timely. Set weekly goals using the "SMART" framework (specific, measurable, attainable, relevant, time-bound). When possible, goals should be constrained to span under 1-2 days and spread out over the week (e.g. not all goals due on the same day). Make sure that you also use this meeting time to communicate new ideas that you have about your work and challenges that you are facing. You should be sure that I am aware of your key objectives, research questions, and basic approach at all times. This includes information about how mentorship with an undergraduate student might be going, classwork, and professional development activities. I cannot address or advise about issues that you do not bring to my attention.
 * Take full advantage of resources for education and professional development by the department, college, and university. This includes making connections to other groups and professors, as those connections might turn out to be quite important in your future career (i.e. letters of recommendation, future colleagues, connection to different industries, and so on ).
+* Grant/Fellowships: Lab members should actively seek out and apply for grants and fellowships.
 
 
 
@@ -49,8 +51,10 @@ The main part of my role is to act as a mentor and provide direction and advice 
 *  Attend and actively participate in all group meetings and seminars that are part of your educational program. Participation in group meetings does not mean only presenting your own work, but providing support to others in the lab through shared insight and questions. Do your part to create a climate of engagement and mutual respect. I expect everyone to be asking questions during each group meeting.
 * Be a good collaborator. Engage in collaborations within and beyond our lab group. Collaborations are more than just publishing papers together. They demand effective and frequent communication, mutual respect, trust, and shared goals. Effective collaboration is an extremely important component of the success of our lab.
 * Make it a priority to help other lab members with their projects and mentor/train other students. This includes adding to and improving the shared group wiki.
+* Own Your Mistakes. Everyone (including me) will make mistakes from time to time. Be honest and forthright when you have made a mistake. Apologize if warranted. If you have made a mistake/error in research, communicate it right away so we can work together at the best strategy to address it appropriately. 
 *  Acknowledge the efforts of collaborators and give credit. This includes other members of the lab as well as those outside the lab. Even if a contribution seems small, feel free to bring it up so we can decide if/how to proceed with proper acknowledgement. 
 *  When attending outreach or recruiting events, conferences, or professional meetings please remember that you are an ambassador for yourself, your research field, and the our group! Anything you do does reflect on all of us and we all should put our best foot forward when interacting with each other and with the larger community.
+
 
 
 ### You will develop strong research skills
@@ -66,6 +70,7 @@ encourage you to take copies of your data and notes with you. One full set of al
 with appropriate and accessible documentation. Regularly backup your  data. Also review one example of a data management plan [here.](https://github.com/stattlab/.github/blob/main/StattLab_DataManagement.pdf)
 *  Be responsive to advice and constructive criticism. The feedback you get from me, your colleagues,
 your committee members, and your course instructors is intended to improve your scientific work.
+* Scientific Integrity: Never manipulate or selectively exclude/expand data to achieve an expected or desired result. This is falsification and ignorance is not an excuse. Never use text or content from elsewhere in your writing without citing it appropriately, even if it’s something you previously wrote (self-plagiarism).
 
 
 ### You will communicate clearly
@@ -105,15 +110,16 @@ All of this at once might sound overwhelming, you do not need to perfect every s
 * Think about big and small milestones you would like to achieve and when. Those goals can be bigger things like paper publications or conference talks and posters,  but also group presentations, complete classwork, mastering a skill, finishing a code implementation, setting up and maintaining a professional online presence, and so on.  Some of your milestones will be very common (publish papers) but others might be very specific for you and what you want to achieve in the end. Write them down and regularly update the list -- they will be helpful for an individual development plan and self assessment.
 
 
-## Policies
+# Policies
 
-### General 
+## General 
 
-* I generally expect graduate students to adhere to a 9am - 5pm workday week and to be in the shared office during those times. Undergraduate students will discuss and agree on an approx. number hours per week. A reasonable expectation is 10-15 hours during the semester, and more is possible during the summer. 
+* I generally expect graduate students to adhere to a 9am - 5pm workday week and to be in the shared office during those times, so that you can learn from each other and be present for various meetings. Undergraduate students will discuss and agree on an approx. number hours per week. A reasonable expectation is 10-15 hours during the semester, and more is possible during the summer. 
 * I expect collegial and professional conduct in the shared office and respectful treatment of everyone in the lab, department, and our community. 
+* Depending on research progress, everyone is encouraged to attend one conference per year. 
 
 
-### Vacations
+## Vacations
 
 * Vacation plans must be discussed in advance to make sure everything is approved. General guidelines and rules can be found in your respective programs graduate handbooks. Because they all slightly differ from program to program, the general policies are listed below. 
 * Please plan carefully around academic requirements and research milestones in order to make sure to not not compromise your progress towards your degree. 
@@ -122,11 +128,11 @@ All of this at once might sound overwhelming, you do not need to perfect every s
 * Graduate students are also eligible for the official University holidays.
 * Graduate students are not eligible for Spring break, Fall Break, or other extended breaks. Only undergraduate students are eligible for those weeks off and extended breaks between semesters. 
 
-### Usage of Artificial Intelligence and Machine Learning 
+## Usage of Artificial Intelligence and Machine Learning 
 
 The main purpose of academic research in our lab is fundamental knowledge gain. As such, it is our explicit purpose to learn and educate ourselves. Therefore, I expect everyone in the lab to make best efforts towards learning without sidestepping their learning with the usage of AI, LLMs or other similar tools. I consider writing, analytical, and critical thinking skills as part of the learning outcomes of everyone in the lab, and we should obtain these skills for ourselves and not outsource them completely. 
 
-* AI is not a replacement for scholarship or critical thinking skills. 
+* AI is not a replacement for scholarship or critical thinking skills! Especially when learning something new, do not trust output of LLMs. 
 * AI is a new tool with many capabilities, some of which can be used to simplify tedious tasks. 
 * If you use AI for anything, you should be transparent about the use and make sure it aligns with academic integrity. 
 * Consider that sourcing an LLM output is difficult and giving credit (via citation) to the original creator of the information is therefore largely impossible, which is inherently an ethical issue.
