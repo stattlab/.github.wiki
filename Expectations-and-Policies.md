@@ -9,9 +9,9 @@ Welcome to the Statt Lab! The Statt lab has three central goals:
 
 
 I expect you to actively participate and contribute to the lab mission while you are part of the  group.
-Your reasons for wanting to get a graduate degree will affect how we tailor your experience here to best meet your overall goals, so let me know what you’d like to accomplish while you’re here. From my side, I see your goals as many-fold: thinking independently and critically, conducting sound research, presenting at scientific meetings and group meetings, participate in outreach and informal science education, and submitting your completed work as manuscript(s) for publication in peer-reviewed journals.
+Your reasons for wanting to get a graduate or undergraduate degree will affect how we tailor your experience here to best meet your overall goals, so let me know what you’d like to accomplish while you’re here. From my side, I see your goals as many-fold: thinking independently and critically, conducting sound research, presenting at scientific meetings and group meetings, participate in outreach and informal science education, and submitting your completed work as manuscript(s) for publication in peer-reviewed journals.
 
-Agreements, obligations, and expectations are often implicit and sometimes students don't have a  clear idea of what they can expect when joining a research lab, so I have compiled this document to give you some information about  that. 
+Agreements, obligations, and expectations are often implicit and sometimes students don't have a  clear idea of what they can expect when joining a research lab, so I have compiled this document to give you some information about that. 
 Much of it might be common knowledge, but writing down common expectations helps prevent misunderstandings and it also gives you a tool to asses your own progress.
 **Please review this entire page carefully. **
 
@@ -44,12 +44,13 @@ The main part of my role is to act as a mentor and provide direction and advice 
 
 ### You will be a team player
 
-* Strive to be the very best group member. Take part in shared lab responsibilities and use  resources carefully and mindfully. Maintain a safe office space. Be respectful, tolerant of, and work collegially	with all lab colleagues: respect individual differences in values, personalities, work styles, and theoretical perspectives. Respect your lab colleagues possessions and privacy. Be respectful of shared spaces, consider noise and cleanliness levels.
-*  Attend and actively participate in all group meetings and seminars that are part of your educational program. Participation in group meetings does not mean only presenting your own work, but providing support to others in the lab through shared insight and questions. Do your part to create a climate of engagement and mutual respect. Ideally, you should be asking questions during each group meeting.
+* Strive to be the very best group member. Take part in shared lab responsibilities and use  resources carefully and mindfully. Maintain a safe office space. Be respectful, tolerant of, and work collegially with all lab colleagues: respect individual differences in values, personalities, work styles, and theoretical perspectives. Respect your lab colleagues possessions and privacy. 
+* Be respectful of shared spaces, consider noise and cleanliness levels in the shared office. Any disagreements should first be discussed respectfully with each other, with the goal to find a workable compromise. Also feel free to bring up challenging situations that you can not resolve amongst yourselves. 
+*  Attend and actively participate in all group meetings and seminars that are part of your educational program. Participation in group meetings does not mean only presenting your own work, but providing support to others in the lab through shared insight and questions. Do your part to create a climate of engagement and mutual respect. I expect everyone to be asking questions during each group meeting.
 * Be a good collaborator. Engage in collaborations within and beyond our lab group. Collaborations are more than just publishing papers together. They demand effective and frequent communication, mutual respect, trust, and shared goals. Effective collaboration is an extremely important component of the success of our lab.
 * Make it a priority to help other lab members with their projects and mentor/train other students. This includes adding to and improving the shared group wiki.
-*  Acknowledge the efforts of collaborators and give credit. This includes other members of the lab as well as those outside the lab.
-*  When attending outreach or recruiting events, conferences, or professional meetings please remember that you are an ambassador for yourself, your research field, and the whole group. Anything you do does reflect on all of us and we all should put our best foot forward when interacting with each other and with the larger community.
+*  Acknowledge the efforts of collaborators and give credit. This includes other members of the lab as well as those outside the lab. Even if a contribution seems small, feel free to bring it up so we can decide if/how to proceed with proper acknowledgement. 
+*  When attending outreach or recruiting events, conferences, or professional meetings please remember that you are an ambassador for yourself, your research field, and the our group! Anything you do does reflect on all of us and we all should put our best foot forward when interacting with each other and with the larger community.
 
 
 ### You will develop strong research skills
@@ -62,7 +63,7 @@ at least one hour per week to peruse literature searches and read at least one p
 *  Maintain detailed, organized, and accurate notes. Be aware that your notes,
 records and all tangible research data are lab property, therefore they should be in English. When you leave the lab, I
 encourage you to take copies of your data and notes with you. One full set of all data must stay in the lab,
-with appropriate and accessible documentation. Regularly backup your  data.
+with appropriate and accessible documentation. Regularly backup your  data. Also review one example of a data management plan [here.](https://github.com/stattlab/.github/blob/main/StattLab_DataManagement.pdf)
 *  Be responsive to advice and constructive criticism. The feedback you get from me, your colleagues,
 your committee members, and your course instructors is intended to improve your scientific work.
 
@@ -102,4 +103,34 @@ All of this at once might sound overwhelming, you do not need to perfect every s
 * Attend all individual and group meetings. Be on time and prepared, ask questions. 
 * Actively participate in recruiting and outreach events. 
 * Think about big and small milestones you would like to achieve and when. Those goals can be bigger things like paper publications or conference talks and posters,  but also group presentations, complete classwork, mastering a skill, finishing a code implementation, setting up and maintaining a professional online presence, and so on.  Some of your milestones will be very common (publish papers) but others might be very specific for you and what you want to achieve in the end. Write them down and regularly update the list -- they will be helpful for an individual development plan and self assessment.
+
+
+## Policies
+
+### General 
+
+* I generally expect graduate students to adhere to a 9am - 5pm workday week and to be in the shared office during those times. Undergraduate students will discuss and agree on an approx. number hours per week. A reasonable expectation is 10-15 hours during the semester, and more is possible during the summer. 
+* I expect collegial and professional conduct in the shared office and respectful treatment of everyone in the lab, department, and our community. 
+
+
+### Vacations
+
+* Vacation plans must be discussed in advance to make sure everything is approved. General guidelines and rules can be found in your respective programs graduate handbooks. Because they all slightly differ from program to program, the general policies are listed below. 
+* Please plan carefully around academic requirements and research milestones in order to make sure to not not compromise your progress towards your degree. 
+* Undergraduates are free to take time off during Spring break, Fall break, Winter break, and potentially the summer, depending on if you would like to do research over the summer or not. 
+* Graduate students are eligible for approx. 21 days of vacation. Note that international absences of more than 14 consecutive days require pre-approval and might need a suspension of your graduate assistantship. 
+* Graduate students are also eligible for the official University holidays.
+* Graduate students are not eligible for Spring break, Fall Break, or other extended breaks. Only undergraduate students are eligible for those weeks off and extended breaks between semesters. 
+
+### Usage of Artificial Intelligence and Machine Learning 
+
+The main purpose of academic research in our lab is fundamental knowledge gain. As such, it is our explicit purpose to learn and educate ourselves. Therefore, I expect everyone in the lab to make best efforts towards learning without sidestepping their learning with the usage of AI, LLMs or other similar tools. I consider writing, analytical, and critical thinking skills as part of the learning outcomes of everyone in the lab, and we should obtain these skills for ourselves and not outsource them completely. 
+
+* AI is not a replacement for scholarship or critical thinking skills. 
+* AI is a new tool with many capabilities, some of which can be used to simplify tedious tasks. 
+* If you use AI for anything, you should be transparent about the use and make sure it aligns with academic integrity. 
+* Consider that sourcing an LLM output is difficult and giving credit (via citation) to the original creator of the information is therefore largely impossible, which is inherently an ethical issue.
+* Revising of writing: after you have already generated the content, many tools can be used to identifying and altering style/tone, spelling, punctuation, grammar, etc. Especially if you double check the content, share both the original and edited version for further editing, this can be a helpful use of AI. 
+* Search for specific code snippets: If you are looking for specific, isolated commands or code for a well defined purpose, AI can be helpful in generating simple example code. Traditionally, one would use the documentation or manual, but AI can be helpful here. Also consider searching on Stackoverflow. If you take ANY code, regardless of how small, from any source, it is your responsibility to test it thoroughly and make sure you understand what the code does. Do not assume it is correct, verify for yourself. 
+* Anything you put into an AI becomes part of its database, do not copy intellectual property you would like to retain, proprietary information (from you or our collaborators!), sensitive or personal information (like student records/grades or other information). 
 
