@@ -1,7 +1,7 @@
 
 # Welcome to the Statt Lab Manual!
 
-Getting started - read the  [SharedExpectations](Expectations-and-Policies) and [general guidelines](General-Guidlines)
+Getting started - read the [shared expectations and lab policies](Expectations-and-Policies) 
 first. Also see [Onboarding](Onboarding) and/or [Onboarding for Undergraduates](Onboarding-for-Undergraduates). Onboarding for undergraduates currently has more information actually, have a look at it. 
 
 ------------------------------------------------------------------------
