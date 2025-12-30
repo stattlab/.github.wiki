@@ -122,6 +122,7 @@ All of this at once might sound overwhelming, you do not need to perfect every s
 ## Vacations
 
 * Vacation plans must be discussed in advance to make sure everything is approved. General guidelines and rules can be found in your respective programs graduate handbooks. Because they all slightly differ from program to program, the general policies are listed below. 
+* Once agreed upon, vacations or days off need to be marked on the shared group calendar. 
 * Please plan carefully around academic requirements and research milestones in order to make sure to not not compromise your progress towards your degree. 
 * Undergraduates are free to take time off during Spring break, Fall break, Winter break, and potentially the summer, depending on if you would like to do research over the summer or not. 
 * Graduate students are eligible for approx. 21 days of vacation. Note that international absences of more than 14 consecutive days require pre-approval and might need a suspension of your graduate assistantship. 
