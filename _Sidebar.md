@@ -68,6 +68,7 @@
 - [Install-LAMMPS](Install-LAMMPS)
 - [HOOMD‐5.1.0 & Azplugins‐1.1.0](HOOMD‐5.1.0-&-Azplugins‐1.1.0)
 - [Install HOOMD‐Blue with Azplugins on Delta HPC](Install-HOOMD-Blue-with-Azplugins-on-Delta-HPC)
+- [Install-PSP-locally](Install-PSP-Locally)
 </details>
 
 <details>
