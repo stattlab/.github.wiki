@@ -6,6 +6,7 @@ Polymer Structure Predictor is a convenient python package, which allows users t
 
 ### Important Notes
 
+* To compile packmol, you may need to install gfortran: `sudo apt install gfortran`
 * You may need to downgrade joblib: `conda install joblib-1.2.0`
 * The instructions below do not include installation of networkx, tqdm, tabulate, and pandas. `conda install networkx tqdm tabulate pandas=1.3.5`
 * When installing Pysimm, you may need to run the accompanying `complete_install.py` file
