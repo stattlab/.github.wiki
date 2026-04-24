@@ -107,6 +107,7 @@
     - [Reviewing-Papers](Reviewing-Papers)
     - [Scientific-Writing](Scientific-Writing)
     - [Take Notes](Take-Notes)
+    - [PDF Accessibility](PDF-Accessibility)
 
 - ## Reading
     - [Interesting Journals](Interesting-Journals) 
