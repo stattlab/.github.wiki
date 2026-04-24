@@ -22,12 +22,12 @@ Remember that "compliant" doesn't need to mean "useful" - we should first aim fo
 
 # Testing
 
-Testing of PDFs for accessibility standard can be done using [VeraPDF.](https://demo.verapdf.org/). One can also download a version of the tester and install it, see [here.](https://docs.verapdf.org/install/). The Adobe reader makes several mistakes with LaTeX generated pdfs. 
+Testing of PDFs for accessibility standard can be done using [VeraPDF](https://demo.verapdf.org/). One can also download a version of the tester and install it, see [here](https://docs.verapdf.org/install/). The Adobe reader makes several mistakes with LaTeX generated pdfs. 
 While the Acrobat tester is not without flaws, it can be used to detect issues and point to the problems in the text. The output of VeraPDF is often cryptic. It is best to start with a small test document that is compliant and then add packages/text/elements piece by piece and check for compliance along the way frequently. 
 
 # PhD theses
 
-UIUC (and other universities) require compliant PDFs for final thesis deposit, as described on the [Grad College webpage.]( https://grad.illinois.edu/academics/thesis-dissertation/thesis-updates-digital-accessibility). They provide a [LaTeX template](https://github.com/graduatecollege/uofithesis). [Here](https://grad.illinois.edu/academics/thesis-dissertation/format-requirements) are the formatting requirements. Ideally, start from the provided template and only make small adjustments that do not violate their formatting requirements. 
+UIUC (and other universities) require compliant PDFs for final thesis deposit, as described on the [Grad College webpage]( https://grad.illinois.edu/academics/thesis-dissertation/thesis-updates-digital-accessibility). They provide a [LaTeX template](https://github.com/graduatecollege/uofithesis). [Here](https://grad.illinois.edu/academics/thesis-dissertation/format-requirements) are the formatting requirements. Ideally, start from the provided template and only make small adjustments that do not violate their formatting requirements. 
 
 # Publications 
 
