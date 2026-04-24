@@ -31,6 +31,8 @@ UIUC (and other universities) require compliant PDFs for final thesis deposit, a
 
 # Publications 
 
+Hopefully, publisher will take care of many of the formatting requirements. However, SI documents will probably be our responsibility. We will probably also have to generate the alt text for all figures. 
+
 - [ArXiv](https://info.arxiv.org/about/accessible_HTML.html) automatically compiles html, which is mostly accessible 
 - [JCP updated their policies](https://publishing.aip.org/resources/researchers/policies-and-ethics/accessibility/)
 
